@@ -79,3 +79,6 @@ Legend: ✅ adapt allowed (license stated) · 🔗 link-only (license unverified
 | 39 | [markitdown](https://github.com/microsoft/markitdown) | Microsoft | Text reading | English | ✅ MIT (verified live 2026-12-09) | 200,591 | Convert PDF/DOCX/PPTX/XLSX/images/audio to Markdown, OCR + transcription included. | Arabic document-to-text workflow card; check Arabic OCR quality per file type. |
 | 40 | [multimodal-whisper](https://github.com/openai/whisper) | OpenAI | Audio / text | English | ✅ MIT (verified live 2026-12-09) | 114,418 | Speech recognition in 99 languages incl. Arabic, transcription + translation. | Arabic transcription card for reels/podcasts; dialect accuracy checks. |
 | 41 | [xberg](https://github.com/xberg-io/xberg) | xberg-io | Text reading | English | ✅ MIT (verified live 2026-12-09) | 9,680 | Extract text/tables/metadata/images from 107 document formats. | Arabic archive/document extraction card; verify Arabic shaping in output. |
+
+
+**v2 status (2026-12-09):** #32–37 adapted into v2 (subtitles-ar, youtube-thumbnail, storyboard-director, brand-identity-kit, typography-arabic, map-storytelling); #38–40 covered by original workflow skills (remotion-video; document-to-text for markitdown+whisper); #41 xberg skipped for now — overlaps document-to-text/OCR, revisit if archive extraction demand appears.
