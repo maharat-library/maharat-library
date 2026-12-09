@@ -6,7 +6,7 @@
 
 مش تجميعة منسوخة: المهارة بتدخل بس لو ترخيصها يسمح بإعادة الاستخدام (متحقق منه في ملف الترخيص نفسه)، وصاحبها الأصلي منسوب في مجلد المهارة وفي [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md)، والتكييف يعني بناء أنماط وأمثلة من اللغة الهدف لا ترجمة حرفية. اللي ترخيصه مش مؤكد بيبقى **رابط فقط** في [docs/candidates.md](docs/candidates.md) من غير نسخ أي نص منه.
 
-## المهارات (٢٠) — الإصدار الثاني بيضيف ٨: ترجمة مرئية، ستوري بورد، Remotion، خرائط، مستندات لنص، مصغّرات، هوية، تيبوغرافيا
+## المهارات (٢١) — الإصدار الثاني بيضيف ٨: ترجمة مرئية، ستوري بورد، Remotion، خرائط، مستندات لنص، مصغّرات، هوية، تيبوغرافيا؛ وبحث الإنترنت
 
 | المهارة | بتعمل إيه | الأصل | بطاقة لصق | مثال |
 |---|---|---|---|---|
@@ -30,6 +30,8 @@
 | [مصغّرة يوتيوب بالعربي](skills/publishing/youtube-thumbnail/SKILL.ar.md) | ٢–٤ كلمات عربية ضخمة تُقرأ على ١٢٠ بكسل ونسخ A/B | مكيّفة · MIT | [بطاقة](paste-cards/youtube-thumbnail.ar.md) | [مثال](examples/youtube-thumbnail.md) |
 | [عدّة الهوية البصرية](skills/identity/brand-identity-kit/SKILL.ar.md) | استراتيجية ← منظومة ← صوت ← دليل صفحة واحدة | مكيّفة · MIT | [بطاقة](paste-cards/brand-identity-kit.ar.md) | [مثال](examples/brand-identity-kit.md) |
 | [التيبوغرافيا العربية](skills/identity/typography-arabic/SKILL.ar.md) | تزاوج عربي وسلم وارتفاع سطر ومطابقة لاتيني | مكيّفة · MIT | [بطاقة](paste-cards/typography-arabic.ar.md) | [مثال](examples/typography-arabic.md) |
+
+| [بحث الإنترنت](skills/agent/internet-research/SKILL.ar.md) | موجز بحث عربي أولًا عبر المنصات: تثليث مصادر وتواريخ وثقة | أصلية | [بطاقة](paste-cards/internet-research.ar.md) | [مثال](examples/internet-research.md) |
 
 ## إزاي تستخدمها — من غير كود
 
