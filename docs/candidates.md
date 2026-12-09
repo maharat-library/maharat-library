@@ -135,3 +135,5 @@ Legend: ✅ adapt allowed (license stated) · 🔗 link-only (license unverified
 | 66 | [magicui](https://github.com/magicuidesign/magicui) | Magic UI | Design / motion | English | ✅ MIT (verified live 2026-12-09) | 24,130 | UI library for design engineers: animated components/effects to copy-paste into apps (React/Tailwind/shadcn). | Arabic animated-components card: landing-page effects, restraint rules so motion serves content. |
 
 | 67 | [playwright-mcp](https://github.com/microsoft/playwright-mcp) | Microsoft | Agent / browser | English | ✅ Apache-2.0 (verified live 2026-12-09) | 40,826 | Playwright MCP server: browser automation for agents. | Arabic browser-agent card: page checks, screenshots, form flows with approval/safety limits. |
+
+| 68 | [n8n](https://github.com/n8n-io/n8n) | n8n | Automation | English | ⚠️ Sustainable Use License / fair-code, not MIT (verified live 2026-12-09) | 213,577 | Fair-code workflow automation platform with native AI capabilities, 400+ integrations. | Arabic creator-automation card: content pipeline ideas, link/recommend only, check license before commercial hosting. |
