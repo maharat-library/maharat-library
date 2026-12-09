@@ -6,7 +6,7 @@ Writing · Editing/montage · Color · Audio · Photo & video · Retouching · T
 
 Not a copy-paste collection: a skill enters only if its license permits reuse (verified in the upstream LICENSE), its original author is credited in the skill folder and in [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md), and adaptation means rebuilding patterns and examples for the target language — not literal translation. Anything with an unverified license is **link-only** in [docs/candidates.md](docs/candidates.md); no text is copied from it.
 
-## Skills (26) — latest: claim ledger fact-check, photo restoration & upscale, SEO & GEO content; YouTube script & retention, podcast episode kit; plus internet research and the v2 set (subtitles, storyboard, Remotion, maps, document-to-text, thumbnails, identity, typography)
+## Skills (27) — latest: owned audience & newsletter, claim ledger fact-check, photo restoration & upscale, SEO & GEO content; YouTube script & retention, podcast episode kit; plus internet research and the v2 set (subtitles, storyboard, Remotion, maps, document-to-text, thumbnails, identity, typography)
 
 | Skill | What it does | Origin | Paste card | Example |
 |---|---|---|---|---|
@@ -37,6 +37,7 @@ Not a copy-paste collection: a skill enters only if its license permits reuse (v
 | [SEO & GEO Content](skills/publishing/seo-geo-content/SKILL.md) | Findable in search, citable in AI answers: intent, evidence, baseline | Adapted · MIT | [card](paste-cards/seo-geo-content.en.md) | [example](examples/seo-geo-content.md) |
 | [Photo Restoration & Upscale](skills/retouching/photo-restoration-upscale/SKILL.md) | Repair before upscale, identity vetoes, honest disclosure | Original | [card](paste-cards/photo-restoration-upscale.en.md) | [example](examples/photo-restoration-upscale.md) |
 | [Claim Ledger Fact-Check](skills/agent/claim-ledger-factcheck/SKILL.md) | Every claim sourced, verdict + confidence, fix or cut | Original | [card](paste-cards/claim-ledger-factcheck.en.md) | [example](examples/claim-ledger-factcheck.md) |
+| [Owned Audience & Newsletter](skills/publishing/owned-audience-newsletter/SKILL.md) | Consent-first list, welcome sequence, deliverability, honest metrics | Original | [card](paste-cards/owned-audience-newsletter.en.md) | [example](examples/owned-audience-newsletter.md) |
 
 ## How to use — no code needed
 
