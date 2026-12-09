@@ -2,11 +2,11 @@
 
 **مهارات إبداعية بالعربي والإنجليزي، منتقاة ومكيّفة مع نسبها لأصحابها — للناس، خصوصًا اللي مش مبرمجين، اللي عاوزين يعملوا شغل أحسن.** النسخة الإنجليزية: [README.md](README.md)
 
-الكتابة · المونتاج · الألوان · الصوت · الصور والفيديو · التعديل · قراءة النصوص — وربما أكثر: النشر والتعلّم ومهارات للوكيل نفسه. كل مهارة موجودة بالعربي والإنجليزي مع بطاقة لصق لغير المبرمجين ومثال عملي.
+الكتابة · المونتاج · الألوان · الصوت · الصور والفيديو · التعديل · قراءة النصوص · الهوية والتيبوغرافيا — وربما أكثر: النشر والتعلّم ومهارات للوكيل نفسه. كل مهارة موجودة بالعربي والإنجليزي مع بطاقة لصق لغير المبرمجين ومثال عملي.
 
 مش تجميعة منسوخة: المهارة بتدخل بس لو ترخيصها يسمح بإعادة الاستخدام (متحقق منه في ملف الترخيص نفسه)، وصاحبها الأصلي منسوب في مجلد المهارة وفي [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md)، والتكييف يعني بناء أنماط وأمثلة من اللغة الهدف لا ترجمة حرفية. اللي ترخيصه مش مؤكد بيبقى **رابط فقط** في [docs/candidates.md](docs/candidates.md) من غير نسخ أي نص منه.
 
-## حزمة الإطلاق (١٢ مهارة)
+## المهارات (٢٠) — الإصدار الثاني بيضيف ٨: ترجمة مرئية، ستوري بورد، Remotion، خرائط، مستندات لنص، مصغّرات، هوية، تيبوغرافيا
 
 | المهارة | بتعمل إيه | الأصل | بطاقة لصق | مثال |
 |---|---|---|---|---|
@@ -22,6 +22,14 @@
 | [بوابات مراجعة المحتوى](skills/publishing/content-review-gates/SKILL.ar.md) | ثلاث بوابات بشرية لا يتجاوزها الوكيل | مكيّفة · MIT | [بطاقة](paste-cards/content-review-gates.ar.md) | [مثال](examples/content-review-gates.md) |
 | [تعلّم فاينمان](skills/learning/feynman-teachback/SKILL.ar.md) | تعلّم بالتدريس وكشف الفجوات ثم النقل | أصلية | [بطاقة](paste-cards/feynman-teachback.ar.md) | [مثال](examples/feynman-teachback.md) |
 | [التعلّم النشط](skills/agent/active-learning/SKILL.ar.md) | عند التعثر: ذاكرة ← مصادر ← توصية ← تأكيد ← تسجيل | مكيّفة · MIT | [بطاقة](paste-cards/active-learning.ar.md) | [مثال](examples/active-learning.md) |
+| [الترجمة المرئية بالعربي](skills/editing/subtitles-ar/SKILL.ar.md) | جمل عربية مقروءة: توقيت وسرعة قراءة وفحص RTL | مكيّفة · MIT | [بطاقة](paste-cards/subtitles-ar.ar.md) | [مثال](examples/subtitles-ar.md) |
+| [مخرج الستوري بورد](skills/editing/storyboard-director/SKILL.ar.md) | سكربت ← ضربات وتغطية وفحص إيقاع قبل التصوير | مكيّفة · MIT | [بطاقة](paste-cards/storyboard-director.ar.md) | [مثال](examples/storyboard-director.md) |
+| [سير عمل فيديو Remotion](skills/editing/remotion-video/SKILL.ar.md) | فيديو برمجي: نص عربي متحرك ومشاهد بالبيانات | أصلية | [بطاقة](paste-cards/remotion-video.ar.md) | [مثال](examples/remotion-video.md) |
+| [الحكي بالخرائط](skills/photo-video/map-storytelling/SKILL.ar.md) | خرائط مسار/تاريخ صادقة بنسب صحيح | مكيّفة · MIT | [بطاقة](paste-cards/map-storytelling.ar.md) | [مثال](examples/map-storytelling.md) |
+| [المستندات والصوت إلى نص](skills/text-reading/document-to-text/SKILL.ar.md) | PDF/أوفيس/صوت ← نص نظيف قابل للتحقق | أصلية | [بطاقة](paste-cards/document-to-text.ar.md) | [مثال](examples/document-to-text.md) |
+| [مصغّرة يوتيوب بالعربي](skills/publishing/youtube-thumbnail/SKILL.ar.md) | ٢–٤ كلمات عربية ضخمة تُقرأ على ١٢٠ بكسل ونسخ A/B | مكيّفة · MIT | [بطاقة](paste-cards/youtube-thumbnail.ar.md) | [مثال](examples/youtube-thumbnail.md) |
+| [عدّة الهوية البصرية](skills/identity/brand-identity-kit/SKILL.ar.md) | استراتيجية ← منظومة ← صوت ← دليل صفحة واحدة | مكيّفة · MIT | [بطاقة](paste-cards/brand-identity-kit.ar.md) | [مثال](examples/brand-identity-kit.md) |
+| [التيبوغرافيا العربية](skills/identity/typography-arabic/SKILL.ar.md) | تزاوج عربي وسلم وارتفاع سطر ومطابقة لاتيني | مكيّفة · MIT | [بطاقة](paste-cards/typography-arabic.ar.md) | [مثال](examples/typography-arabic.md) |
 
 ## إزاي تستخدمها — من غير كود
 

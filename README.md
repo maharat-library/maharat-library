@@ -2,11 +2,11 @@
 
 **Creative skills in Arabic and English, curated and adapted with credit — for people, especially non-coders, who want to do better work.** Arabic edition: [README.ar.md](README.ar.md)
 
-Writing · Editing/montage · Color · Audio · Photo & video · Retouching · Text reading — and more: publishing, learning, and agent skills. Every skill ships in Arabic and English with a paste card for non-coders and a concrete example.
+Writing · Editing/montage · Color · Audio · Photo & video · Retouching · Text reading · Identity & typography — and more: publishing, learning, and agent skills. Every skill ships in Arabic and English with a paste card for non-coders and a concrete example.
 
 Not a copy-paste collection: a skill enters only if its license permits reuse (verified in the upstream LICENSE), its original author is credited in the skill folder and in [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md), and adaptation means rebuilding patterns and examples for the target language — not literal translation. Anything with an unverified license is **link-only** in [docs/candidates.md](docs/candidates.md); no text is copied from it.
 
-## Starter pack (12 skills)
+## Skills (20) — v2 adds 8: subtitles, storyboard, Remotion, maps, document-to-text, thumbnails, identity, typography
 
 | Skill | What it does | Origin | Paste card | Example |
 |---|---|---|---|---|
@@ -22,6 +22,14 @@ Not a copy-paste collection: a skill enters only if its license permits reuse (v
 | [Content Review Gates](skills/publishing/content-review-gates/SKILL.md) | Three human gates the agent may not cross | Adapted · MIT | [card](paste-cards/content-review-gates.en.md) | [example](examples/content-review-gates.md) |
 | [Feynman Teach-Back](skills/learning/feynman-teachback/SKILL.md) | Learn by teaching; gaps exposed, then transfer | Original | [card](paste-cards/feynman-teachback.en.md) | [example](examples/feynman-teachback.md) |
 | [Active Learning](skills/agent/active-learning/SKILL.md) | When stuck: memory → sources → recommend → confirm → record | Adapted · MIT | [card](paste-cards/active-learning.en.md) | [example](examples/active-learning.md) |
+| [Arabic Subtitles](skills/editing/subtitles-ar/SKILL.md) | Readable Arabic cues: timing, reading speed, RTL checks | Adapted · MIT | [card](paste-cards/subtitles-ar.en.md) | [example](examples/subtitles-ar.md) |
+| [Storyboard Director](skills/editing/storyboard-director/SKILL.md) | Script → beats, coverage, pacing check before shooting | Adapted · MIT | [card](paste-cards/storyboard-director.en.md) | [example](examples/storyboard-director.md) |
+| [Remotion Video Workflow](skills/editing/remotion-video/SKILL.md) | Programmatic video: animated Arabic text, data-driven scenes | Original | [card](paste-cards/remotion-video.en.md) | [example](examples/remotion-video.md) |
+| [Map Storytelling](skills/photo-video/map-storytelling/SKILL.md) | Honest route/history maps with correct attribution | Adapted · MIT | [card](paste-cards/map-storytelling.en.md) | [example](examples/map-storytelling.md) |
+| [Document & Audio to Text](skills/text-reading/document-to-text/SKILL.md) | PDF/office/audio → clean verifiable text (MarkItDown/Whisper) | Original | [card](paste-cards/document-to-text.en.md) | [example](examples/document-to-text.md) |
+| [YouTube Thumbnail (Arabic)](skills/publishing/youtube-thumbnail/SKILL.md) | 2–4 huge Arabic words, reads at 120px, A/B variants | Adapted · MIT | [card](paste-cards/youtube-thumbnail.en.md) | [example](examples/youtube-thumbnail.md) |
+| [Brand Identity Kit](skills/identity/brand-identity-kit/SKILL.md) | Strategy → system → voice → one-page guideline | Adapted · MIT | [card](paste-cards/brand-identity-kit.en.md) | [example](examples/brand-identity-kit.md) |
+| [Arabic Typography](skills/identity/typography-arabic/SKILL.md) | Arabic pairing, scale, line-height, Latin matching | Adapted · MIT | [card](paste-cards/typography-arabic.en.md) | [example](examples/typography-arabic.md) |
 
 ## How to use — no code needed
 
