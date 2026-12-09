@@ -1,8 +1,8 @@
 # Candidate skills to curate / adapt — مرشحون للمكتبة
 
-Prepared 2026-12-09.
+Prepared 2026-12-09, local only (GitHub not connected; nothing published).
 Sources: research report `~/workspace/research_notes/github-creative-tools-library-ideas-20261208-2211/report.md`
-(star counts labelled verified-live vs index there) plus web searches on 2026-12-09 (index snippets). Licenses of the five adapted starter-pack skills were re-verified against upstream repositories on 2026-12-09; see THIRD_PARTY_LICENSES.md.
+(star counts labelled verified-live vs index there) plus web searches on 2026-12-09 (index snippets).
 Star counts move daily — re-check live before quoting publicly. **License rule: only adapt/copy where a
 permissive license (MIT / MIT-0 / Apache-2.0 / CC0) is stated; anything unverified is LINK-ONLY.**
 
@@ -53,3 +53,14 @@ Legend: ✅ adapt allowed (license stated) · 🔗 link-only (license unverified
 - No stars/licenses were invented: "not found / unverified" means exactly that; index figures carry their snapshot dates in the research report.
 - Adaptation ≠ translation: the Chinese humanizer forks (#6, #7) show the respectable pattern — rebuild patterns for the target language, keep original copyright, state what changed.
 - Before adapting any ✅ item, re-open its repo, read the LICENSE file itself, and record upstream commit + attribution in THIRD_PARTY_LICENSES.
+
+## Added 2026-12-09 (from @0xTanlang's 11-skills post, verified live)
+
+| # | Skill | Author | Category | Origin | License | Stars | Why respectable / useful | Arabic/English adaptation |
+|---|---|---|---|---|---|---|---|---|
+| 26 | [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | nextlevelbuilder | Design / identity | English | ✅ MIT (verified live 2026-12-09) | 161,572 | Design intelligence for professional UI/UX across platforms; kills template look. | Arabic design-taste skill for landing pages/posters, RTL-aware. |
+| 27 | [taste-skill](https://github.com/Leonxlnx/taste-skill) | Leonxlnx | Design / identity | English | ✅ MIT (verified live 2026-12-09) | 127,494 | Art direction, reference images, typography/color taste for agents. | Pair with #26; Arabic typography + color judgment cards. |
+| 28 | [last30days-skill](https://github.com/mvanhorn/last30days-skill) | mvanhorn | Research / writing | English | ✅ MIT (verified live 2026-12-09) | 82,693 | Agentic social search over last 30 days of real discussion before writing/trend work. | Arabic trend-scan paste-card for creators/journalists. |
+| 29 | [Concat](https://github.com/jub0t/Concat) | jub0t | Video/editing | English | ⚠️ AGPL-3.0 (verified live 2026-12-09) | 25,507 | Open-source CapCut alternative: assets, editing, captions, export. | Link/learn; AGPL terms before any adaptation. |
+| 30 | [Humanizer-zh](https://github.com/op7418/Humanizer-zh) | op7418 | Writing | Chinese | ✅ MIT (verified live 2026-12-09) | 24,671 | Chinese humanizer fork; pattern for language-specific rebuilds. | Reference only; Arabic humanizer already in library. |
+| 31 | [muse-video-prompt-skill](https://github.com/masonmosen/muse-video-prompt-skill) | masonmosen | Video | English | ✅ MIT (verified live 2026-12-09) | 700 | Six-part storyboard prompts chaining short AI clips into longer coherent video. | Arabic AI-video storyboard card; small/young repo, watch first. |
