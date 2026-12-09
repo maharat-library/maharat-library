@@ -139,3 +139,9 @@ Legend: ✅ adapt allowed (license stated) · 🔗 link-only (license unverified
 | 68 | [n8n](https://github.com/n8n-io/n8n) | n8n | Automation | English | ⚠️ Sustainable Use License / fair-code, not MIT (verified live 2026-12-09) | 213,577 | Fair-code workflow automation platform with native AI capabilities, 400+ integrations. | Arabic creator-automation card: content pipeline ideas, link/recommend only, check license before commercial hosting. |
 
 | 69 | [Muse-animated-short-film](https://github.com/sonlovinbot-team/Muse-animated-short-film) | sonlovinbot-team | Video / animation | Vietnamese | ✅ MIT (verified live 2026-12-09) | 285 | Muse skill for animated short films: idea to MP4 — characters, script, keyframes, mega prompt, video, narration, edit. | Arabic animated-short card: character consistency, storyboard/keyframes, narration and edit pipeline. |
+
+| 70 | [sweety-handdraw-video](https://github.com/threerocks/sweety-handdraw-video) | threerocks | Video / explainer | Chinese | ✅ MIT (verified live 2026-12-09) | 1,369 | Complete hand-drawn explainer videos from a topic/article: part-by-part line drawing, character-by-character writing, voiceover. | Arabic hand-drawn explainer card for history/economics topics. |
+
+| 71 | [muse-video-prompts](https://github.com/apimodels/muse-video-prompts) | apimodels | Video prompts | English | ✅ CC BY 4.0 (verified live 2026-12-09) | 607 | 204 Muse Video prompts collected from X, each credited and linked to original post; searchable page + JSON. | Arabic prompt-library card: credited examples, attribution rules. |
+
+| 72 | [stickman-video-director](https://github.com/CryptoYuyyy02/stickman-video-director) | CryptoYuyyy02 | Video / animation | Chinese/English | ✅ MIT (verified live 2026-12-09) | 263 | Stickman story video production skill for Muse: scene generation, voiceover, BGM, editing. | Arabic stickman-story card: scenes, narration, music, edit. |
