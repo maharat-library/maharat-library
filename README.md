@@ -6,7 +6,7 @@ Writing · Editing/montage · Color · Audio · Photo & video · Retouching · T
 
 Not a copy-paste collection: a skill enters only if its license permits reuse (verified in the upstream LICENSE), its original author is credited in the skill folder and in [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md), and adaptation means rebuilding patterns and examples for the target language — not literal translation. Anything with an unverified license is **link-only** in [docs/candidates.md](docs/candidates.md); no text is copied from it.
 
-## Skills (20) — v2 adds 8: subtitles, storyboard, Remotion, maps, document-to-text, thumbnails, identity, typography
+## Skills (21) — v2 adds 8: subtitles, storyboard, Remotion, maps, document-to-text, thumbnails, identity, typography; plus internet research
 
 | Skill | What it does | Origin | Paste card | Example |
 |---|---|---|---|---|
@@ -30,6 +30,8 @@ Not a copy-paste collection: a skill enters only if its license permits reuse (v
 | [YouTube Thumbnail (Arabic)](skills/publishing/youtube-thumbnail/SKILL.md) | 2–4 huge Arabic words, reads at 120px, A/B variants | Adapted · MIT | [card](paste-cards/youtube-thumbnail.en.md) | [example](examples/youtube-thumbnail.md) |
 | [Brand Identity Kit](skills/identity/brand-identity-kit/SKILL.md) | Strategy → system → voice → one-page guideline | Adapted · MIT | [card](paste-cards/brand-identity-kit.en.md) | [example](examples/brand-identity-kit.md) |
 | [Arabic Typography](skills/identity/typography-arabic/SKILL.md) | Arabic pairing, scale, line-height, Latin matching | Adapted · MIT | [card](paste-cards/typography-arabic.en.md) | [example](examples/typography-arabic.md) |
+
+| [Internet Research](skills/agent/internet-research/SKILL.md) | Arabic-first cross-platform research brief: triangulation, dates, confidence | Original | [card](paste-cards/internet-research.en.md) | [example](examples/internet-research.md) |
 
 ## How to use — no code needed
 
