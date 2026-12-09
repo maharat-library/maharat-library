@@ -6,7 +6,7 @@
 
 مش تجميعة منسوخة: المهارة بتدخل بس لو ترخيصها يسمح بإعادة الاستخدام (متحقق منه في ملف الترخيص نفسه)، وصاحبها الأصلي منسوب في مجلد المهارة وفي [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md)، والتكييف يعني بناء أنماط وأمثلة من اللغة الهدف لا ترجمة حرفية. اللي ترخيصه مش مؤكد بيبقى **رابط فقط** في [docs/candidates.md](docs/candidates.md) من غير نسخ أي نص منه.
 
-## المهارات (٢١) — الإصدار الثاني بيضيف ٨: ترجمة مرئية، ستوري بورد، Remotion، خرائط، مستندات لنص، مصغّرات، هوية، تيبوغرافيا؛ وبحث الإنترنت
+## المهارات (٢٣) — الأحدث: سكريبت يوتيوب والاحتفاظ، عدة حلقة بودكاست؛ وبحث الإنترنت ومجموعة الإصدار الثاني (ترجمة مرئية، ستوري بورد، Remotion، خرائط، مستندات لنص، مصغّرات، هوية، تيبوغرافيا)
 
 | المهارة | بتعمل إيه | الأصل | بطاقة لصق | مثال |
 |---|---|---|---|---|
@@ -32,6 +32,8 @@
 | [التيبوغرافيا العربية](skills/identity/typography-arabic/SKILL.ar.md) | تزاوج عربي وسلم وارتفاع سطر ومطابقة لاتيني | مكيّفة · MIT | [بطاقة](paste-cards/typography-arabic.ar.md) | [مثال](examples/typography-arabic.md) |
 
 | [بحث الإنترنت](skills/agent/internet-research/SKILL.ar.md) | موجز بحث عربي أولًا عبر المنصات: تثليث مصادر وتواريخ وثقة | أصلية | [بطاقة](paste-cards/internet-research.ar.md) | [مثال](examples/internet-research.md) |
+| [سكريبت يوتيوب والاحتفاظ](skills/writing/youtube-script-retention/SKILL.ar.md) | التغليف أولًا، عقد سداد الافتتاحية، إعادة خطافات الفصول، تدقيق احتفاظ | أصلية | [بطاقة](paste-cards/youtube-script-retention.ar.md) | [مثال](examples/youtube-script-retention.md) |
+| [عدة حلقة بودكاست](skills/audio/podcast-episode-kit/SKILL.ar.md) | زاوية، موجز ضيف، قوس أسئلة، خريطة مونتاج، فصول، ملاحظات، مقاطع | أصلية | [بطاقة](paste-cards/podcast-episode-kit.ar.md) | [مثال](examples/podcast-episode-kit.md) |
 
 ## إزاي تستخدمها — من غير كود
 
