@@ -19,4 +19,6 @@ Link-only entries copy no text and are listed in `docs/candidates.md`.
 | [typography-arabic](skills/identity/typography-arabic/SKILL.md) | awesome-muse-skills catalog contributors | https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/typography-expert | MIT | `0101241a67839a482b38435fa5eb420551de5859` | Concepts adapted/rebuilt for Arabic/RTL; all text/examples original |
 | [map-storytelling](skills/photo-video/map-storytelling/SKILL.md) | awesome-muse-skills catalog contributors | https://github.com/aicodedecode/awesome-muse-skills/tree/main/skills/geospatial-mapmaking | MIT | `0101241a67839a482b38435fa5eb420551de5859` | Concepts adapted/rebuilt for Arabic/RTL; all text/examples original |
 
+| [seo-geo-content](skills/publishing/seo-geo-content/SKILL.md) | nowork-studio (LICENSE: Copyright (c) 2026 Toprank Contributors) | https://github.com/nowork-studio/notfair-plugin | MIT | `2fcc6ca638f3f4cd2f6a8a4d88fc81263cddeef7` | GEO concepts adapted/rebuilt for Arabic-first creators; all text/examples original |
+
 All other skills are original to this library (MIT, see `LICENSE`). remotion-video and document-to-text are original workflow texts that link open tools (Remotion; Microsoft MarkItDown and OpenAI Whisper, both MIT) without copying upstream text.
