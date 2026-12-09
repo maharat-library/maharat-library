@@ -129,3 +129,9 @@ Legend: ✅ adapt allowed (license stated) · 🔗 link-only (license unverified
 | 63 | [tldraw](https://github.com/tldraw/tldraw) | tldraw Inc. | Design / whiteboard | English | ⚠️ Custom tldraw license (verified live 2026-12-09) — not MIT; alternative commercial/non-commercial licenses via tldraw.dev | 51,796 | Infinite-canvas SDK in React for whiteboard/diagram apps. | Link/recommend only until license terms checked for the use case; Arabic whiteboard workflow card can reference it without copying code. |
 
 | 64 | [excalidraw](https://github.com/excalidraw/excalidraw) | Excalidraw | Design / whiteboard | English | ✅ MIT (verified live 2026-12-09) | 137,168 | Virtual whiteboard for sketching hand-drawn-like diagrams. | Arabic explainer-diagram card: hand-drawn diagrams for videos/posts, export settings, Arabic font notes. |
+
+| 65 | [leonardo](https://github.com/adobe/leonardo) | Adobe | Color | English | ✅ Apache-2.0 (verified live 2026-12-09) | 2,217 | Generate colors based on a desired contrast ratio; accessible palettes/themes. | Arabic accessible-color card: contrast ratios, palette generation for posters/pages, dark mode. |
+
+| 66 | [magicui](https://github.com/magicuidesign/magicui) | Magic UI | Design / motion | English | ✅ MIT (verified live 2026-12-09) | 24,130 | UI library for design engineers: animated components/effects to copy-paste into apps (React/Tailwind/shadcn). | Arabic animated-components card: landing-page effects, restraint rules so motion serves content. |
+
+| 67 | [playwright-mcp](https://github.com/microsoft/playwright-mcp) | Microsoft | Agent / browser | English | ✅ Apache-2.0 (verified live 2026-12-09) | 40,826 | Playwright MCP server: browser automation for agents. | Arabic browser-agent card: page checks, screenshots, form flows with approval/safety limits. |
