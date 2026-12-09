@@ -117,3 +117,7 @@ Legend: ✅ adapt allowed (license stated) · 🔗 link-only (license unverified
 | 57 | [astryx](https://github.com/meta/astryx) | Meta | Design / identity | English | ✅ MIT (verified live 2026-12-09) | 35,732 | Open-source design system, fully customizable and agent-ready. | Arabic agent-ready design-system card: tokens, components, RTL theming for creator pages. |
 
 | 58 | [design.md](https://github.com/google-labs-code/design.md) | Google Labs | Design / identity | English | ✅ Apache-2.0 (verified live 2026-12-09) | 29,836 | Format specification for describing a visual identity to coding agents; DESIGN.md gives agents persistent structured understanding of a design system. | Arabic DESIGN.md template card: brand identity file any agent can follow, RTL/Arabic typography rules included. |
+
+| 59 | [hallmark](https://github.com/Nutlope/hallmark) | Nutlope | Design / identity | English | ✅ MIT (verified live 2026-12-09) | 68,906 | Anti-AI-slop design skill for Claude Code, Cursor, and Codex. | Arabic anti-slop design card merged with impeccable (#54) vocabulary: one strong design-taste skill, RTL-aware. |
+
+| 60 | [rembg](https://github.com/danielgatis/rembg) | Daniel Gatis | Photo / retouching | English | ✅ MIT (verified live 2026-12-09) | 26,074 | Tool to remove image backgrounds locally (Python). Directly useful for thumbnails, posters, product shots. | Arabic background-removal card: local workflow, edge cleanup, thumbnail/poster compositing. |
