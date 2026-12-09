@@ -6,7 +6,7 @@
 
 مش تجميعة منسوخة: المهارة بتدخل بس لو ترخيصها يسمح بإعادة الاستخدام (متحقق منه في ملف الترخيص نفسه)، وصاحبها الأصلي منسوب في مجلد المهارة وفي [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md)، والتكييف يعني بناء أنماط وأمثلة من اللغة الهدف لا ترجمة حرفية. اللي ترخيصه مش مؤكد بيبقى **رابط فقط** في [docs/candidates.md](docs/candidates.md) من غير نسخ أي نص منه.
 
-## المهارات (٢٦) — الأحدث: سجل الادعاءات والتحقق، ترميم الصور وتكبيرها، محتوى SEO وGEO؛ سكريبت يوتيوب والاحتفاظ، عدة حلقة بودكاست؛ وبحث الإنترنت ومجموعة الإصدار الثاني (ترجمة مرئية، ستوري بورد، Remotion، خرائط، مستندات لنص، مصغّرات، هوية، تيبوغرافيا)
+## المهارات (٢٧) — الأحدث: جمهور مملوك ونشرة بريدية، سجل الادعاءات والتحقق، ترميم الصور وتكبيرها، محتوى SEO وGEO؛ سكريبت يوتيوب والاحتفاظ، عدة حلقة بودكاست؛ وبحث الإنترنت ومجموعة الإصدار الثاني (ترجمة مرئية، ستوري بورد، Remotion، خرائط، مستندات لنص، مصغّرات، هوية، تيبوغرافيا)
 
 | المهارة | بتعمل إيه | الأصل | بطاقة لصق | مثال |
 |---|---|---|---|---|
@@ -37,6 +37,7 @@
 | [محتوى SEO وGEO](skills/publishing/seo-geo-content/SKILL.ar.md) | يتلاقى في البحث ويتستشهد بيه في إجابات الذكاء: نية، أدلة، خط أساس | مكيّفة · MIT | [بطاقة](paste-cards/seo-geo-content.ar.md) | [مثال](examples/seo-geo-content.md) |
 | [ترميم الصور وتكبيرها](skills/retouching/photo-restoration-upscale/SKILL.ar.md) | إصلاح قبل التكبير، فيتو هوية، إفصاح صادق | أصلية | [بطاقة](paste-cards/photo-restoration-upscale.ar.md) | [مثال](examples/photo-restoration-upscale.md) |
 | [سجل الادعاءات والتحقق](skills/agent/claim-ledger-factcheck/SKILL.ar.md) | كل ادعاء بمصدره، حكم وثقة، إصلاح أو حذف | أصلية | [بطاقة](paste-cards/claim-ledger-factcheck.ar.md) | [مثال](examples/claim-ledger-factcheck.md) |
+| [جمهور مملوك ونشرة بريدية](skills/publishing/owned-audience-newsletter/SKILL.ar.md) | قائمة بالموافقة، سلسلة ترحيب، وصول للإنبوكس، مقاييس صادقة | أصلية | [بطاقة](paste-cards/owned-audience-newsletter.ar.md) | [مثال](examples/owned-audience-newsletter.md) |
 
 ## إزاي تستخدمها — من غير كود
 

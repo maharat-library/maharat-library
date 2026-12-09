@@ -1,0 +1,7 @@
+# Example — Owned Audience & Newsletter / جمهور مملوك ونشرة بريدية
+
+A history creator with 80k platform followers launched a weekly newsletter with one promise: "Every Friday, the primary sources and maps behind that week's video — the documents that never fit in 60 seconds." Signup used double opt-in; the welcome sequence delivered a source archive, his three best videos with their documents, and one reply question. Before the first send he verified SPF/DKIM/DMARC on his own domain and tested the Arabic RTL template in Gmail and Outlook. He announced it once per platform with the archive as the reason to join — no fake deadline. After eight issues the log showed modest opens but steady replies and clicks, which he treated as the real signal, and he exported the list monthly as insurance against provider or platform loss.
+
+---
+
+صانع محتوى تاريخ عنده ٨٠ ألف متابع على المنصات أطلق نشرة أسبوعية بوعد واحد: «كل جمعة، المصادر الأولية والخرائط ورا فيديو الأسبوع — المستندات اللي عمرها ما تسع ٦٠ ثانية». التسجيل بتأكيد مزدوج؛ سلسلة الترحيب سلّمت أرشيف مصادر، وأحسن ٣ فيديوهات بمستنداتهم، وسؤال واحد للرد. قبل أول إرسال تأكد من SPF/DKIM/DMARC على دومينه واختبر قالب العربي RTL في Gmail وOutlook. أعلنها مرة على كل منصة بالأرشيف كسبب للانضمام — من غير موعد نهائي كاذب. بعد ٨ أعداد السجل ورّى فتح متواضع لكن ردود ونقرات ثابتة، عاملها كالإشارة الحقيقية، وصدّر القائمة شهريًا كتأمين ضد خسارة المزوّد أو المنصة.
