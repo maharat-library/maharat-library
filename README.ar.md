@@ -6,7 +6,7 @@
 
 مش تجميعة منسوخة: المهارة بتدخل بس لو ترخيصها يسمح بإعادة الاستخدام (متحقق منه في ملف الترخيص نفسه)، وصاحبها الأصلي منسوب في مجلد المهارة وفي [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md)، والتكييف يعني بناء أنماط وأمثلة من اللغة الهدف لا ترجمة حرفية. اللي ترخيصه مش مؤكد بيبقى **رابط فقط** في [docs/candidates.md](docs/candidates.md) من غير نسخ أي نص منه.
 
-## المهارات (٢٤) — الأحدث: محتوى SEO وGEO؛ سكريبت يوتيوب والاحتفاظ، عدة حلقة بودكاست؛ وبحث الإنترنت ومجموعة الإصدار الثاني (ترجمة مرئية، ستوري بورد، Remotion، خرائط، مستندات لنص، مصغّرات، هوية، تيبوغرافيا)
+## المهارات (٢٥) — الأحدث: ترميم الصور وتكبيرها، محتوى SEO وGEO؛ سكريبت يوتيوب والاحتفاظ، عدة حلقة بودكاست؛ وبحث الإنترنت ومجموعة الإصدار الثاني (ترجمة مرئية، ستوري بورد، Remotion، خرائط، مستندات لنص، مصغّرات، هوية، تيبوغرافيا)
 
 | المهارة | بتعمل إيه | الأصل | بطاقة لصق | مثال |
 |---|---|---|---|---|
@@ -35,6 +35,7 @@
 | [سكريبت يوتيوب والاحتفاظ](skills/writing/youtube-script-retention/SKILL.ar.md) | التغليف أولًا، عقد سداد الافتتاحية، إعادة خطافات الفصول، تدقيق احتفاظ | أصلية | [بطاقة](paste-cards/youtube-script-retention.ar.md) | [مثال](examples/youtube-script-retention.md) |
 | [عدة حلقة بودكاست](skills/audio/podcast-episode-kit/SKILL.ar.md) | زاوية، موجز ضيف، قوس أسئلة، خريطة مونتاج، فصول، ملاحظات، مقاطع | أصلية | [بطاقة](paste-cards/podcast-episode-kit.ar.md) | [مثال](examples/podcast-episode-kit.md) |
 | [محتوى SEO وGEO](skills/publishing/seo-geo-content/SKILL.ar.md) | يتلاقى في البحث ويتستشهد بيه في إجابات الذكاء: نية، أدلة، خط أساس | مكيّفة · MIT | [بطاقة](paste-cards/seo-geo-content.ar.md) | [مثال](examples/seo-geo-content.md) |
+| [ترميم الصور وتكبيرها](skills/retouching/photo-restoration-upscale/SKILL.ar.md) | إصلاح قبل التكبير، فيتو هوية، إفصاح صادق | أصلية | [بطاقة](paste-cards/photo-restoration-upscale.ar.md) | [مثال](examples/photo-restoration-upscale.md) |
 
 ## إزاي تستخدمها — من غير كود
 
