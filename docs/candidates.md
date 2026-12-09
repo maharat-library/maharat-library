@@ -123,3 +123,9 @@ Legend: ✅ adapt allowed (license stated) · 🔗 link-only (license unverified
 | 60 | [rembg](https://github.com/danielgatis/rembg) | Daniel Gatis | Photo / retouching | English | ✅ MIT (verified live 2026-12-09) | 26,074 | Tool to remove image backgrounds locally (Python). Directly useful for thumbnails, posters, product shots. | Arabic background-removal card: local workflow, edge cleanup, thumbnail/poster compositing. |
 
 | 61 | [WebGL-Fluid-Simulation](https://github.com/PavelDoGreat/WebGL-Fluid-Simulation) | Pavel Dobryakov | Design / motion | English | ✅ MIT (verified live 2026-12-09) | 17,006 | Play with fluids in your browser, works on mobile. Interactive animated background material. | Arabic animated-background card: fluid hero sections, recording loops for reels/intros, performance limits. |
+
+| 62 | [rough](https://github.com/rough-stuff/rough) | Preet Shihn | Design / illustration | English | ✅ MIT (verified live 2026-12-09) | 21,594 | Create graphics with a hand-drawn, sketchy appearance (canvas/SVG). | Arabic sketch-style graphics card: hand-drawn diagrams, explainer visuals, storyboard frames. |
+
+| 63 | [tldraw](https://github.com/tldraw/tldraw) | tldraw Inc. | Design / whiteboard | English | ⚠️ Custom tldraw license (verified live 2026-12-09) — not MIT; alternative commercial/non-commercial licenses via tldraw.dev | 51,796 | Infinite-canvas SDK in React for whiteboard/diagram apps. | Link/recommend only until license terms checked for the use case; Arabic whiteboard workflow card can reference it without copying code. |
+
+| 64 | [excalidraw](https://github.com/excalidraw/excalidraw) | Excalidraw | Design / whiteboard | English | ✅ MIT (verified live 2026-12-09) | 137,168 | Virtual whiteboard for sketching hand-drawn-like diagrams. | Arabic explainer-diagram card: hand-drawn diagrams for videos/posts, export settings, Arabic font notes. |
