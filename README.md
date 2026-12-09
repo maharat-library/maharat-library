@@ -6,7 +6,7 @@ Writing · Editing/montage · Color · Audio · Photo & video · Retouching · T
 
 Not a copy-paste collection: a skill enters only if its license permits reuse (verified in the upstream LICENSE), its original author is credited in the skill folder and in [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md), and adaptation means rebuilding patterns and examples for the target language — not literal translation. Anything with an unverified license is **link-only** in [docs/candidates.md](docs/candidates.md); no text is copied from it.
 
-## Skills (25) — latest: photo restoration & upscale, SEO & GEO content; YouTube script & retention, podcast episode kit; plus internet research and the v2 set (subtitles, storyboard, Remotion, maps, document-to-text, thumbnails, identity, typography)
+## Skills (26) — latest: claim ledger fact-check, photo restoration & upscale, SEO & GEO content; YouTube script & retention, podcast episode kit; plus internet research and the v2 set (subtitles, storyboard, Remotion, maps, document-to-text, thumbnails, identity, typography)
 
 | Skill | What it does | Origin | Paste card | Example |
 |---|---|---|---|---|
@@ -36,6 +36,7 @@ Not a copy-paste collection: a skill enters only if its license permits reuse (v
 | [Podcast Episode Kit](skills/audio/podcast-episode-kit/SKILL.md) | Angle, guest brief, question arc, edit map, chapters, show notes, clips | Original | [card](paste-cards/podcast-episode-kit.en.md) | [example](examples/podcast-episode-kit.md) |
 | [SEO & GEO Content](skills/publishing/seo-geo-content/SKILL.md) | Findable in search, citable in AI answers: intent, evidence, baseline | Adapted · MIT | [card](paste-cards/seo-geo-content.en.md) | [example](examples/seo-geo-content.md) |
 | [Photo Restoration & Upscale](skills/retouching/photo-restoration-upscale/SKILL.md) | Repair before upscale, identity vetoes, honest disclosure | Original | [card](paste-cards/photo-restoration-upscale.en.md) | [example](examples/photo-restoration-upscale.md) |
+| [Claim Ledger Fact-Check](skills/agent/claim-ledger-factcheck/SKILL.md) | Every claim sourced, verdict + confidence, fix or cut | Original | [card](paste-cards/claim-ledger-factcheck.en.md) | [example](examples/claim-ledger-factcheck.md) |
 
 ## How to use — no code needed
 
