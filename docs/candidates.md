@@ -121,3 +121,5 @@ Legend: ✅ adapt allowed (license stated) · 🔗 link-only (license unverified
 | 59 | [hallmark](https://github.com/Nutlope/hallmark) | Nutlope | Design / identity | English | ✅ MIT (verified live 2026-12-09) | 68,906 | Anti-AI-slop design skill for Claude Code, Cursor, and Codex. | Arabic anti-slop design card merged with impeccable (#54) vocabulary: one strong design-taste skill, RTL-aware. |
 
 | 60 | [rembg](https://github.com/danielgatis/rembg) | Daniel Gatis | Photo / retouching | English | ✅ MIT (verified live 2026-12-09) | 26,074 | Tool to remove image backgrounds locally (Python). Directly useful for thumbnails, posters, product shots. | Arabic background-removal card: local workflow, edge cleanup, thumbnail/poster compositing. |
+
+| 61 | [WebGL-Fluid-Simulation](https://github.com/PavelDoGreat/WebGL-Fluid-Simulation) | Pavel Dobryakov | Design / motion | English | ✅ MIT (verified live 2026-12-09) | 17,006 | Play with fluids in your browser, works on mobile. Interactive animated background material. | Arabic animated-background card: fluid hero sections, recording loops for reels/intros, performance limits. |
