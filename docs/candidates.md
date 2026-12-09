@@ -163,3 +163,5 @@ Legend: ✅ adapt allowed (license stated) · 🔗 link-only (license unverified
 **Batch 2 status (2026-12-09):** #46 notfair-plugin compared against #45 Illyism/seo-skills and chosen (GEO/AI-citation angle, push 2026-12-08 vs 2026-12-03); adapted as `seo-geo-content` (publishing) with attribution. Candidates #4/#5/#7 licenses and stars verified live and corrected above (#5 is only 2 stars — deprioritized). Library: 24 skills.
 
 | 82 | [Editroom](https://github.com/robbietilton/Editroom) | Robbie Tilton / Wonder Assembly | Editing | English | ✅ MIT (verified live 2026-12-09) | 2,316 | Fast and powerful video editing for Mac (native macOS app). | Arabic Mac-editing card: .room JSON projects, agent-prepared timelines. |
+
+| 83 | [free-claude-code](https://github.com/Alishahryar1/free-claude-code) | Ali Khokhar | Agent / coding | English | ⚠️ AGPL-3.0-only (verified live 2026-12-09) | 78,449 | Use Claude Code, Codex and other coding harnesses with free models/tokens from terminal, IDE, phone or browser. | Arabic free-agent card: link/recommend only, check provider ToS and AGPL before reuse. |
