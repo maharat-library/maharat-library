@@ -1,0 +1,48 @@
+# مكتبة المهارات — Maharat Library
+
+**مهارات إبداعية بالعربي والإنجليزي، منتقاة ومكيّفة مع نسبها لأصحابها — للناس، خصوصًا اللي مش مبرمجين، اللي عاوزين يعملوا شغل أحسن.** النسخة الإنجليزية: [README.md](README.md)
+
+الكتابة · المونتاج · الألوان · الصوت · الصور والفيديو · التعديل · قراءة النصوص — وربما أكثر: النشر والتعلّم ومهارات للوكيل نفسه. كل مهارة موجودة بالعربي والإنجليزي مع بطاقة لصق لغير المبرمجين ومثال عملي.
+
+مش تجميعة منسوخة: المهارة بتدخل بس لو ترخيصها يسمح بإعادة الاستخدام (متحقق منه في ملف الترخيص نفسه)، وصاحبها الأصلي منسوب في مجلد المهارة وفي [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md)، والتكييف يعني بناء أنماط وأمثلة من اللغة الهدف لا ترجمة حرفية. اللي ترخيصه مش مؤكد بيبقى **رابط فقط** في [docs/candidates.md](docs/candidates.md) من غير نسخ أي نص منه.
+
+## حزمة الإطلاق (١٢ مهارة)
+
+| المهارة | بتعمل إيه | الأصل | بطاقة لصق | مثال |
+|---|---|---|---|---|
+| [مُنسّن النصوص العربية](skills/writing/arabic-humanizer/SKILL.ar.md) | إعادة كتابة العربي الآلي ليقرأ بشريًا | مكيّفة · MIT | [بطاقة](paste-cards/arabic-humanizer.ar.md) | [مثال](examples/arabic-humanizer.md) |
+| [هوكس وكابشنز الريلز](skills/writing/reel-hooks-captions/SKILL.ar.md) | تقييم الهوك قبل التصوير وفحص نافذة الكابشن | مكيّفة · MIT | [بطاقة](paste-cards/reel-hooks-captions.ar.md) | [مثال](examples/reel-hooks-captions.md) |
+| [مخرج ريلز السفر](skills/editing/travel-reel-director/SKILL.ar.md) | ماتريال رحلتك ← ريل/كاروسيل مميز بستايل مرجعي | أصلية | [بطاقة](paste-cards/travel-reel-director.ar.md) | [مثال](examples/travel-reel-director.md) |
+| [فيديو الشرح بالعربي](skills/editing/explainer-video-ar/SKILL.ar.md) | سكربت موثّق ← ترجمة كلمة بكلمة ← −١٤ LUFS | مكيّفة · MIT | [بطاقة](paste-cards/explainer-video-ar.ar.md) | [مثال](examples/explainer-video-ar.md) |
+| [وصفات ألوان سينمائية](skills/color/cinematic-color-recipes/SKILL.ar.md) | تصحيح أولًا ثم ثلاث وصفات قابلة للتكرار | أصلية | [بطاقة](paste-cards/cinematic-color-recipes.ar.md) | [مثال](examples/cinematic-color-recipes.md) |
+| [تنظيف الصوت والجهارة](skills/audio/audio-cleanup-loudness/SKILL.ar.md) | تنظيف تعليق الموبايل ومكساج مقاس −١٤ LUFS | أصلية | [بطاقة](paste-cards/audio-cleanup-loudness.ar.md) | [مثال](examples/audio-cleanup-loudness.md) |
+| [مخرج الكاروسيل](skills/photo-video/carousel-director/SKILL.ar.md) | كاروسيل ١٠٨٠×١٣٥٠ بسرد بصري | أصلية | [بطاقة](paste-cards/carousel-director.ar.md) | [مثال](examples/carousel-director.md) |
+| [قائمة تعديل الصور](skills/retouching/photo-retouch-checklist/SKILL.ar.md) | تعديل غير مرئي يحفظ الهوية وفحص ١٠٠٪ | أصلية | [بطاقة](paste-cards/photo-retouch-checklist.ar.md) | [مثال](examples/photo-retouch-checklist.md) |
+| [قراءة النصوص](skills/text-reading/ocr-text-workflow/SKILL.ar.md) | استخراج عربي/إنجليزي قابل للتحقق ومواضع الشك موسومة | أصلية | [بطاقة](paste-cards/ocr-text-workflow.ar.md) | [مثال](examples/ocr-text-workflow.md) |
+| [بوابات مراجعة المحتوى](skills/publishing/content-review-gates/SKILL.ar.md) | ثلاث بوابات بشرية لا يتجاوزها الوكيل | مكيّفة · MIT | [بطاقة](paste-cards/content-review-gates.ar.md) | [مثال](examples/content-review-gates.md) |
+| [تعلّم فاينمان](skills/learning/feynman-teachback/SKILL.ar.md) | تعلّم بالتدريس وكشف الفجوات ثم النقل | أصلية | [بطاقة](paste-cards/feynman-teachback.ar.md) | [مثال](examples/feynman-teachback.md) |
+| [التعلّم النشط](skills/agent/active-learning/SKILL.ar.md) | عند التعثر: ذاكرة ← مصادر ← توصية ← تأكيد ← تسجيل | مكيّفة · MIT | [بطاقة](paste-cards/active-learning.ar.md) | [مثال](examples/active-learning.md) |
+
+## إزاي تستخدمها — من غير كود
+
+١. **بطاقة اللصق (الأسهل):** افتح بطاقة المهارة، انسخ النص، الصقه لوكيلك الذكي (Muse أو أي ذكاء محادثة)، وبعدين ابعت ماتريالك. ده كل التثبيت.
+٢. **مجلد المهارة:** لو وكيلك يدعم المهارات، انسخ `skills/<category>/<skill>/` لمجلد مهاراته؛ `SKILL.ar.md` هي النسخة العربية و`SKILL.md` الإنجليزية.
+٣. **اقرأ الأول:** كل مهارة مكتوب حدودها بصراحة. المهارات بتكتب وتجهّز — **وانت بتراجع وتنشر**. مفيش نشر أو إرسال أو دفع تلقائي، ومفيش مهارة بتطلب كلمات سر.
+
+## أرفف الموارد
+
+الإنسرتات والمصادر المفتوحة · الفيديوهات الأرشيفية والوثائق · الخرائط · صور وموسيقى بدون حقوق ملكية · أدوات التحقق من الملكية في الوسائط · الأيدنتي والألوان والخطوط — كل مصدر بترخيصه وشروطه وأهم الفخاخ: [docs/resources.md](docs/resources.md)
+
+## قواعد المكتبة
+
+١. **الترخيص أولًا:** ما بنكيّفش أو ننسخش غير التراخيص المتساهلة (MIT / MIT-0 / Apache-2.0 / CC0) بعد قراءة ملف الترخيص نفسه.
+٢. **النسب دايمًا:** صاحب المهارة الأصلي ورابطها وترخيصها والكوميت المتحقق منه وإيه اللي غيّرناه.
+٣. **التكييف مش ترجمة:** أنماط وأمثلة من اللغة نفسها.
+٤. **أمان افتراضي:** موافقة قبل أي فعل خارجي، ومفيش طلب كلمات سر.
+٥. **حدود صادقة:** كل مهارة مكتوب بتعمل إيه وحدودها إيه. معايير الانتقاء والأمان: [docs/selection-and-safety.md](docs/selection-and-safety.md)
+
+نصوص المكتبة الأصلية بترخيص MIT ([LICENSE](LICENSE))، والمهارات المكيّفة تحتفظ بترخيصها الأصلي ونسبها.
+
+## ساهم من غير كود
+
+اقترح مهارة أو مصدر يستاهل يدخل المكتبة — هات رابطه وليه شايفه محترم ومفيد، وإحنا نتحقق من الترخيص قبل أي حاجة. التفاصيل: [CONTRIBUTING.md](CONTRIBUTING.md)

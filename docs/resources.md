@@ -1,0 +1,176 @@
+# مصادر وموارد للمبدعين — Creator Resources
+
+Prepared 2026-12-09.
+Curated shelves: inserts & open sources, archival video/documents,
+maps, royalty-free photos & music, media rights-verification tools, and identity/colors/fonts.
+
+**How to read licenses here:** ✅ = terms checked against the source's own license/help page
+(or a dated reading of it) on 2026-12-09 · ⚠️ = per-item license, check every file ·
+🔗 = terms not verified in this pass — link only, verify before use.
+"Free" never means "no conditions": attribution, non-commercial, standalone-resale and
+trademark/people-in-frame limits are noted per entry. Prices change — re-check before quoting.
+
+---
+
+## 1. الإنسرتات والمصادر المفتوحة — Inserts, B-roll & Open Sources
+
+| Resource | What it offers | License / terms | Cost | Creator note |
+|---|---|---|---|---|
+| [Pexels Videos](https://www.pexels.com/videos/) | Stock video B-roll, vertical clips | ✅ Pexels License: free personal + commercial, no attribution required; no selling unaltered copies, no implied endorsement, no trademark use | Free | First stop for travel/city inserts; keep the clip page URL in your project log |
+| [Pixabay Videos](https://pixabay.com/videos/) | Video, GIFs, illustrations, vectors | ✅ Pixabay Content License: free commercial, no attribution; no standalone resale; pre-2019-01-09 uploads are CC0 | Free | One account covers video + music + SFX; some music gets Content ID claims (see §4) |
+| [Coverr](https://coverr.co) | Curated stock video + music, vertical category | ✅ Free commercial/non-commercial, no attribution; no competing service, no AI training/datasets; no model/property releases guaranteed | Freemium | Clean B-roll for backgrounds; check people/logos in frame yourself |
+| [Mixkit](https://mixkit.co) | Stock video, music, SFX, editing templates | ⚠️ Per item: "Free License" = commercial OK, no credit; **"Restricted License" = personal/non-commercial only**; music excludes TV/radio/games/CD-DVD | Free | ⚠️ Trap: not every clip is commercial — read the license label on each item page |
+| [Openverse](https://openverse.org) | Search engine over openly-licensed images + audio (Flickr, Commons, museums, Freesound…) | ⚠️ Per item CC license; filter "Use commercially" + "Modify or adapt"; Openverse does not verify licenses itself | Free | Best discovery layer; always confirm on the original source page |
+| [Wikimedia Commons](https://commons.wikimedia.org) | Photos, video, audio, maps, historical media | ⚠️ Per file: mostly CC BY / CC BY-SA / public domain; attribution + share-alike where stated; no warranty | Free | Great for named places/people/events stock sites don't have; copy the credit line from the file page |
+| [Freesound](https://freesound.org) | Sound effects, ambience, field recordings | ⚠️ Per sound: CC0 (anything), CC BY (credit required), **CC BY-NC (no commercial/monetized use)** | Free (account to download) | Filter to CC0/CC BY for monetized videos; site builds your attribution list |
+| [unDraw](https://undraw.co) | Flat illustrations, recolorable to brand color, SVG/PNG | ✅ Custom license: free commercial + non-commercial, no attribution; no packs/competing service, no AI training; brand logos inside remain trademarks | Free | Instant on-brand inserts for explainers/carousels; set your hex once |
+
+**License safety — الإنسرتات:** A stock license covers copyright in the clip, **not** the people,
+logos, buildings or artwork inside it. Avoid identifiable people/brands in ads, never resell a
+clip standalone, and log source URL + license + download date for every insert you publish.
+
+---
+
+## 2. الفيديوهات الأرشيفية والوثائق — Archival Video & Documents
+
+| Resource | What it offers | License / terms | Cost | Creator note |
+|---|---|---|---|---|
+| [Prelinger Archives (Internet Archive)](https://archive.org/details/prelinger) | ~10k ephemeral/industrial/home films | ⚠️ **Per film**: only items carrying the CC Public Domain Dedication are free to reuse; many are not — archive warns "DO NOT ASSUME" all are public domain; credit appreciated, not required | Free | Check the license link on each film's page; third-party music inside a film may still be protected |
+| [Internet Archive](https://archive.org) | Films, TV, texts, audio, web archives | ⚠️ Per item; uploader-stated licenses vary, some items are in copyright | Free | Use the license filter; "on Archive.org" ≠ public domain |
+| [Library of Congress](https://www.loc.gov) (+ Free to Use sets: loc.gov/free-to-use) | Photos, maps, newspapers, films, recordings | ⚠️ Per item "Rights Advisory": public domain / "no known restrictions" = free; LOC generally doesn't own rights and can't grant permission | Free | Start from the themed Free-to-Use sets to skip most rights checks |
+| [National Archives Catalog (NARA)](https://catalog.archives.gov) | US federal records, photos, film | ✅ Vast majority public domain (federal works), no permission needed, credit appreciated; donated/copyrighted items are the exception | Free | Strong for 20th-century history footage; check item notes for donor material |
+| [NASA Image & Video Library](https://images.nasa.gov) | Space/earth imagery, video, audio | ✅ Generally not copyrighted in the US; acknowledge NASA; **logos/insignia are NOT public domain**; third-party material marked with holder; no implied endorsement | Free | Superb earth/space inserts; never use the meatball/worm logo as your branding |
+| [Smithsonian Open Access](https://www.si.edu/openaccess) | Millions of 2D/3D images, data, some audio | ✅ Items marked **CC0** = any use incl. commercial, no fee/permission; unmarked items = usage conditions, non-commercial only; CC0 covers copyright only, not privacy/trademark | Free | Filter by the CC0 icon; don't use Smithsonian name/logo |
+| [The Met Open Access](https://www.metmuseum.org/hubs/open-access) | 492k+ images of public-domain artworks + collection data | ✅ **CC0**, unrestricted incl. commercial, credit not required (courtesy); only works marked Open Access | Free | Perfect for art/history carousels and covers |
+| [Europeana](https://www.europeana.eu) | European museums/libraries/archives aggregator | ⚠️ Per item rights statement; "Free Reuse" = Public Domain Mark, CC0, CC BY, CC BY-SA; other items may be In Copyright | Free | Use the rights filter first, then verify on the holding institution's page |
+
+**License safety — الأرشيف:** Age alone doesn't clear a work, and digitization doesn't either.
+Trust only the item-level rights statement (CC0 / public domain / no known restrictions),
+screenshot it into your project folder, and remember embedded music/photos inside a film can
+carry separate rights.
+
+---
+
+## 3. الخرائط — Maps
+
+| Resource | What it offers | License / terms | Cost | Creator note |
+|---|---|---|---|---|
+| [OpenStreetMap](https://www.openstreetmap.org) | Detailed world map data + tiles | ✅ Data under **ODbL**: free incl. commercial, **must credit "© OpenStreetMap contributors"** and share-alike for derived databases; tile servers have a usage policy | Free | The default base for city/route maps; put the credit on the map itself, legibly |
+| [Natural Earth](https://www.naturalearthdata.com) | Clean world/regional vector + raster base maps | ✅ **Public domain**: any use incl. commercial, no permission, credit unnecessary ("Made with Natural Earth" optional) | Free | Best-looking country/continent outlines for animated travel maps |
+| [OpenHistoricalMap](https://www.openhistoricalmap.org) | Historical borders/places over time | ✅ **CC0** public domain unless an element is tagged otherwise (tiny fraction); credit appreciated | Free | "How borders changed" sequences without ODbL obligations |
+| [Library of Congress Maps](https://www.loc.gov/maps/) | Historical maps, atlases, city plans | ⚠️ Per item rights advisory (see §2) | Free | Vintage map inserts with real provenance; check each item |
+| [Wikimedia Commons Maps](https://commons.wikimedia.org/wiki/Category:Maps) | Ready-made SVG/PNG maps, blank maps | ⚠️ Per file CC license; many CC BY-SA (credit + share-alike) | Free | Blank SVG country maps you can recolor for carousels |
+| [QGIS](https://qgis.org) | Professional GIS: style, animate, export maps | ✅ Free open source, **GPLv2+** | Free | When you need real map-making, not screenshots; steep but powerful |
+| [MapLibre](https://maplibre.org) | Open-source map rendering libraries (web/mobile) | 🔗 BSD-style license claimed by project — verify in repo before bundling | Free | For interactive/animated maps in web projects |
+| David Rumsey Map Collection | High-res historical maps | 🔗 Terms vary by item — verify before commercial use | Free to view | Gorgeous old maps; treat as reference until license confirmed |
+
+**License safety — الخرائط:** Never screenshot Google/Apple Maps for published work — their
+terms don't grant that. Use OSM (with credit), Natural Earth, or OHM data instead, and be
+careful with disputed borders: state which boundary dataset you used.
+
+---
+
+## 4. صور وموسيقى بدون حقوق ملكية — Royalty-Free Photos & Music
+
+### Photos — الصور
+
+| Resource | What it offers | License / terms | Cost | Creator note |
+|---|---|---|---|---|
+| [Pexels Photos](https://www.pexels.com) | Stock photos + video | ✅ Free commercial, no attribution; no unaltered resale / trademark / implied endorsement | Free | Everyday first stop |
+| [Unsplash](https://unsplash.com) | High-quality curated photos | ✅ Unsplash License: free commercial, no attribution (appreciated); no compiling a competing service; Unsplash+ is the paid tier with legal protection | Freemium | Best photographic quality; free tier has no model/property releases |
+| [Pixabay Photos](https://pixabay.com) | Photos, illustrations, vectors | ✅ Content License: free commercial, no attribution; no standalone sale; recognizable trademarks restrict commercial use | Free | Widest media types in one place |
+| [Openverse](https://openverse.org) / [Wikimedia Commons](https://commons.wikimedia.org) | Openly-licensed photo search | ⚠️ Per-item CC; filter commercial + modify | Free | For specific subjects stock sites lack |
+| Smithsonian / Met Open Access (§2) | Museum imagery | ✅ CC0 where marked | Free | Art, history, science visuals with zero friction |
+
+### Music & SFX — الموسيقى والمؤثرات
+
+| Resource | What it offers | License / terms | Cost | Creator note |
+|---|---|---|---|---|
+| [YouTube Audio Library](https://www.youtube.com/audiolibrary) | Production music + SFX in YouTube Studio | ✅ YouTube says tracks are copyright-safe and **won't be claimed via Content ID**; some tracks are CC and **require attribution in the description** (filter "Attribution required/not required"); monetization OK in Partner Programme | Free (YouTube account) | Safest music for YouTube specifically; YouTube doesn't vouch for use off-platform |
+| [Pixabay Music](https://pixabay.com/music/) | Music + SFX | ✅ Content License, free commercial, no attribution — ⚠️ **but some contributors register tracks in Content ID, so legal use can still get an automated claim**; dispute with track title + Pixabay URL + license summary link | Free | Keep the track page URL saved to dispute claims fast |
+| [Mixkit Music/SFX](https://mixkit.co) | Music tracks + sound effects | ⚠️ Free License: commercial online use, no credit; music excludes TV/radio/games/CD-DVD; SFX more permissive; no registering items in rights systems | Free | Good SFX shelf; mind the music exclusions |
+| [Bensound](https://www.bensound.com) | Background music | ⚠️ Free License **with attribution**: online videos free to watch only; attribution text is **single-use (1 video)** with a unique code — re-download per video; ads/client work need paid license; claims cleared by exact attribution text | Freemium | ⚠️ Classic trap: reusing one attribution code across videos triggers claims |
+| [Freesound](https://freesound.org) | SFX/ambience/loops | ⚠️ CC0 / CC BY / **CC BY-NC (not for monetized work)** per sound | Free | Filter licenses before downloading |
+| [Coverr Music](https://coverr.co) | Stock music | ✅ Free commercial, no attribution; no AI training/competing service | Freemium | Pairs with its video library |
+| Incompetech (Kevin MacLeod) | Large instrumental catalog | 🔗 Historically CC BY (attribution) with paid no-credit option — verify current terms per track | Freemium | Verify before relying; credit format matters |
+| Uppbeat / Epidemic Sound / Artlist | Curated creator music libraries | 🔗 Subscription licenses with safelisting/Content ID handling — terms not verified in this pass | Paid/freemium | Paid route when claims cost more than the subscription |
+
+**License safety — الصور والموسيقى:** "Royalty-free" ≠ "rights-free". For music, the real risk
+is Content ID: prefer YouTube Audio Library on YouTube, keep license proof (track URL,
+attribution code, download date) for everything else, and never trust "no copyright music"
+re-upload channels — YouTube explicitly doesn't stand behind those.
+
+---
+
+## 5. أدوات التحقق من الملكية في الوسائط — Media Ownership & Rights Verification
+
+| Tool | What it does | Terms / cost | Creator note |
+|---|---|---|---|
+| [Content Credentials Verify](https://contentcredentials.org/verify) | Reads C2PA provenance manifest: who made/edited a file, AI involvement | ✅ Free official verifier, no account | Absence of credentials proves nothing — metadata can be stripped |
+| [TinEye](https://tineye.com) | Reverse image search: exact/edited copies, oldest appearance | Freemium: web search free for non-commercial use, no account; commercial/API paid | Best for "where did this image come from / who copied mine" |
+| Google Lens | Reverse/visual search, similar images, source pages | Free | Fast first check; results skew to similar, not identical |
+| Yandex Images | Reverse image search, often stronger on faces/places | Free | Useful second opinion alongside TinEye/Lens |
+| [InVID / WeVerify plugin](https://www.invid-project.eu/tools-and-services/invid-verification-plugin/) | Video keyframes → reverse search, metadata, forensic filters | ✅ Free, open source (MIT); some beta tools need registration | The fact-checkers' standard for viral-clip verification |
+| [ExifTool](https://exiftool.org) | Read/write EXIF/IPTC/XMP metadata locally (dates, device, GPS, copyright fields) | ✅ Free open source (GPL/Artistic, same terms as Perl) | Metadata is editable — evidence, not proof; also use it to embed your own copyright info |
+| YouTube Studio Copyright check | Pre-publish Content ID scan of your upload | Free with channel | Catch music claims before publishing, not after |
+| [Openverse](https://openverse.org) / Commons file pages | License + attribution lookup for openly-licensed media | Free | Verify the license at the original source, not a re-upload |
+| FotoForensics | Error-level analysis etc. for edited-image clues | 🔗 Free tier terms not verified in this pass | Heuristic only — never present as proof of manipulation |
+
+**License safety — التحقق:** No single tool proves ownership. Combine reverse search (earliest
+copy) + metadata + C2PA + the license page, keep your original RAW/project files and export
+logs, and embed copyright metadata in your own published work.
+
+---
+
+## 6. الأيدنتي والألوان والخطوط — Identity, Colors & Fonts
+
+### Identity / branding — الهوية
+
+| Resource | What it offers | License / terms | Cost | Creator note |
+|---|---|---|---|---|
+| [Penpot](https://penpot.app) | Browser design/prototyping (Figma alternative), design tokens | ✅ Open source **MPL-2.0**; cloud free tier + paid plans; self-host free | Freemium | Build logo/brand boards without lock-in |
+| Inkscape | Vector/logo editing | 🔗 GPL open source (verify version terms) | Free | Logo vector work, SVG-native |
+| [unDraw](https://undraw.co) | Brand-colorable illustrations | ✅ Free commercial, no attribution (see §1) | Free | Consistent illustration style for a channel identity |
+| Lucide / Heroicons | Icon sets | 🔗 ISC / MIT respectively (verify in repos) | Free | Clean UI/social icons; check trademark icons separately |
+| Simple Icons | Brand logos as SVG | 🔗 CC0 for the icons, but **trademarks belong to their owners** | Free | ⚠️ CC0 file ≠ right to use a brand's logo commercially |
+
+### Colors — الألوان
+
+| Resource | What it offers | License / terms | Cost | Creator note |
+|---|---|---|---|---|
+| [Coolors](https://coolors.co) | Palette generator, image picker, contrast checker | Freemium: free 5-color palettes; Pro paid (price checked Nov 2026 readings: ~$3/mo billed yearly — re-check) | Freemium | Fastest palette workflow; export hex for brand sheet |
+| Adobe Color | Color wheel, harmony rules, palette library | 🔗 Free with Adobe account — terms not verified in this pass | Free | Good for harmony-rule palettes |
+| Khroma | AI palette generator trained on your picks | 🔗 Terms not verified in this pass | Free | Personalized palette suggestions |
+| Color Hunt | Curated palette feed | 🔗 Terms not verified in this pass | Free | Inspiration feed; verify before commercial brand use |
+| WebAIM Contrast Checker | Text/background contrast ratios (accessibility) | Free | Free | Check caption/cover text readability before publishing |
+
+### Fonts — الخطوط (Arabic first)
+
+| Resource | What it offers | License / terms | Cost | Creator note |
+|---|---|---|---|---|
+| [Google Fonts](https://fonts.google.com) (Arabic subset) | Cairo, Tajawal, Almarai, IBM Plex Sans Arabic, Alexandria, Readex Pro, Noto Kufi/Naskh Arabic, Amiri… | ✅ Listed families under **SIL Open Font License 1.1**: free commercial incl. logos/print/apps/video; cannot sell font files alone; modified versions keep OFL + reserved-name rules | Free | Safest Arabic font source; download from Google Fonts itself, keep the OFL.txt with brand files |
+| Cairo (Mohamed Gaber) | Kufi-based Arabic + Latin, wide weights | ✅ SIL OFL 1.1 via Google Fonts | Free | Headlines/covers; one family covers AR+EN |
+| Tajawal / Almarai (Boutros) | Clean modern Arabic sans | ✅ SIL OFL 1.1 via Google Fonts | Free | UI/body text, friendly brand tone |
+| IBM Plex Sans Arabic | Neutral bilingual corporate sans | ✅ SIL OFL 1.1 (license file in IBM Plex repo) | Free | Pairs natively with IBM Plex Sans for English |
+| Amiri / Noto Naskh Arabic | Classical naskh for long text | ✅ SIL OFL via Google Fonts | Free | Books, quotes, formal/heritage identities |
+| Fontpair / similar pairing guides | Font combination suggestions | 🔗 Terms not verified in this pass | Free | Ideas only — always get the font from its official source |
+
+**License safety — الهوية والألوان والخطوط:** A free font file from a random download site is
+not proof of license — get fonts from Google Fonts/foundry and archive the license file.
+OFL allows logo use, but your logo's trademarkability is separate. Icon/logo packs: the file
+license never transfers the depicted brand's trademark rights.
+
+---
+
+## ⚠️ أهم الفخاخ — Top license traps found
+
+1. **Mixkit "Restricted" items** look free but are personal-use only.
+2. **Bensound free attribution is single-use per video** — reuse triggers Content ID claims.
+3. **Pixabay music can still get Content ID claims** despite a valid license; keep proof to dispute.
+4. **Prelinger/Archive.org ≠ all public domain** — per-item rights check is mandatory.
+5. **Stock licenses don't clear people/logos/property in frame**, and ban standalone resale + trademark use.
+6. **NASA logos are not public domain** even though NASA imagery generally is.
+7. **CC BY-NC** (Freesound/Openverse) forbids monetized/commercial use; **CC BY-SA** forces share-alike.
+8. **OSM maps require visible credit** (ODbL); Google/Apple map screenshots are not licensed for publishing.
+9. **Simple Icons CC0 ≠ trademark permission** for the brands depicted.
+10. **C2PA/metadata absence proves nothing** — both can be stripped; combine verification methods.
