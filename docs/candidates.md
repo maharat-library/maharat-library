@@ -365,3 +365,5 @@ Legend: ✅ adapt allowed (license stated) · 🔗 link-only (license unverified
 | 195 | [MuseLink](https://github.com/Aenvo/MuseLink) | Aenvo | Agent / connector | English | ✅ MIT (verified live 2026-12-10) | 615 | Connects Muse to Windows/Linux/macOS via official custom connector. | Arabic agent-device card; security caution. |
 
 | 196 | [browser-use](https://github.com/browser-use/browser-use) | browser-use | Agent / browser automation | English | ✅ MIT (verified live 2026-12-10) | 123,186 | Browser infrastructure for AI agents to navigate sites and complete tasks. Caution: respect site terms/rate limits; do not use to bypass access controls. | Arabic agent-browsing card with ToS guardrails. |
+
+| 197 | [explainer-video (kaomei)](https://github.com/kaomei/explainer-video) | kaomei | Video / explainer studio | English/Chinese | ✅ MIT (verified live 2026-12-10) | 210 | One prompt to 1080p code-built explainer/launch video, 100 pure-code styles (Three.js/WebGL/Canvas), 16:9 + 9:16, $0 API cost. Young repo (created 2026-12-06), watch quality; distinct from candidate #2. | Arabic code-explainer card for history/economics explainers, RTL text checks. |
