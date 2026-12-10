@@ -298,3 +298,21 @@ Legend: ✅ adapt allowed (license stated) · 🔗 link-only (license unverified
 | 163 | [MinerU](https://github.com/opendatalab/MinerU) | OpenDataLab | Text reading / documents | Chinese/English | ⚠️ Apache-2.0 with additional commercial thresholds (LICENSE.md read live 2026-12-10) | 84,984 | Transforms complex PDFs and Office docs into LLM-ready Markdown/JSON. Check additional terms before large commercial use. | Arabic document-to-markdown card: tables, formulas, OCR quality checks. |
 
 | 164 | [awesome-llm-apps / open-capture](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/plugins/open-capture) | Shubham Saboo | Agents / apps | English | ✅ Apache-2.0 (LICENSE read live 2026-12-10) | 147,490 | 100+ AI agents, skills and RAG apps; open-capture plugin for Claude/Codex. | Arabic capture-to-agent card: safe capture, privacy, workflow. |
+
+| 165 | [video-use](https://github.com/browser-use/video-use) | browser-use | Editing / agents | English | ✅ MIT (verified at source 2026-12-10) | 32,142 | Official agent video-editing skill from 24fps mining. | Arabic agent-editing card with QC gates. |
+
+| 166 | [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | Vincentwei1021 | Editing / shot recipes | Chinese/English | ✅ Apache-2.0 (verified at source 2026-12-10) | 26,167 | 152 shot-recipe cards with previews. | Arabic shot-recipe cards, original examples. |
+
+| 167 | [gsap-skills](https://github.com/greensock/gsap-skills) | GreenSock | Motion / GSAP | English | ✅ MIT (verified at source 2026-12-10) | 19,749 | Official GSAP agent skills. | Arabic GSAP motion card. |
+
+| 168 | [earshot](https://github.com/Leonxlnx/earshot) | Leonxlnx | Audio / QC | English | ✅ MIT (verified at source 2026-12-10) | 6,816 | Agent hears/measures its film for QC. | Arabic audio/pacing QC card. |
+
+| 169 | [motion-design-skill](https://github.com/LottieFiles/motion-design-skill) | LottieFiles | Motion principles | English | ✅ MIT (verified at source 2026-12-10) | 4,374 | Official motion-design principles for agents. | Arabic motion-principles card. |
+
+| 170 | [snapcn](https://github.com/shadcn-labs/snapcn) | shadcn-labs | Motion / components | English | ✅ MIT (verified at source 2026-12-10) | 791 | Remotion component registry. | Arabic component/recipes card. |
+
+| 171 | [awesome-ai-motion](https://github.com/gongnyang/awesome-ai-motion) | gongnyang | Motion techniques | Chinese/English | ✅ MIT (verified at source 2026-12-10) | 409 | 637 motion techniques with reference clips. | Arabic technique index with rights notes. |
+
+| 172 | [motion-design-skills](https://github.com/iart-ai/motion-design-skills) | iart-ai | Motion design | English | ✅ MIT (verified at source 2026-12-10) | 313 | Motion fundamentals, engines and brand elements. | Arabic motion system card. |
+
+| 173 | [persian-video-skill](https://github.com/Mrmppro/persian-video-skill) | Mrmppro | Video / RTL | Persian | ✅ MIT (verified at source 2026-12-10) | 16 | RTL/Farsi captions precedent; small project, verify quality. | Arabic RTL captions original skill. |
