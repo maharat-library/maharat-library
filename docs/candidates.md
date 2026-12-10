@@ -331,3 +331,5 @@ Legend: ✅ adapt allowed (license stated) · 🔗 link-only (license unverified
 | 178 | [ip-as-logo-skill](https://github.com/s1dashu/ip-as-logo-skill) | s1dashu | Design / logo | English/Chinese | ✅ MIT (LICENSE read live 2026-12-10) | 6,861 | Highly simplified rounded mascot/IP logos. | Arabic mascot-logo card; trademark caution. |
 
 | 179 | [imagegen-frontend-web](https://github.com/Leonxlnx/imagegen-skills/tree/main/skills/imagegen-frontend-web) | Leonxlnx | Design / web | English | ✅ MIT (LICENSE read live 2026-12-10) | 150 | Design website comps with image generation. | Arabic website-comp design card. |
+
+| 180 | [superpowers](https://github.com/obra/superpowers) | obra | Development / agent workflow | English | ✅ MIT (LICENSE read live 2026-12-10) | 335,854 | Agentic software-development methodology: planning, subagent-driven development, worktrees, systematic debugging, TDD, code review, verification before completion. | Arabic agent-workflow cards for planning/debugging/verification; developer-facing, not a general creator skill. |
