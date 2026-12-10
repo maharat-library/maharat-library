@@ -363,3 +363,5 @@ Legend: ✅ adapt allowed (license stated) · 🔗 link-only (license unverified
 | 194 | [oil-cover](https://github.com/oil-oil/oil-cover) | oil-oil | Thumbnail / cover | Chinese | ✅ MIT (LICENSE read live 2026-12-10) | 342 | Video cover/thumbnail skill from frames; small but specialized. | Arabic cover-from-frame card. |
 
 | 195 | [MuseLink](https://github.com/Aenvo/MuseLink) | Aenvo | Agent / connector | English | ✅ MIT (verified live 2026-12-10) | 615 | Connects Muse to Windows/Linux/macOS via official custom connector. | Arabic agent-device card; security caution. |
+
+| 196 | [browser-use](https://github.com/browser-use/browser-use) | browser-use | Agent / browser automation | English | ✅ MIT (verified live 2026-12-10) | 123,186 | Browser infrastructure for AI agents to navigate sites and complete tasks. Caution: respect site terms/rate limits; do not use to bypass access controls. | Arabic agent-browsing card with ToS guardrails. |
