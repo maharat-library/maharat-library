@@ -335,3 +335,31 @@ Legend: ✅ adapt allowed (license stated) · 🔗 link-only (license unverified
 | 180 | [superpowers](https://github.com/obra/superpowers) | obra | Development / agent workflow | English | ✅ MIT (LICENSE read live 2026-12-10) | 335,854 | Agentic software-development methodology: planning, subagent-driven development, worktrees, systematic debugging, TDD, code review, verification before completion. | Arabic agent-workflow cards for planning/debugging/verification; developer-facing, not a general creator skill. |
 
 | 181 | [FreeToken-Bots](https://github.com/limin112/min-skill/tree/main/skills/FreeToken-Bots) | limin112 | Agent / free models | Chinese/English | 🔗 No LICENSE file found (checked live 2026-12-10) — link/recommend only, do not copy | 837 | Free-model radar, quota tracker and zero-cost router for OpenRouter free models + OpenCode Zen free models via OpenCode; failover only between free models, respects Zen client rule. Needs OpenRouter API key + OpenCode install; some free models may use data for improvement. Overlaps candidate #52. | Arabic free-model routing card: setup, quota discipline, privacy caution. |
+
+| 182 | [scarlet](https://github.com/Forward-Future/scarlet) | Forward-Future | Video editing / AI editor | English | ✅ MIT (verified live 2026-12-10) | 1,847 | AI video editor for macOS/Windows, actively developed. | Arabic AI-editor workflow card. |
+
+| 183 | [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | OpenMontageInc | Video production / agentic | English | 🔗 AGPL-3.0 (verified live 2026-12-10) — link/recommend only | 86,832 | Agentic video production system, 12 pipelines, 100+ tools. | Arabic agentic-video pipeline card; AGPL caution. |
+
+| 184 | [OpenCut](https://github.com/OpenCut-app/OpenCut) | OpenCut-app | Video editing | English | ✅ MIT (verified live 2026-12-10) | 100,242 | Open-source CapCut alternative. | Arabic open-editor card. |
+
+| 185 | [openscreen](https://github.com/getopenscreen/openscreen) | getopenscreen | Screen recording | English | ✅ MIT (verified live 2026-12-10) | 9,243 | Free GPU-accelerated screen recorder, no watermark/subscription. | Arabic demo-recording card. |
+
+| 186 | [MuseTalk](https://github.com/TMElyralab/MuseTalk) | TMElyralab | Dubbing / lip-sync | English/Chinese | ✅ MIT (verified live 2026-12-10) | 7,193 | Real-time lip synchronization. Consent caution for faces/voices. | Arabic dubbing card with consent rules. |
+
+| 187 | [DeepFilterNet](https://github.com/Rikorose/DeepFilterNet) | Rikorose | Audio cleanup | English | ✅ MIT/Apache-2.0 dual (LICENSE read live 2026-12-10) | 5,208 | Deep-filtering noise suppression. | Arabic voice-cleanup card. |
+
+| 188 | [FunClip](https://github.com/modelscope/FunClip) | modelscope | Clipping / subtitles | Chinese/English | ✅ MIT (verified live 2026-12-10) | 6,688 | FunASR transcription + LLM-assisted clipping, local UI. | Arabic long-to-clips card. |
+
+| 189 | [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | kajisho5 | Agent / FFmpeg | English | ✅ MIT (verified live 2026-12-10) | 15,694 | 41 FFmpeg tools for coding agents + MCP server. | Arabic agent-FFmpeg card. |
+
+| 190 | [PySceneDetect](https://github.com/Breakthrough/PySceneDetect) | Breakthrough | Video analysis | English | ✅ BSD-3-Clause (verified live 2026-12-10) | 5,803 | Scene cut/transition detection library. | Arabic scene-detection card. |
+
+| 191 | [VideoLingo](https://github.com/Huanshere/VideoLingo) | Huanshere | Subtitles / dubbing | Chinese/English | ✅ Apache-2.0 (verified live 2026-12-10) | 19,574 | Subtitle cutting, translation, alignment and dubbing pipeline. | Arabic video-translation card. |
+
+| 192 | [openshorts](https://github.com/mutonby/openshorts) | mutonby | Shorts / clipping | English | ✅ MIT (verified live 2026-12-10) | 10,416 | Long video to 9:16 shorts, AI moments + face tracking. | Arabic shorts-from-long card. |
+
+| 193 | [sam2](https://github.com/facebookresearch/sam2) | facebookresearch | Segmentation | English | ✅ Apache-2.0 (verified live 2026-12-10) | 20,327 | Segment Anything 2 inference for video object/person isolation. | Arabic object-isolation card. |
+
+| 194 | [oil-cover](https://github.com/oil-oil/oil-cover) | oil-oil | Thumbnail / cover | Chinese | ✅ MIT (LICENSE read live 2026-12-10) | 342 | Video cover/thumbnail skill from frames; small but specialized. | Arabic cover-from-frame card. |
+
+| 195 | [MuseLink](https://github.com/Aenvo/MuseLink) | Aenvo | Agent / connector | English | ✅ MIT (verified live 2026-12-10) | 615 | Connects Muse to Windows/Linux/macOS via official custom connector. | Arabic agent-device card; security caution. |
