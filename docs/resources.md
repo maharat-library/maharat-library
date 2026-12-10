@@ -60,8 +60,8 @@ carry separate rights.
 | [OpenHistoricalMap](https://www.openhistoricalmap.org) | Historical borders/places over time | ✅ **CC0** public domain unless an element is tagged otherwise (tiny fraction); credit appreciated | Free | "How borders changed" sequences without ODbL obligations |
 | [Library of Congress Maps](https://www.loc.gov/maps/) | Historical maps, atlases, city plans | ⚠️ Per item rights advisory (see §2) | Free | Vintage map inserts with real provenance; check each item |
 | [Wikimedia Commons Maps](https://commons.wikimedia.org/wiki/Category:Maps) | Ready-made SVG/PNG maps, blank maps | ⚠️ Per file CC license; many CC BY-SA (credit + share-alike) | Free | Blank SVG country maps you can recolor for carousels |
-| [QGIS](https://qgis.org) | Professional GIS: style, animate, export maps | ✅ Free open source, **GPLv2+** | Free | When you need real map-making, not screenshots; steep but powerful |
-| [MapLibre](https://maplibre.org) | Open-source map rendering libraries (web/mobile) | 🔗 BSD-style license claimed by project — verify in repo before bundling | Free | For interactive/animated maps in web projects |
+| [QGIS](https://qgis.org) | Professional GIS: style, animate, export maps | ⚠️ Free open source, **GPL-2.0** (COPYING read live 2026-12-10; link/recommend only) | Free | When you need real map-making, not screenshots; steep but powerful |
+| [MapLibre](https://maplibre.org) | Open-source map rendering libraries (web/mobile) | ✅ **BSD-3-Clause** (LICENSE.txt read live 2026-12-10 in maplibre/maplibre-gl-js); map-data attribution still applies | Free | For interactive/animated maps in web projects |
 | David Rumsey Map Collection | High-res historical maps | 🔗 Terms vary by item — verify before commercial use | Free to view | Gorgeous old maps; treat as reference until license confirmed |
 
 **License safety — الخرائط:** Never screenshot Google/Apple Maps for published work — their

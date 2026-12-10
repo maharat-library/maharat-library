@@ -1,0 +1,7 @@
+# Example — Creator Analytics / تحليلات صانع المحتوى
+
+A creator with a personal site and a small newsletter wrote three decisions before touching a dashboard: keep or cut the weekly history series, which platform actually sends subscribers, and whether the subscribe page converts. Primary metrics: signups per 1,000 visits, signups by UTM source, and subscribe-page conversion. Cookie-free aggregate analytics went in — privacy posture in one sentence, no banner. Four quiet weeks set the baseline. The monthly review then showed the surprise: short clips brought 70% of visits but almost no signups, while one long post a month brought fewer visits and most subscribers. Views reported; signups decided. The series stayed, the clips became trailers pointing at it, and the viral outlier was reported on its own line instead of inflating the average.
+
+---
+
+صانع محتوى عنده موقع شخصي ونشرة صغيرة كتب تلات قرارات قبل ما يلمس لوحة: يكمل سلسلة التاريخ الأسبوعية ولا يقطعها، أي منصة بتبعت مشتركين فعلًا، وصفحة الاشتراك بتحوّل ولا لأ. المقاييس الأساسية: اشتراكات لكل ١٠٠٠ زيارة، اشتراكات حسب مصدر UTM، وتحويل صفحة الاشتراك. دخلت تحليلات تجميعية من غير كوكيز — موقف خصوصية في جملة واحدة، من غير بانر. أربع أسابيع هادية عملت خط الأساس. المراجعة الشهرية ورّت المفاجأة: المقاطع القصيرة جابت ٧٠٪ من الزيارات وتقريبًا صفر اشتراكات، بينما منشور طويل واحد في الشهر جاب زيارات أقل وأغلب المشتركين. المشاهدات بلّغت؛ الاشتراكات قررت. السلسلة فضلت، والمقاطع بقت إعلانات تشاور عليها، والفيروسي اتبلّغ في سطر لوحده بدل ما ينفخ المتوسط.
