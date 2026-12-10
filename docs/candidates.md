@@ -317,20 +317,17 @@ Legend: ✅ adapt allowed (license stated) · 🔗 link-only (license unverified
 
 | 173 | [persian-video-skill](https://github.com/Mrmppro/persian-video-skill) | Mrmppro | Video / RTL | Persian | ✅ MIT (verified at source 2026-12-10) | 16 | RTL/Farsi captions precedent; small project, verify quality. | Arabic RTL captions original skill. |
 
-| 174 | [muse-grok-x-search](https://github.com/kgmkm/muse-grok-x-search) | kgmkm | Research / X | Japanese/English | ✅ MIT (LICENSE read live 2026-12-10) | 639 | X search via Grok Build CLI; requires SuperGrok/X Premium or XAI_API_KEY and sign-in. | Arabic X-reaction research card; paid-plan caution. |
 
-| 175 | [x-post-reader](https://github.com/escape9th/x-post-reader) | escape9th | Research / X | Chinese/English | ✅ MIT (LICENSE read live 2026-12-10) | 232 | Read X posts/replies/threads/search without login or API key via public FxEmbed mirrors; installed locally and tested 2026-12-10. | Arabic X reader card; mirror/ToS caution, read-only. |
+| 174 | [x-post-reader](https://github.com/escape9th/x-post-reader) | escape9th | Research / X | Chinese/English | ✅ MIT (LICENSE read live 2026-12-10) | 232 | Read X posts/replies/threads/search without login or API key via public FxEmbed mirrors; installed locally and tested 2026-12-10. | Arabic X reader card; mirror/ToS caution, read-only. |
 
-| 176 | [guizang-material-illustration](https://github.com/op7418/guizang-material-illustration) | op7418 | Photo / illustration | Chinese | ⚠️ No LICENSE file (checked live 2026-12-10) — link/recommend only | 1,312 | Material-style explanatory illustrations and chart beautification. | Original Arabic infographic card; do not copy. |
+| 175 | [guizang-material-illustration](https://github.com/op7418/guizang-material-illustration) | op7418 | Photo / illustration | Chinese | ⚠️ No LICENSE file (checked live 2026-12-10) — link/recommend only | 1,312 | Material-style explanatory illustrations and chart beautification. | Original Arabic infographic card; do not copy. |
 
-| 177 | [ai-product-photography-skill](https://github.com/beatra-ai/ai-product-photography-skill) | beatra-ai | Photo / commerce | Chinese/English | ✅ MIT No Attribution (LICENSE read live 2026-12-10) | 21 | Turn a real product photo into ecommerce studio/lifestyle/hero shots; very small project, verify quality. | Arabic product-photo card with truthful-product caution. |
 
-| 178 | [gpt-image (GPT-Image2-Skill)](https://github.com/wuyoscar/GPT-Image2-Skill/tree/main/skills/gpt-image) | wuyoscar | Photo / generation | Chinese/English | ✅ MIT (LICENSE read live 2026-12-10) | 6,327 | GPT Image prompt gallery/skill/CLI for OpenAI image generation and editing; may need paid OpenAI service. | Arabic image-prompt card; cost/API caution. |
 
-| 179 | [get-prompt-from-image (GPT-Image2-Skill)](https://github.com/wuyoscar/GPT-Image2-Skill/tree/main/skills/get-prompt-from-image) | wuyoscar | Photo / prompt | Chinese/English | ✅ MIT (LICENSE read live 2026-12-10) | 6,327 | Extract a reusable generation prompt from an image. | Arabic reverse-prompt card; rights caution. |
+| 176 | [get-prompt-from-image (GPT-Image2-Skill)](https://github.com/wuyoscar/GPT-Image2-Skill/tree/main/skills/get-prompt-from-image) | wuyoscar | Photo / prompt | Chinese/English | ✅ MIT (LICENSE read live 2026-12-10) | 6,327 | Extract a reusable generation prompt from an image. | Arabic reverse-prompt card; rights caution. |
 
-| 180 | [imagegen-frontend-mobile](https://github.com/Leonxlnx/imagegen-skills/tree/main/skills/imagegen-frontend-mobile) | Leonxlnx | Design / mobile | English | ✅ MIT (LICENSE read live 2026-12-10) | 150 | Design mobile app screens with image generation. | Arabic mobile-screen design card. |
+| 177 | [imagegen-frontend-mobile](https://github.com/Leonxlnx/imagegen-skills/tree/main/skills/imagegen-frontend-mobile) | Leonxlnx | Design / mobile | English | ✅ MIT (LICENSE read live 2026-12-10) | 150 | Design mobile app screens with image generation. | Arabic mobile-screen design card. |
 
-| 181 | [ip-as-logo-skill](https://github.com/s1dashu/ip-as-logo-skill) | s1dashu | Design / logo | English/Chinese | ✅ MIT (LICENSE read live 2026-12-10) | 6,861 | Highly simplified rounded mascot/IP logos. | Arabic mascot-logo card; trademark caution. |
+| 178 | [ip-as-logo-skill](https://github.com/s1dashu/ip-as-logo-skill) | s1dashu | Design / logo | English/Chinese | ✅ MIT (LICENSE read live 2026-12-10) | 6,861 | Highly simplified rounded mascot/IP logos. | Arabic mascot-logo card; trademark caution. |
 
-| 182 | [imagegen-frontend-web](https://github.com/Leonxlnx/imagegen-skills/tree/main/skills/imagegen-frontend-web) | Leonxlnx | Design / web | English | ✅ MIT (LICENSE read live 2026-12-10) | 150 | Design website comps with image generation. | Arabic website-comp design card. |
+| 179 | [imagegen-frontend-web](https://github.com/Leonxlnx/imagegen-skills/tree/main/skills/imagegen-frontend-web) | Leonxlnx | Design / web | English | ✅ MIT (LICENSE read live 2026-12-10) | 150 | Design website comps with image generation. | Arabic website-comp design card. |
