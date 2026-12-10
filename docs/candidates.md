@@ -316,3 +316,7 @@ Legend: ✅ adapt allowed (license stated) · 🔗 link-only (license unverified
 | 172 | [motion-design-skills](https://github.com/iart-ai/motion-design-skills) | iart-ai | Motion design | English | ✅ MIT (verified at source 2026-12-10) | 313 | Motion fundamentals, engines and brand elements. | Arabic motion system card. |
 
 | 173 | [persian-video-skill](https://github.com/Mrmppro/persian-video-skill) | Mrmppro | Video / RTL | Persian | ✅ MIT (verified at source 2026-12-10) | 16 | RTL/Farsi captions precedent; small project, verify quality. | Arabic RTL captions original skill. |
+
+| 174 | [muse-grok-x-search](https://github.com/kgmkm/muse-grok-x-search) | kgmkm | Research / X | Japanese/English | ✅ MIT (LICENSE read live 2026-12-10) | 639 | X search via Grok Build CLI; requires SuperGrok/X Premium or XAI_API_KEY and sign-in. | Arabic X-reaction research card; paid-plan caution. |
+
+| 175 | [x-post-reader](https://github.com/escape9th/x-post-reader) | escape9th | Research / X | Chinese/English | ✅ MIT (LICENSE read live 2026-12-10) | 232 | Read X posts/replies/threads/search without login or API key via public FxEmbed mirrors; installed locally and tested 2026-12-10. | Arabic X reader card; mirror/ToS caution, read-only. |
