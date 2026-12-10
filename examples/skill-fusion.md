@@ -1,0 +1,7 @@
+# Example — Skill Fusion / دمج المهارات
+
+A creator's agent had three subtitle tools and still shipped captions with drifting Arabic names. The gap was named first: name accuracy on Arabic speech. One candidate duplicated the trusted transcriber and was dropped; another hid its diarization behind a paid tier and was excluded at audit. The survivor — a name-glossary corrector — was tested on a real episode clip, evidence kept, then fused as a pipeline stage after transcription with a check between stages. The old tools stayed untouched under one entrance. Proof: the failing episode now passed name checks, every previous caption job still worked, and the same five clips compared before/after were faster and cleaner. Only then was it called an upgrade, with parts, versions, and rollback point in the ledger.
+
+---
+
+وكيل صانع محتوى كان عنده تلات أدوات ترجمة مرئية ولسه بيطلع ترجمة بأسماء عربية زايغة. الفجوة اتسمت الأول: دقة الأسماء في الكلام العربي. مرشح كرر المفرّغ الموثوق فاتشال؛ وتاني خبّى تمييز المتحدثين ورا باقة مدفوعة فاستُبعد في التدقيق. الناجي — مصحح مسرد أسماء — اتختبر على مقطع حلقة حقيقي، والدليل اتحفظ، وبعدين اندمج كمرحلة خط أنابيب بعد التفريغ مع فحص بين المراحل. الأدوات القديمة فضلت سليمة تحت مدخل واحد. الإثبات: الحلقة الفاشلة عدّت فحوص الأسماء دلوقتي، كل شغل ترجمة سابق لسه شغال، ونفس خمس مقاطع اتقارنت قبل/بعد وكانت أسرع وأنضف. ساعتها بس اتسمت ترقية، بالأجزاء والإصدارات ونقطة الرجوع في السجل.
