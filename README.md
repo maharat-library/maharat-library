@@ -6,7 +6,7 @@ Writing · Editing/montage · Color · Audio · Photo & video · Retouching · T
 
 Not a copy-paste collection: a skill enters only if its license permits reuse (verified in the upstream LICENSE), its original author is credited in the skill folder and in [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md), and adaptation means rebuilding patterns and examples for the target language — not literal translation. Anything with an unverified license is **link-only** in [docs/candidates.md](docs/candidates.md); no text is copied from it.
 
-## Skills (30) — latest: creator analytics, AI music for reels, Arabic study & FSRS, owned audience & newsletter, claim ledger fact-check, photo restoration & upscale, SEO & GEO content; YouTube script & retention, podcast episode kit; plus internet research and the v2 set (subtitles, storyboard, Remotion, maps, document-to-text, thumbnails, identity, typography)
+## Skills (31) — latest: owned community, creator analytics, AI music for reels, Arabic study & FSRS, owned audience & newsletter, claim ledger fact-check, photo restoration & upscale, SEO & GEO content; YouTube script & retention, podcast episode kit; plus internet research and the v2 set (subtitles, storyboard, Remotion, maps, document-to-text, thumbnails, identity, typography)
 
 | Skill | What it does | Origin | Paste card | Example |
 |---|---|---|---|---|
@@ -41,6 +41,7 @@ Not a copy-paste collection: a skill enters only if its license permits reuse (v
 | [Arabic Study & FSRS](skills/learning/arabic-study-fsrs/SKILL.md) | Atomic Arabic cards, RTL tests, FSRS retention, review-load budget | Original | [card](paste-cards/arabic-study-fsrs.en.md) | [example](examples/arabic-study-fsrs.md) |
 | [AI Music for Reels](skills/audio/ai-music-reels/SKILL.md) | Brief, loop seam, Arabic-lyrics veto, rights ledger, disclosure | Original | [card](paste-cards/ai-music-reels.en.md) | [example](examples/ai-music-reels.md) |
 | [Creator Analytics](skills/publishing/creator-analytics/SKILL.md) | Privacy-first metrics, UTM discipline, baseline, vanity veto | Original | [card](paste-cards/creator-analytics.en.md) | [example](examples/creator-analytics.md) |
+| [Owned Community](skills/publishing/owned-community/SKILL.md) | Earn the room, rules before launch, Arabic RTL gate, rituals, exits | Original | [card](paste-cards/owned-community.en.md) | [example](examples/owned-community.md) |
 
 ## How to use — no code needed
 
