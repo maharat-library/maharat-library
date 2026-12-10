@@ -1,0 +1,7 @@
+# Example — Arabic Study & FSRS / مذاكرة عربية وFSRS
+
+A creator preparing a history series turned each episode's research into a deck instead of re-reading his notes before filming. From one episode he kept 34 atomic cards: mechanism questions ("Why did the nationalization trigger an invasion within three months?"), sequence cards ("What happened just before the ultimatum?"), and one contested-claim card asking what each side argues about the canal revenues — every card carrying its book page or document timestamp. He tested one mixed-direction card (Arabic text, a 1956 date, a percentage, and "Suez Canal Company") on his phone before importing the rest. FSRS retention stayed at 90%, new cards capped at 15 a day to fit a 20-minute worst-day budget. Two months later he filmed the follow-up episode from recall, checking sources only where a card flagged a dispute.
+
+---
+
+صانع محتوى بيجهّز سلسلة تاريخ حوّل بحث كل حلقة لمجموعة بطاقات بدل إعادة قراءة ملاحظاته قبل التصوير. من حلقة واحدة احتفظ بـ٣٤ بطاقة ذرّية: أسئلة آليات («ليه التأميم جاب عدوان في ٣ شهور؟»)، وبطاقات تسلسل («إيه حصل قبل الإنذار مباشرة؟»)، وبطاقة ادعاء متنازع عليه بتسأل كل طرف بيقول إيه عن إيرادات القناة — وكل بطاقة شايلة صفحة كتابها أو وقت مستندها. اختبر بطاقة خلط اتجاهات واحدة (نص عربي وتاريخ ١٩٥٦ ونسبة و«Suez Canal Company») على موبايله قبل استيراد الباقي. احتفاظ FSRS فضل ٩٠٪، والجديد اتحدد بـ١٥ في اليوم عشان يناسب ميزانية ٢٠ دقيقة في أسوأ يوم. بعد شهرين صوّر الحلقة التالية من الذاكرة، ورجع للمصادر بس حيث بطاقة علّمت على نزاع.
