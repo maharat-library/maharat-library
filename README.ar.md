@@ -6,7 +6,7 @@
 
 مش تجميعة منسوخة: المهارة بتدخل بس لو ترخيصها يسمح بإعادة الاستخدام (متحقق منه في ملف الترخيص نفسه)، وصاحبها الأصلي منسوب في مجلد المهارة وفي [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md)، والتكييف يعني بناء أنماط وأمثلة من اللغة الهدف لا ترجمة حرفية. اللي ترخيصه مش مؤكد بيبقى **رابط فقط** في [docs/candidates.md](docs/candidates.md) من غير نسخ أي نص منه.
 
-## المهارات (٣١) — الأحدث: مجتمع مملوك، تحليلات صانع المحتوى، موسيقى ذكاء اصطناعي للريلز، مذاكرة عربية وFSRS، جمهور مملوك ونشرة بريدية، سجل الادعاءات والتحقق، ترميم الصور وتكبيرها، محتوى SEO وGEO؛ سكريبت يوتيوب والاحتفاظ، عدة حلقة بودكاست؛ وبحث الإنترنت ومجموعة الإصدار الثاني (ترجمة مرئية، ستوري بورد، Remotion، خرائط، مستندات لنص، مصغّرات، هوية، تيبوغرافيا)
+## المهارات (٣٢) — الأحدث: قصّ الصمت والتشذيب، مجتمع مملوك، تحليلات صانع المحتوى، موسيقى ذكاء اصطناعي للريلز، مذاكرة عربية وFSRS، جمهور مملوك ونشرة بريدية، سجل الادعاءات والتحقق، ترميم الصور وتكبيرها، محتوى SEO وGEO؛ سكريبت يوتيوب والاحتفاظ، عدة حلقة بودكاست؛ وبحث الإنترنت ومجموعة الإصدار الثاني (ترجمة مرئية، ستوري بورد، Remotion، خرائط، مستندات لنص، مصغّرات، هوية، تيبوغرافيا)
 
 | المهارة | بتعمل إيه | الأصل | بطاقة لصق | مثال |
 |---|---|---|---|---|
@@ -30,7 +30,6 @@
 | [مصغّرة يوتيوب بالعربي](skills/publishing/youtube-thumbnail/SKILL.ar.md) | ٢–٤ كلمات عربية ضخمة تُقرأ على ١٢٠ بكسل ونسخ A/B | مكيّفة · MIT | [بطاقة](paste-cards/youtube-thumbnail.ar.md) | [مثال](examples/youtube-thumbnail.md) |
 | [عدّة الهوية البصرية](skills/identity/brand-identity-kit/SKILL.ar.md) | استراتيجية ← منظومة ← صوت ← دليل صفحة واحدة | مكيّفة · MIT | [بطاقة](paste-cards/brand-identity-kit.ar.md) | [مثال](examples/brand-identity-kit.md) |
 | [التيبوغرافيا العربية](skills/identity/typography-arabic/SKILL.ar.md) | تزاوج عربي وسلم وارتفاع سطر ومطابقة لاتيني | مكيّفة · MIT | [بطاقة](paste-cards/typography-arabic.ar.md) | [مثال](examples/typography-arabic.md) |
-
 | [بحث الإنترنت](skills/agent/internet-research/SKILL.ar.md) | موجز بحث عربي أولًا عبر المنصات: تثليث مصادر وتواريخ وثقة | أصلية | [بطاقة](paste-cards/internet-research.ar.md) | [مثال](examples/internet-research.md) |
 | [سكريبت يوتيوب والاحتفاظ](skills/writing/youtube-script-retention/SKILL.ar.md) | التغليف أولًا، عقد سداد الافتتاحية، إعادة خطافات الفصول، تدقيق احتفاظ | أصلية | [بطاقة](paste-cards/youtube-script-retention.ar.md) | [مثال](examples/youtube-script-retention.md) |
 | [عدة حلقة بودكاست](skills/audio/podcast-episode-kit/SKILL.ar.md) | زاوية، موجز ضيف، قوس أسئلة، خريطة مونتاج، فصول، ملاحظات، مقاطع | أصلية | [بطاقة](paste-cards/podcast-episode-kit.ar.md) | [مثال](examples/podcast-episode-kit.md) |
@@ -42,6 +41,7 @@
 | [موسيقى ذكاء اصطناعي للريلز](skills/audio/ai-music-reels/SKILL.ar.md) | موجز، لحام لوب، فيتو كلمات عربية، سجل حقوق، إفصاح | أصلية | [بطاقة](paste-cards/ai-music-reels.ar.md) | [مثال](examples/ai-music-reels.md) |
 | [تحليلات صانع المحتوى](skills/publishing/creator-analytics/SKILL.ar.md) | مقاييس تحترم الخصوصية، انضباط UTM، خط أساس، فيتو الغرور | أصلية | [بطاقة](paste-cards/creator-analytics.ar.md) | [مثال](examples/creator-analytics.md) |
 | [مجتمع مملوك](skills/publishing/owned-community/SKILL.ar.md) | اكسب الأوضة، قواعد قبل الإطلاق، بوابة عربي RTL، طقوس، مخارج | أصلية | [بطاقة](paste-cards/owned-community.ar.md) | [مثال](examples/owned-community.md) |
+| [قصّ الصمت والتشذيب](skills/editing/silence-cut-trimming/SKILL.ar.md) | تشذيب من غير ترميز، قصّ صمت على إيقاع العربي، أنفاس محمية، قصّات متراجعة | أصلية | [بطاقة](paste-cards/silence-cut-trimming.ar.md) | [مثال](examples/silence-cut-trimming.md) |
 
 ## إزاي تستخدمها — من غير كود
 

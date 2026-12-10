@@ -83,6 +83,8 @@ Legend: ✅ adapt allowed (license stated) · 🔗 link-only (license unverified
 
 **v2 status (2026-12-09):** #32–37 adapted into v2 (subtitles-ar, youtube-thumbnail, storyboard-director, brand-identity-kit, typography-arabic, map-storytelling); #38–40 covered by original workflow skills (remotion-video; document-to-text for markitdown+whisper); #41 xberg skipped for now — overlaps document-to-text/OCR, revisit if archive extraction demand appears.
 
+| # | Skill | Author | Category | Origin | License | Stars | Why respectable / useful | Arabic/English adaptation |
+|---|---|---|---|---|---|---|---|---|
 | 42 | [Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Panniantong | Research / agent | Chinese/English | ✅ MIT (verified live 2026-12-09) | 119,026 | One CLI giving an AI agent read/search access to X, Reddit, YouTube, GitHub, Bilibili, Xiaohongshu with zero API fees. Huge adoption. Caution: platform ToS/cookie-account risk — research use, respect rate limits, never main accounts. | Arabic internet-research workflow card: trend/topic research across platforms with safety and ToS guardrails. |
 
 **#42 status (2026-12-09):** covered by our original `internet-research` skill (agent category) — Arabic-first research workflow with triangulation and ToS guardrails; Agent-Reach credited as inspiration/optional MIT tool, no code or text copied.
@@ -102,48 +104,29 @@ Legend: ✅ adapt allowed (license stated) · 🔗 link-only (license unverified
 
 **Batch 1 status (2026-12-09):** two original skills published from the gaps this scan confirmed — `youtube-script-retention` (writing) and `podcast-episode-kit` (audio); #43 credited as packaging reference, no text copied. Library: 23 skills.
 
+| # | Skill | Author | Category | Origin | License | Stars | Why respectable / useful | Arabic/English adaptation |
+|---|---|---|---|---|---|---|---|---|
 | 51 | [misterdownloadmanager](https://github.com/anefzaoui/misterdownloadmanager) | anefzaoui | Tools / media download | English | ⚠️ GPL-3.0 (verified live 2026-12-09) | 22,967 | Rust open-source download manager (IDM alternative) for Windows/Mac/Linux: video/playlist/m3u8 downloads, yt-dlp + gallery-dl, torrent/magnet. Useful creator tool for gathering reference media. GPL = link/recommend only, no code copying into MIT library. Respect copyright/ToS when downloading. | Arabic media-download workflow card: legal reference gathering, format/quality choices, archive organization. |
-
 | 52 | [free-model-rotation-skill-for-ai-agents](https://github.com/tadshino/free-model-rotation-skill-for-ai-agents) | tadshino | Agent / models | English | ✅ MIT (verified live 2026-12-09) | 52 | Agent skill for free-LLM operations: monthly survey of new free models/tier changes/shutdowns, pinned usage order + swap rules, adoption checklist, token-frugal micro-benchmark. Young repo (created 2026-12-06), watch quality. | Arabic free-model rotation card for creators using multiple AI tools: when to switch, quality checks, cost discipline. |
-
 | 53 | [komi-store](https://github.com/komi-store/komi-store) | komi-store | Tools / discovery | English | ✅ Apache-2.0 (verified live 2026-12-09) | 24,027 | Free open-source app store for developers' releases on GitHub/Codeberg/Forgejo: browse, discover, one-click install (Android/desktop). Useful for creators finding open tools without app-store friction. | Arabic open-tools discovery card: finding/installing creator apps from GitHub releases safely (verify publisher, checksums). |
-
 | 54 | [impeccable](https://github.com/pbakaus/impeccable) | pbakaus | Design / identity | English | ✅ Apache-2.0 (verified live 2026-12-09) | 124,514 | Design vocabulary for coding agents: steer with polish/bolder, review with critique/audit, catch AI slop before shipping. Strong design-taste reference alongside ui-ux-pro-max (#26) and frontend-design (#14). | Arabic design-critique card: precise Arabic design vocabulary, anti-slop checklist for pages/posters, RTL-aware. |
-
 | 55 | [tailwindcss](https://github.com/tailwindlabs/tailwindcss) | Tailwind Labs | Design / identity | English | ✅ MIT (verified live 2026-12-09) | 99,243 | Utility-first CSS framework for rapid UI development; the styling layer under most modern agent-built pages. | Arabic landing-page styling card: utility classes, responsive/RTL layout, dark mode, design tokens for creator pages. |
-
 | 56 | [shadcn/ui](https://github.com/shadcn-ui/ui) | shadcn | Design / identity | English | ✅ MIT (verified live 2026-12-09) | 130,356 | Composable accessible components with thoughtful defaults; build your own component library you can customize and own. Pairs with Tailwind (#55). | Arabic component-system card: accessible RTL components, theming tokens, creator landing pages. |
-
 | 57 | [astryx](https://github.com/meta/astryx) | Meta | Design / identity | English | ✅ MIT (verified live 2026-12-09) | 35,732 | Open-source design system, fully customizable and agent-ready. | Arabic agent-ready design-system card: tokens, components, RTL theming for creator pages. |
-
 | 58 | [design.md](https://github.com/google-labs-code/design.md) | Google Labs | Design / identity | English | ✅ Apache-2.0 (verified live 2026-12-09) | 29,836 | Format specification for describing a visual identity to coding agents; DESIGN.md gives agents persistent structured understanding of a design system. | Arabic DESIGN.md template card: brand identity file any agent can follow, RTL/Arabic typography rules included. |
-
 | 59 | [hallmark](https://github.com/Nutlope/hallmark) | Nutlope | Design / identity | English | ✅ MIT (verified live 2026-12-09) | 68,906 | Anti-AI-slop design skill for Claude Code, Cursor, and Codex. | Arabic anti-slop design card merged with impeccable (#54) vocabulary: one strong design-taste skill, RTL-aware. |
-
 | 60 | [rembg](https://github.com/danielgatis/rembg) | Daniel Gatis | Photo / retouching | English | ✅ MIT (verified live 2026-12-09) | 26,074 | Tool to remove image backgrounds locally (Python). Directly useful for thumbnails, posters, product shots. | Arabic background-removal card: local workflow, edge cleanup, thumbnail/poster compositing. |
-
 | 61 | [WebGL-Fluid-Simulation](https://github.com/PavelDoGreat/WebGL-Fluid-Simulation) | Pavel Dobryakov | Design / motion | English | ✅ MIT (verified live 2026-12-09) | 17,006 | Play with fluids in your browser, works on mobile. Interactive animated background material. | Arabic animated-background card: fluid hero sections, recording loops for reels/intros, performance limits. |
-
 | 62 | [rough](https://github.com/rough-stuff/rough) | Preet Shihn | Design / illustration | English | ✅ MIT (verified live 2026-12-09) | 21,594 | Create graphics with a hand-drawn, sketchy appearance (canvas/SVG). | Arabic sketch-style graphics card: hand-drawn diagrams, explainer visuals, storyboard frames. |
-
 | 63 | [tldraw](https://github.com/tldraw/tldraw) | tldraw Inc. | Design / whiteboard | English | ⚠️ Custom tldraw license (verified live 2026-12-09) — not MIT; alternative commercial/non-commercial licenses via tldraw.dev | 51,796 | Infinite-canvas SDK in React for whiteboard/diagram apps. | Link/recommend only until license terms checked for the use case; Arabic whiteboard workflow card can reference it without copying code. |
-
 | 64 | [excalidraw](https://github.com/excalidraw/excalidraw) | Excalidraw | Design / whiteboard | English | ✅ MIT (verified live 2026-12-09) | 137,168 | Virtual whiteboard for sketching hand-drawn-like diagrams. | Arabic explainer-diagram card: hand-drawn diagrams for videos/posts, export settings, Arabic font notes. |
-
 | 65 | [leonardo](https://github.com/adobe/leonardo) | Adobe | Color | English | ✅ Apache-2.0 (verified live 2026-12-09) | 2,217 | Generate colors based on a desired contrast ratio; accessible palettes/themes. | Arabic accessible-color card: contrast ratios, palette generation for posters/pages, dark mode. |
-
 | 66 | [magicui](https://github.com/magicuidesign/magicui) | Magic UI | Design / motion | English | ✅ MIT (verified live 2026-12-09) | 24,130 | UI library for design engineers: animated components/effects to copy-paste into apps (React/Tailwind/shadcn). | Arabic animated-components card: landing-page effects, restraint rules so motion serves content. |
-
 | 67 | [playwright-mcp](https://github.com/microsoft/playwright-mcp) | Microsoft | Agent / browser | English | ✅ Apache-2.0 (verified live 2026-12-09) | 40,826 | Playwright MCP server: browser automation for agents. | Arabic browser-agent card: page checks, screenshots, form flows with approval/safety limits. |
-
 | 68 | [n8n](https://github.com/n8n-io/n8n) | n8n | Automation | English | ⚠️ Sustainable Use License / fair-code, not MIT (verified live 2026-12-09) | 213,577 | Fair-code workflow automation platform with native AI capabilities, 400+ integrations. | Arabic creator-automation card: content pipeline ideas, link/recommend only, check license before commercial hosting. |
-
 | 69 | [Muse-animated-short-film](https://github.com/sonlovinbot-team/Muse-animated-short-film) | sonlovinbot-team | Video / animation | Vietnamese | ✅ MIT (verified live 2026-12-09) | 285 | Muse skill for animated short films: idea to MP4 — characters, script, keyframes, mega prompt, video, narration, edit. | Arabic animated-short card: character consistency, storyboard/keyframes, narration and edit pipeline. |
-
 | 70 | [sweety-handdraw-video](https://github.com/threerocks/sweety-handdraw-video) | threerocks | Video / explainer | Chinese | ✅ MIT (verified live 2026-12-09) | 1,369 | Complete hand-drawn explainer videos from a topic/article: part-by-part line drawing, character-by-character writing, voiceover. | Arabic hand-drawn explainer card for history/economics topics. |
-
 | 71 | [muse-video-prompts](https://github.com/apimodels/muse-video-prompts) | apimodels | Video prompts | English | ✅ CC BY 4.0 (verified live 2026-12-09) | 607 | 204 Muse Video prompts collected from X, each credited and linked to original post; searchable page + JSON. | Arabic prompt-library card: credited examples, attribution rules. |
-
 | 72 | [stickman-video-director](https://github.com/CryptoYuyyy02/stickman-video-director) | CryptoYuyyy02 | Video / animation | Chinese/English | ✅ MIT (verified live 2026-12-09) | 263 | Stickman story video production skill for Muse: scene generation, voiceover, BGM, editing. | Arabic stickman-story card: scenes, narration, music, edit. |
 
 ## Added 2026-12-09 (10-hour scan, batch 2: photo restoration/upscale, music generation, color science, verified live)
@@ -162,8 +145,9 @@ Legend: ✅ adapt allowed (license stated) · 🔗 link-only (license unverified
 
 **Batch 2 status (2026-12-09):** #46 notfair-plugin compared against #45 Illyism/seo-skills and chosen (GEO/AI-citation angle, push 2026-12-08 vs 2026-12-03); adapted as `seo-geo-content` (publishing) with attribution. Candidates #4/#5/#7 licenses and stars verified live and corrected above (#5 is only 2 stars — deprioritized). Library: 24 skills.
 
+| # | Skill | Author | Category | Origin | License | Stars | Why respectable / useful | Arabic/English adaptation |
+|---|---|---|---|---|---|---|---|---|
 | 82 | [Editroom](https://github.com/robbietilton/Editroom) | Robbie Tilton / Wonder Assembly | Editing | English | ✅ MIT (verified live 2026-12-09) | 2,316 | Fast and powerful video editing for Mac (native macOS app). | Arabic Mac-editing card: .room JSON projects, agent-prepared timelines. |
-
 | 83 | [free-claude-code](https://github.com/Alishahryar1/free-claude-code) | Ali Khokhar | Agent / coding | English | ⚠️ AGPL-3.0-only (verified live 2026-12-09) | 78,449 | Use Claude Code, Codex and other coding harnesses with free models/tokens from terminal, IDE, phone or browser. | Arabic free-agent card: link/recommend only, check provider ToS and AGPL before reuse. |
 
 ## Added 2026-12-09 (10-hour scan, batch 3: translation/localization, fact-checking, learning/study, verified live)
@@ -231,13 +215,15 @@ Legend: ✅ adapt allowed (license stated) · 🔗 link-only (license unverified
 
 **Batch 7 status (2026-12-10):** candidates #2/#3/#6/#22/#23 licenses and stars verified live and corrected above (#2/#3 MIT but 2/0 stars — deprioritized; #6 MIT © Siqi Chen, star count not returned by search so none quoted; #22/#23 have no LICENSE file — link-only). One original skill published from batch 2's verified shelf: `ai-music-reels` (audio) — brief-first generation, loop-seam craft, Arabic-lyrics intelligibility veto, rights ledger and disclosure; ACE-Step-1.5 (MIT), YuE (Apache-2.0), audiocraft (MIT) referenced, no code or text copied. Library: 29 skills.
 
+| # | Skill | Author | Category | Origin | License | Stars | Why respectable / useful | Arabic/English adaptation |
+|---|---|---|---|---|---|---|---|---|
 | 114 | [find-skills](https://github.com/vercel-labs/skills/tree/main/skills/find-skills) | Vercel Labs | Agent / skills discovery | English | ✅ MIT (verified live 2026-12-10) | 42,987 | Discover and install agent skills from skills.sh; verify installs, source reputation and stars before recommending. Installed locally at Mohamed's request 2026-12-10. | Arabic skill-discovery card: search skills.sh first, verify, confirm before installing. |
 
 ## Added 2026-12-10 (10-hour scan, batch 8: maps/resources rendering, self-hosted photo/video libraries, verified live)
 
 | # | Skill | Author | Category | Origin | License | Stars | Why respectable / useful | Arabic/English adaptation |
 |---|---|---|---|---|---|---|---|---|
-| 115 | [maplibre-gl-js](https://github.com/maplibre/maplibre-gl-js) | MapLibre contributors | Maps / rendering | English | ✅ BSD-3-Clause (LICENSE.txt read live 2026-12-10) | 12,287 | Interactive vector-tile maps in the browser; the open fork lineage of Mapbox GL v1. Data attribution (e.g. © OpenStreetMap contributors) still applies on top of the code license. | Arabic interactive-map card: OSM attribution on-map, Arabic label/RTL checks, tile-usage policy honesty. Note: the local map-story-collage skill stays unpublished per Mohamed. |
+| 115 | [maplibre-gl-js](https://github.com/maplibre/maplibre-gl-js) | MapLibre contributors | Maps / rendering | English | ✅ BSD-3-Clause (LICENSE.txt read live 2026-12-10) | 12,287 | Interactive vector-tile maps in the browser; the open fork lineage of Mapbox GL v1. Data attribution (e.g. © OpenStreetMap contributors) still applies on top of the code license. | Arabic interactive-map card: OSM attribution on-map, Arabic label/RTL checks, tile-usage policy honesty. |
 | 116 | [Leaflet](https://github.com/Leaflet/Leaflet) | Volodymyr Agafonkin / Leaflet contributors | Maps / rendering | English | ✅ BSD-2-Clause (LICENSE read live 2026-12-10) | 46,051 | The lightweight interactive-map library; raster tiles, markers, popups. Same data-attribution duty as #115. | Compare with #115: raster-simple vs vector-styled; when a creator site needs either. |
 | 117 | [QGIS](https://github.com/qgis/QGIS) | QGIS project | Maps / GIS | English | ⚠️ GPL-2.0 (COPYING read live 2026-12-10) | 14,971 | Professional GIS: style, animate, export real maps instead of screenshots. GPL = link/recommend only. Already on the resources shelf; license now verified in source. | Arabic map-export card: print layouts, disputed-border dataset disclosure, OSM credit. |
 | 118 | [immich](https://github.com/immich-app/immich) | Immich contributors | Photo-video / library | English | ⚠️ AGPL-3.0 (LICENSE read live 2026-12-10) | 121,191 | High-performance self-hosted photo/video management — own your trip archive instead of renting it. AGPL = link/recommend only; self-hosting means backups are your job. | Arabic creator-archive card: ingest, dedupe, backup rule, export-before-you-need-it. |
@@ -257,19 +243,15 @@ Legend: ✅ adapt allowed (license stated) · 🔗 link-only (license unverified
 
 **Batch 9 status (2026-12-10):** one original skill published from batch 5's verified shelf: `owned-community` (publishing) — earn the room, lightweight-vs-heavyweight honesty, rules before launch, Arabic RTL launch gate, rituals, costs/exits; Flarum (MIT) and Discourse (GPL-2.0) referenced, licenses re-read live, no code or text copied. Library: 31 skills.
 
+| # | Skill | Author | Category | Origin | License | Stars | Why respectable / useful | Arabic/English adaptation |
+|---|---|---|---|---|---|---|---|---|
 | 125 | [ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) | JCodesMore | Web / AI agents | English | ✅ MIT (LICENSE read live 2026-12-10) | 40,956 | Clone/rebuild a website with one command using AI coding agents (Next.js/React/Tailwind/shadcn). Useful for learning structure and rebuilding your own sites; cloning others' design/content raises copyright/trademark issues — inspiration and own-site migration only. | Arabic website-rebuild card: audit your own site, rebuild with original content/design, rights checklist. |
-
 | 126 | [OpenDirector](https://github.com/ThinkFlowLab/OpenDirector) | ThinkFlowLab | Video / AI agents | English | ✅ Apache-2.0 (LICENSE read live 2026-12-10) | 713 | Easy workflow for next-generation video creation with agents. Young project (created 2026-10-26, many open issues) — watch quality before relying on it. | Arabic agent-video workflow card: brief-to-edit pipeline with human review gates. |
-
 | 127 | [JobSpy](https://github.com/speedyapply/JobSpy) | speedyapply | Jobs / scraping | English | ✅ MIT (LICENSE read live 2026-12-10) | 4,997 | Jobs scraper library for LinkedIn, Indeed, ZipRecruiter, Glassdoor, SEEK, Bayt and more. Scraping job boards can violate their terms — personal research, respect rate limits and terms. | Arabic job-search card: aggregate listings, filter remote/Arabic-market roles, terms checklist. |
 | 128 | [postiz-app](https://github.com/gitroomhq/postiz-app) | Gitroom | Publishing / social scheduling | English | ⚠️ AGPL-3.0 (LICENSE read live 2026-12-10) | 43,447 | Agentic social media scheduling tool. AGPL = link/recommend only, check terms before hosting/modifying. Relevant to scheduling Maharat/Hawamish posts. | Arabic social-scheduling card: calendar, approvals, platform rules checklist. |
-
 | 129 | [Chatwoot](https://github.com/chatwoot/chatwoot) | Chatwoot | Community / support | English | ✅ MIT outside enterprise/ (LICENSE read live 2026-12-10; enterprise/ has its own license) | 41,235 | Open-source live-chat, email support and omni-channel desk, alternative to Intercom/Zendesk. Relevant to audience support for a channel/company. | Arabic audience-support card: inbox triage, canned replies, escalation rules. |
-
 | 130 | [Medusa](https://github.com/medusajs/medusa) | MedusaJS | Commerce | English | ✅ MIT except Enterprise Edition materials (LICENSE read live 2026-12-10) | 37,730 | Flexible commerce platform for agents and developers. Relevant to selling digital products/courses later. | Arabic creator-store card: products, payments, taxes/shipping checklist. |
-
 | 131 | [Twenty](https://github.com/twentyhq/twenty) | Twenty | Business / CRM | English | ⚠️ AGPL-3.0 mostly, some Enterprise files (LICENSE read live 2026-12-10) | 62,086 | Open alternative to Salesforce, designed for AI. AGPL = link/recommend only. Relevant to managing clients/sponsors. | Arabic CRM card: contacts, pipeline, follow-up reminders. |
-
 | 132 | [gemini-cli](https://github.com/google-gemini/gemini-cli) | Google Gemini | AI agents / CLI | English | ✅ Apache-2.0 (LICENSE read live 2026-12-10) | 109,842 | Open-source AI agent that brings Gemini directly into the terminal. | Arabic terminal-agent card: safe prompts, file-edit review, cost/privacy checklist. |
 | 133 | [gemini-api-cli](https://github.com/google-gemini/gemini-api-cli) | Google Gemini | AI agents / CLI | English | ✅ Apache-2.0 (LICENSE read live 2026-12-10) | 5,063 | Experimental CLI for the Gemini API. Young/experimental — watch stability. | Arabic Gemini-API card: keys safety, model choice, quota/cost checklist. |
 | 134 | [gemini-skills](https://github.com/google-gemini/gemini-skills) | Google Gemini | Agent skills | English | ✅ Apache-2.0 (LICENSE read live 2026-12-10) | 5,233 | Skills for the Gemini API, SDK and model/agent interactions. | Arabic Gemini-skills card: pick/adapt a skill, attribution, test prompts. |
@@ -280,3 +262,14 @@ Legend: ✅ adapt allowed (license stated) · 🔗 link-only (license unverified
 | 139 | [agent-starter-pack](https://github.com/GoogleCloudPlatform/agent-starter-pack) | Google Cloud Platform | AI agents / templates | English | ✅ Apache-2.0 (LICENSE read live 2026-12-10) | 6,598 | Production-ready templates to ship AI agents to Google Cloud, with CI/CD, evaluation and observability. | Arabic agent-launch card: template choice, costs, monitoring checklist. |
 | 140 | [agent-skills](https://github.com/addyosmani/agent-skills) | Addy Osmani | Agent skills / engineering | English | ✅ MIT (LICENSE read live 2026-12-10) | 123,827 | Production-grade engineering skills for AI coding agents. | Arabic engineering-skills card: code review, testing, quality gates. |
 | 141 | [stitch-skills](https://github.com/google-labs-code/stitch-skills) | Google Labs | Agent skills / design | English | ✅ Apache-2.0 (LICENSE read live 2026-12-10) | 17,597 | Agent Skills library for the Stitch MCP server, compatible with coding agents such as Gemini CLI and Claude Code. | Arabic design-skills card: UI generation workflow, review before publish. |
+
+## Added 2026-12-10 (10-hour scan, batch 10: capture/transcode/archive toolchain, verified live)
+
+| # | Skill | Author | Category | Origin | License | Stars | Why respectable / useful | Arabic/English adaptation |
+|---|---|---|---|---|---|---|---|---|
+| 142 | [yt-dlp](https://github.com/yt-dlp/yt-dlp) | yt-dlp contributors | Tools / media download | English | ✅ Unlicense / public domain (LICENSE read live 2026-12-10) | 214,290 | Feature-rich audio/video downloader. Legitimate creator uses: archiving your own uploads, licensed references, public-domain material. Downloading others' work still raises copyright/ToS issues — the tool's license is not the content's license. | Arabic own-archive card: back up your channel, format/quality choices, rights checklist. |
+| 143 | [HandBrake](https://github.com/HandBrake/HandBrake) | HandBrake contributors | Editing / transcoding | English | ⚠️ GPL-2.0 (COPYING read live 2026-12-10) | 25,311 | The friendly video transcoder: shrink masters for upload/archive, convert odd camera formats. GPL = link/recommend only. | Arabic transcode card: preset honesty, quality-vs-size tests, archive masters untouched. |
+| 144 | [obs-studio](https://github.com/obsproject/obs-studio) | OBS Project | Photo-video / capture | English | ⚠️ GPL-2.0 (COPYING read live 2026-12-10) | 80,715 | Free live-streaming and screen-recording studio. GPL = link/recommend only. | Arabic capture card: scene setup, Arabic overlay/RTL checks, record-locally-while-streaming backup. |
+| 145 | [FFmpeg](https://github.com/FFmpeg/FFmpeg) | FFmpeg contributors | Editing / media engine | English | ⚠️ LGPL-2.1-or-later for most files, some MIT/X11/BSD-style; combined LGPL applies (LICENSE.md read live 2026-12-10) | 69,155 | The media engine under most creator tools: convert, trim, loudness-measure, extract frames. Link/recommend; check build options (GPL components) before redistributing binaries. | Arabic media-engine card: the five commands a creator actually needs, verified outputs. |
+
+**Batch 10 status (2026-12-10):** final batch of the 10-hour scan. One original skill published from batch 7's verified shelf: `silence-cut-trimming` (editing) — lossless trims first, Arabic-rhythm silence thresholds, breath/pause protection, cut-list review; LosslessCut (GPL-2.0) and auto-editor (Unlicense) referenced, licenses re-read live in batch 7, stars re-checked live in batch 10 (46,894 / 6,374), no code or text copied. Library: 32 skills. A full professional audit of everything published followed this batch; its fixes are in the same commit series.
