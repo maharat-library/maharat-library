@@ -6,7 +6,7 @@ Writing · Editing/montage · Color · Audio · Photo & video · Retouching · T
 
 Not a copy-paste collection: a skill enters only if its license permits reuse (verified in the upstream LICENSE), its original author is credited in the skill folder and in [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md), and adaptation means rebuilding patterns and examples for the target language — not literal translation. Anything with an unverified license is **link-only** in [docs/candidates.md](docs/candidates.md); no text is copied from it.
 
-## Skills (31) — latest: owned community, creator analytics, AI music for reels, Arabic study & FSRS, owned audience & newsletter, claim ledger fact-check, photo restoration & upscale, SEO & GEO content; YouTube script & retention, podcast episode kit; plus internet research and the v2 set (subtitles, storyboard, Remotion, maps, document-to-text, thumbnails, identity, typography)
+## Skills (32) — latest: silence cut & trimming, owned community, creator analytics, AI music for reels, Arabic study & FSRS, owned audience & newsletter, claim ledger fact-check, photo restoration & upscale, SEO & GEO content; YouTube script & retention, podcast episode kit; plus internet research and the v2 set (subtitles, storyboard, Remotion, maps, document-to-text, thumbnails, identity, typography)
 
 | Skill | What it does | Origin | Paste card | Example |
 |---|---|---|---|---|
@@ -30,7 +30,6 @@ Not a copy-paste collection: a skill enters only if its license permits reuse (v
 | [YouTube Thumbnail (Arabic)](skills/publishing/youtube-thumbnail/SKILL.md) | 2–4 huge Arabic words, reads at 120px, A/B variants | Adapted · MIT | [card](paste-cards/youtube-thumbnail.en.md) | [example](examples/youtube-thumbnail.md) |
 | [Brand Identity Kit](skills/identity/brand-identity-kit/SKILL.md) | Strategy → system → voice → one-page guideline | Adapted · MIT | [card](paste-cards/brand-identity-kit.en.md) | [example](examples/brand-identity-kit.md) |
 | [Arabic Typography](skills/identity/typography-arabic/SKILL.md) | Arabic pairing, scale, line-height, Latin matching | Adapted · MIT | [card](paste-cards/typography-arabic.en.md) | [example](examples/typography-arabic.md) |
-
 | [Internet Research](skills/agent/internet-research/SKILL.md) | Arabic-first cross-platform research brief: triangulation, dates, confidence | Original | [card](paste-cards/internet-research.en.md) | [example](examples/internet-research.md) |
 | [YouTube Script & Retention](skills/writing/youtube-script-retention/SKILL.md) | Packaging first, cold-open payoff contract, chapter re-hooks, retention audit | Original | [card](paste-cards/youtube-script-retention.en.md) | [example](examples/youtube-script-retention.md) |
 | [Podcast Episode Kit](skills/audio/podcast-episode-kit/SKILL.md) | Angle, guest brief, question arc, edit map, chapters, show notes, clips | Original | [card](paste-cards/podcast-episode-kit.en.md) | [example](examples/podcast-episode-kit.md) |
@@ -42,6 +41,7 @@ Not a copy-paste collection: a skill enters only if its license permits reuse (v
 | [AI Music for Reels](skills/audio/ai-music-reels/SKILL.md) | Brief, loop seam, Arabic-lyrics veto, rights ledger, disclosure | Original | [card](paste-cards/ai-music-reels.en.md) | [example](examples/ai-music-reels.md) |
 | [Creator Analytics](skills/publishing/creator-analytics/SKILL.md) | Privacy-first metrics, UTM discipline, baseline, vanity veto | Original | [card](paste-cards/creator-analytics.en.md) | [example](examples/creator-analytics.md) |
 | [Owned Community](skills/publishing/owned-community/SKILL.md) | Earn the room, rules before launch, Arabic RTL gate, rituals, exits | Original | [card](paste-cards/owned-community.en.md) | [example](examples/owned-community.md) |
+| [Silence Cut & Trimming](skills/editing/silence-cut-trimming/SKILL.md) | Lossless trims, Arabic-rhythm silence cuts, breaths protected, cuts reviewed | Original | [card](paste-cards/silence-cut-trimming.en.md) | [example](examples/silence-cut-trimming.md) |
 
 ## How to use — no code needed
 
