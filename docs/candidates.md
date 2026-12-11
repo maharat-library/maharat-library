@@ -379,3 +379,11 @@ Legend: ✅ adapt allowed (license stated) · 🔗 link-only (license unverified
 | 202 | [DirectorSKILL](https://github.com/wuwangzhang1216/DirectorSKILL) | wuwangzhang1216 | Video / AI filmmaking | English/Chinese | ✅ MIT (verified live 2026-12-11) | 496 | Claude Code skill for AI filmmaking: script to shot lists, keyframe and video prompts, with 10 director-style overlays. Small repo, watch quality. | Arabic director shot-list card for Hawamish/trailer work. |
 
 | 203 | [Open-Higgsfield](https://github.com/synvia-corp/Open-Higgsfield) | synvia-corp | Video / AI model studio | English | ✅ MIT (verified live 2026-12-11) | 269 | Open-source AI image/video/audio studio aggregating 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax) with agent, CLI + MCP. Caution: models themselves need API keys/credits or own GPU; studio code is free, generation is not. | Arabic model-studio card; paid-generation caution. |
+
+| 204 | [huashu-motion](https://github.com/alchaincyf/huashu-motion) | alchaincyf | Video / motion & launch films | Chinese | ✅ MIT (verified live 2026-12-11) | 3,613 | Motion skill for product launch films, including self-made music. | Arabic launch-film motion card. |
+
+| 205 | [anything2explainer](https://github.com/Vincentwei1021/anything2explainer) | Vincentwei1021 | Video / explainer | Chinese/English | 🔗 PolyForm Noncommercial 1.0.0 (LICENSE read live 2026-12-11) — link/recommend only, commercial use needs author authorization | 4,042 | Topic in, narrated explainer video out: black-canvas motion graphics with TTS voiceover, subtitles, chapter bar, drawn in code with Remotion. | Arabic explainer-format reference; noncommercial caution. |
+
+| 206 | [mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | ahujasid | 3D / agent tooling | English | 🔗 GPL-3.0 (verified live 2026-12-11) — link/recommend only | 38,362 | MCP server letting an agent operate Blender for 3D work. | Arabic agent-3D card; GPL caution. |
+
+| 207 | [ComfyUI](https://github.com/Comfy-Org/ComfyUI) | Comfy-Org | Video / generation engine | English | 🔗 GPL-3.0 (verified live 2026-12-11) — link/recommend only | 150,911 | Node-based AI image/video generation engine; local route for Wan models on own hardware. | Arabic local-generation setup card; GPL caution. |
