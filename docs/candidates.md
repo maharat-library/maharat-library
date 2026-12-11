@@ -387,3 +387,19 @@ Legend: ✅ adapt allowed (license stated) · 🔗 link-only (license unverified
 | 206 | [mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | ahujasid | 3D / agent tooling | English | 🔗 GPL-3.0 (verified live 2026-12-11) — link/recommend only | 38,362 | MCP server letting an agent operate Blender for 3D work. | Arabic agent-3D card; GPL caution. |
 
 | 207 | [ComfyUI](https://github.com/Comfy-Org/ComfyUI) | Comfy-Org | Video / generation engine | English | 🔗 GPL-3.0 (verified live 2026-12-11) — link/recommend only | 150,911 | Node-based AI image/video generation engine; local route for Wan models on own hardware. | Arabic local-generation setup card; GPL caution. |
+
+| 208 | [reanimate](https://github.com/NiazMorshed2007/reanimate) | NiazMorshed2007 | Video / animation recreation | English | ✅ MIT (verified live 2026-12-11) | 3,761 | Claude Code skill that reverse-engineers a reference animation frame by frame and proves the copy moves the same. | Arabic reference-animation recreation card; original work only, no copying others' content. |
+
+| 209 | [huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion) | alchaincyf | Video / art animation | Chinese | ✅ MIT (verified live 2026-12-11) | 8,591 | Art-animation skill: 35 art styles and 9 explainer grammars, making illustrations move in code. | Arabic art-style explainer card. |
+
+| 210 | [anidoodle](https://github.com/alexgreensh/anidoodle) | alexgreensh | Video / code animation | English | ✅ Apache-2.0 (verified live 2026-12-11) | 3,062 | Art and animation written as code: illustrations, loops, interactive web art, launch videos and scored films in dozens of styles, identical on every render. | Arabic hand-drawn-style animation card. |
+
+| 211 | [cinetic](https://github.com/Leonxlnx/cinetic) | Leonxlnx | Video / launch films | English | ✅ MIT (verified live 2026-12-11) | 1,801 | Cinematic launch films and motion design from code, directed by a coding agent. | Arabic product-launch film card. |
+
+| 212 | [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) | Tejashmakwana | Video / motion quality | English | ✅ Apache-2.0 (verified live 2026-12-11) | 2,121 | Agent skill that fixes unnatural AI motion, turning slop videos into films that look made by a motion designer. | Arabic motion-polish card. |
+
+| 213 | [manim](https://github.com/ManimCommunity/manim) | ManimCommunity | Video / math animation | English | ✅ MIT (verified live 2026-12-11) | 43,901 | Community Python framework for mathematical animations: numbers, formulas and diagrams explained visually. | Arabic explainer-math animation card for Hawamish economics. |
+
+| 214 | [blender-skills](https://github.com/EL4CTEO/blender-skills) | EL4CTEO | 3D / agent skills | English | ✅ MIT (verified live 2026-12-11) | 5,693 | Professional Blender workflows as agent skills: modeling, UVs, PBR, baking, rigging, animation, export and QA. | Arabic agent-3D workflow card. |
+
+| 215 | [three.quarks](https://github.com/Alchemist0823/three.quarks) | Alchemist0823 | 3D / VFX particles | English | ✅ MIT (verified live 2026-12-11) | 1,463 | General-purpose particle system and VFX engine for three.js: sparks, light particles and effects. | Arabic web-3D effects card. |
