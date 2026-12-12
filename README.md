@@ -14,6 +14,7 @@ A content-creation toolkit — for AI models and clients.
 | [Reel Hooks & Captions](skills/writing/reel-hooks-captions/SKILL.md) | Score hooks before shooting; caption-window check | Adapted · MIT | [card](paste-cards/reel-hooks-captions.en.md) | [example](examples/reel-hooks-captions.md) |
 | [YouTube Script & Retention](skills/writing/youtube-script-retention/SKILL.md) | Packaging first, cold-open payoff contract, chapter re-hooks, retention audit | Original | [card](paste-cards/youtube-script-retention.en.md) | [example](examples/youtube-script-retention.md) |
 | [Video Storytelling](skills/writing/video-storytelling/SKILL.md) | Before/break/climb/turn/land arc, opposite opening, hero swap, peak-end | Original | [card](paste-cards/video-storytelling.en.md) | [example](examples/video-storytelling.md) |
+| [Voice Profile Writing](skills/writing/voice-profile-writing/SKILL.md) | Evidence-graded voice profile from your own texts; new facts, stable traits, overlap check | Adapted · MIT | [card](paste-cards/voice-profile-writing.en.md) | [example](examples/voice-profile-writing.md) |
 
 ### Video editing
 
@@ -75,6 +76,7 @@ A content-creation toolkit — for AI models and clients.
 | [Owned Audience & Newsletter](skills/publishing/owned-audience-newsletter/SKILL.md) | Consent-first list, welcome sequence, deliverability, honest metrics | Original | [card](paste-cards/owned-audience-newsletter.en.md) | [example](examples/owned-audience-newsletter.md) |
 | [Creator Analytics](skills/publishing/creator-analytics/SKILL.md) | Privacy-first metrics, UTM discipline, baseline, vanity veto | Original | [card](paste-cards/creator-analytics.en.md) | [example](examples/creator-analytics.md) |
 | [Owned Community](skills/publishing/owned-community/SKILL.md) | Earn the room, rules before launch, Arabic RTL gate, rituals, exits | Original | [card](paste-cards/owned-community.en.md) | [example](examples/owned-community.md) |
+| [Creator Benchmark Research](skills/publishing/creator-benchmark-research/SKILL.md) | Peer gates, strong-post breakdowns, account diagnosis, titles from evidence | Adapted · MIT-0 | [card](paste-cards/creator-benchmark-research.en.md) | [example](examples/creator-benchmark-research.md) |
 
 ### Learning
 
@@ -105,7 +107,7 @@ A content-creation toolkit — for AI models and clients.
 ## By origin
 
 - **Original (23):** Travel Reel Director, Cinematic Color Recipes, Audio Cleanup & Loudness, Carousel Director, Photo Retouch Checklist, Text Reading (OCR), Feynman Teach-Back, Remotion Video Workflow, Document & Audio to Text, Internet Research, YouTube Script & Retention, Podcast Episode Kit, Photo Restoration & Upscale, Claim Ledger Fact-Check, Owned Audience & Newsletter, Arabic Study & FSRS, AI Music for Reels, Creator Analytics, Owned Community, Video Storytelling, Skill Fusion, Timecode & Motion Plan, Silence Cut & Trimming
-- **Adapted, licensed & credited (18):** Arabic Humanizer, Reel Hooks & Captions, Arabic Explainer Video, Content Review Gates, Active Learning, Arabic Subtitles, Storyboard Director, Map Storytelling, YouTube Thumbnail (Arabic), Brand Identity Kit, Arabic Typography, SEO & GEO Content, Motion Canvas Explainer, givemotion Motion, Thinking Lens, Security Audit, Apple Design Review, Code-Driven 3D Film
+- **Adapted, licensed & credited (20):** Arabic Humanizer, Reel Hooks & Captions, Arabic Explainer Video, Content Review Gates, Active Learning, Arabic Subtitles, Storyboard Director, Map Storytelling, YouTube Thumbnail (Arabic), Brand Identity Kit, Arabic Typography, SEO & GEO Content, Motion Canvas Explainer, givemotion Motion, Thinking Lens, Security Audit, Apple Design Review, Code-Driven 3D Film, Creator Benchmark Research, Voice Profile Writing
 
 ## Forks & external contributions
 

@@ -1,7 +1,7 @@
 # Third-party licenses
 
 Every adapted skill is listed here and carries an `ATTRIBUTION.md` in its folder.
-Licenses were verified against the upstream repository/LICENSE on 2026-12-09.
+Licenses were verified against the upstream repository/LICENSE (2026-12-09; conversion batches re-verify live at conversion date, noted per row in ATTRIBUTION.md).
 Link-only entries copy no text and are listed in `docs/candidates.md`.
 
 | Our edition | Original author | Upstream | License | Upstream commit checked | What we changed |
@@ -24,5 +24,7 @@ Link-only entries copy no text and are listed in `docs/candidates.md`.
 | [security-audit](skills/agent/security-audit/SKILL.md) | Cloudflare, Inc. | https://github.com/cloudflare/security-audit-skill | MIT | `b76cf16b6b6b9d386f37ca15dbc8b4d292c9a7f6` | Audit pipeline adapted to pre-publish audit workflow for own repositories; all text/examples original |
 | [apple-design-review](skills/identity/apple-design-review/SKILL.md) | Peilin Wu (dickwu) | https://github.com/dickwu/apple-design-skill | MIT (skill only; Apple HIG text is Apple's, paraphrased and linked, never copied) | `244c4464ceac61de5aedbf5e406fe4734bade999` | HIG review method adapted to Arabic-first review with RTL/typography layer; all text/examples original |
 | [code-driven-3d-film](skills/editing/code-driven-3d-film/SKILL.md) | Leon Lin (Leonxlnx) | https://github.com/Leonxlnx/escapement | MIT (code; film music/SFX keep own licenses) | `02cf7a489e10975f6e18ab3af68d103758220b36` | Code-generated Blender film production method adapted to repeatable Arabic-first workflow; all text/examples original |
+| [creator-benchmark-research](skills/publishing/creator-benchmark-research/SKILL.md) | A Tian (atian-create) | https://github.com/atian-create/lingzao-skill | MIT-0 (MIT No Attribution) | `1727b3a1acf83aa6754d08f0e3552be8550c5cb9` | Lightweight creator-research method adapted to Arabic-first public-pages workflow; paid API version excluded; all text/examples original |
+| [voice-profile-writing](skills/writing/voice-profile-writing/SKILL.md) | redpanda12138 | https://github.com/redpanda12138/video-copywriting-style-learner | MIT | `c98c6594eda86709250e47122919261d73960781` | Evidence-graded voice-profile method adapted to Arabic-first own-transcripts workflow; platform fetching excluded; all text/examples original |
 
 All other skills are original to this library (MIT, see `LICENSE`). remotion-video and document-to-text are original workflow texts that link open tools (Remotion; Microsoft MarkItDown and OpenAI Whisper, both MIT) without copying upstream text.
