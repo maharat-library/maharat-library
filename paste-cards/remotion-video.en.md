@@ -10,6 +10,6 @@ Copy the text below and paste it to your AI agent.
 
 3. Arabic text: font loaded before render, animate whole words (never letter-by-letter), rtl blocks, test numbers/English.
 
-4. Data-driven scenes so variants re-render without code edits; licensed assets only.
+4. Data-driven scenes so variants re-render without code edits; licensed assets only. Data values are text only (never raw HTML), and asset paths stay confined to the project folder.
 
 5. Contact-sheet stills before full render; measured −14 LUFS. I publish it myself.

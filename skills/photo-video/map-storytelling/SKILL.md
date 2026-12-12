@@ -17,7 +17,7 @@ Prioritize features; few, large, haloed labels beat many small ones. Arabic labe
 
 ## 3. Storytelling without distortion
 
-Animate the route along the real path, reveal stops in narrative order, use historical boundaries dated and sourced — a crisp border implies crisp knowledge, so mark uncertain boundaries as uncertain. Choropleths show rates, never raw counts on unequal areas.
+Animate the route along the real path, reveal stops in narrative order, use historical boundaries dated and sourced — a crisp border implies crisp knowledge, so mark uncertain boundaries as uncertain. Choropleths show rates, never raw counts on unequal areas. Blocking privacy gate before delivery: no route endpoint or stop may identify a home, lodging, or workplace at street precision. Trim or generalize endpoints (begin and end at a public landmark or area, not an address), drop or blur street-level stops, and confirm posting is delayed — never a live or current location. Re-render and re-inspect the final map at full size; any endpoint or stop still identifiable at street precision blocks delivery.
 
 ## 4. Attribution and rights
 

@@ -21,7 +21,7 @@ Break lines at phrase boundaries, never inside a phrase. Test the dangerous case
 
 ## 4. Deliver and QC
 
-Sidecar SRT/VTT by default (toggleable, searchable); burned-in only when the platform needs it, with high-contrast text outside the platform UI safe area. QC: watch muted with subtitles only — if you cannot follow it, viewers cannot either. Validate the file syntax; one malformed timestamp breaks everything.
+Sidecar SRT/VTT by default (toggleable, searchable); burned-in only when the platform needs it, with high-contrast text outside the platform UI safe area. Before delivery or burn-in, escape subtitle text as plain text: strip or escape markup tags and control sequences (such as `<...>` or `{\...}` overrides) coming from transcripts or sources, so players render words, not formatting commands. QC: watch muted with subtitles only — if you cannot follow it, viewers cannot either. Validate the file syntax; one malformed timestamp breaks everything.
 
 ## Honest limits
 

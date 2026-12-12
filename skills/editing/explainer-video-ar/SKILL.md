@@ -21,7 +21,7 @@ One idea per shot; the visual appears on the word it explains, not before. Real 
 
 ## 4. Quality gate and delivery
 
-Tile stills from every scene into a contact sheet and actually look: clipped text? reversed caption direction? warped faces? Any weak dimension (accuracy, clarity, pacing, audio) blocks delivery until fixed. Deliver with per-platform copy (Reels/TikTok/Shorts/X) and an honest note about synthesized voice if used.
+Tile stills from every scene into a contact sheet and actually look: clipped text? reversed caption direction? warped faces? Any weak dimension (accuracy, clarity, pacing, audio) blocks delivery until fixed. Blocking sensitive-data gate: inspect every screenshot at full resolution — not the contact sheet alone — for credentials or personal data (passwords, tokens, emails, notifications, account names, addresses); redact each hit or re-shoot with a demo account, then re-extract the stills and re-inspect; any unresolved hit blocks delivery. Deliver with per-platform copy (Reels/TikTok/Shorts/X) and an honest note about synthesized voice if used.
 
 ## Honest limits
 

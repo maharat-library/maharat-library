@@ -31,7 +31,7 @@ Compare before/after side by side at 100% and at final output size; both must pa
 Export for the destination (print: TIFF/300 dpi at size; social: sRGB JPEG/PNG), keep the master and the restored file side by side with clear names (`name_master.tif`, `name_restored_v1.png`). When publishing a heavily reconstructed image, say so in the caption ("AI-restored from a damaged print"). For archival/journalistic use, reconstruction beyond cleaning needs an explicit label — or don't publish it as a document.
 
 ## Publish gate
-Identity vetoes checked by a human who knows the subject where possible; no invented text/details; master preserved; disclosure written. You publish — the skill prepares and audits.
+Identity vetoes checked by a human who knows the subject where possible; no invented text/details; master preserved; disclosure written. Blocking sensitive-data gate: inspect text and background regions at final output size for real sensitive content the restoration or upscale has made legible (documents, addresses, licence plates, screens, identity details); redact or re-crop every hit, re-export, and re-inspect at final output size — any unresolved hit blocks publishing. You publish — the skill prepares and audits.
 
 ## Honest limits
 Upscaling adds plausible detail, not true detail; a 4× result is an interpretation. Models are weakest on Arabic text, hands, and crowded faces. Restoration cannot recover information that was never captured.
