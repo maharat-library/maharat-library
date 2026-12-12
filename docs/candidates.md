@@ -403,3 +403,13 @@ Legend: ✅ adapt allowed (license stated) · 🔗 link-only (license unverified
 | 214 | [blender-skills](https://github.com/EL4CTEO/blender-skills) | EL4CTEO | 3D / agent skills | English | ✅ MIT (verified live 2026-12-11) | 5,693 | Professional Blender workflows as agent skills: modeling, UVs, PBR, baking, rigging, animation, export and QA. | Arabic agent-3D workflow card. |
 
 | 215 | [three.quarks](https://github.com/Alchemist0823/three.quarks) | Alchemist0823 | 3D / VFX particles | English | ✅ MIT (verified live 2026-12-11) | 1,463 | General-purpose particle system and VFX engine for three.js: sparks, light particles and effects. | Arabic web-3D effects card. |
+
+| 216 | [humanizer-semitic](https://github.com/OthmanAdi/humanizer-semitic) | OthmanAdi | Writing / Arabic humanizer | Arabic (MSA/Egyptian/Levantine) + Hebrew | ✅ MIT (verified live 2026-12-12) | 12 | Arabic/Hebrew AI-text humanizer and writing skills: articles, ads, captions, posts, emails in MSA, Egyptian and Levantine Arabic. Small young repo, watch quality; directly relevant dialect coverage. | Dialect-aware Arabic humanizer card; compare patterns with our published arabic-humanizer. |
+
+| 217 | [claude-arabic-writing](https://github.com/ahmeddabak/claude-arabic-writing) | ahmeddabak | Writing / Arabic | Arabic (MSA/Egyptian/Levantine/Gulf) | ✅ MIT (verified live 2026-12-12) | 21 | Agent skill for natural, grammatically correct Arabic writing and translation across MSA and major dialects. | Arabic writing/translation card with dialect switch. |
+
+| 218 | [arabic-writing-skill (specailm5)](https://github.com/specailm5/arabic-writing-skill) | specailm5 | Writing / Arabic authenticity | Arabic | ✅ MIT (verified live 2026-12-12) | 9 | Agent skill stripping English calques and translated phraseology (العرنجية) from Arabic text for authentic phrasing. Small repo, watch quality. | Anti-calque Arabic editing card. |
+
+| 219 | [arabic-writing-skill (a-khalid)](https://github.com/a-khalid/arabic-writing-skill) | a-khalid | Writing / Arabic proofreading | Arabic | ✅ MIT (verified live 2026-12-12) | 2 | Arabic proofreading agent skill: spelling, grammar, punctuation, structure review and rhetorical phrasing. Very small repo, verify quality before relying. | Arabic proofreading card for pre-design/pre-publish checks. |
+
+| 220 | [humanizer-skills](https://github.com/abduallahJamal/humanizer-skills) | abduallahJamal | Writing / humanizer bilingual | English + Arabic (RTL) | ✅ MIT (verified live 2026-12-12) | 4 | Bilingual EN/Arabic-RTL humanization and anti-slop suite: 5 agent skills plus zero-dependency verification scripts. Small repo, watch quality. | Bilingual humanizer verification card. |
