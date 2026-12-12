@@ -32,6 +32,7 @@ A content-creation toolkit — for AI models and clients.
 | [Motion Canvas Explainer](skills/editing/motion-canvas-explainer/SKILL.md) | Generator scenes synced to voice-over, editor preview, Arabic shaping checks | Adapted · MIT | [card](paste-cards/motion-canvas-explainer.en.md) | [example](examples/motion-canvas-explainer.md) |
 | [givemotion Motion](skills/editing/givemotion-motion/SKILL.md) | Agent-built motion graphics, frame self-checks, re-render only changed seconds | Adapted · MIT | [card](paste-cards/givemotion-motion.en.md) | [example](examples/givemotion-motion.md) |
 | [Code-Driven 3D Film](skills/editing/code-driven-3d-film/SKILL.md) | Brief + shotlist, builder per act, GPU-locked renders, measured exposure QC | Adapted · MIT | [card](paste-cards/code-driven-3d-film.en.md) | [example](examples/code-driven-3d-film.md) |
+| [HTML to Video Render](skills/editing/html-to-video-render/SKILL.md) | HTML composition → deterministic MP4: timed clips, seek-render, Arabic RTL captions | Adapted · Apache-2.0 | [card](paste-cards/html-to-video-render.en.md) | [example](examples/html-to-video-render.md) |
 
 ### Color
 
@@ -87,6 +88,7 @@ A content-creation toolkit — for AI models and clients.
 |---|---|---|---|---|
 | [Feynman Teach-Back](skills/learning/feynman-teachback/SKILL.md) | Learn by teaching; gaps exposed, then transfer | Original | [card](paste-cards/feynman-teachback.en.md) | [example](examples/feynman-teachback.md) |
 | [Arabic Study & FSRS](skills/learning/arabic-study-fsrs/SKILL.md) | Atomic Arabic cards, RTL tests, FSRS retention, review-load budget | Original | [card](paste-cards/arabic-study-fsrs.en.md) | [example](examples/arabic-study-fsrs.md) |
+| [Evidence-First Reading](skills/learning/evidence-first-reading/SKILL.md) | Rebuild the argument: claim tree, evidence ledger, confidence labels, recall check | Adapted · MIT | [card](paste-cards/evidence-first-reading.en.md) | [example](examples/evidence-first-reading.md) |
 
 ### Agent
 
@@ -113,7 +115,7 @@ A content-creation toolkit — for AI models and clients.
 ## By origin
 
 - **Original (23):** Travel Reel Director, Cinematic Color Recipes, Audio Cleanup & Loudness, Carousel Director, Photo Retouch Checklist, Text Reading (OCR), Feynman Teach-Back, Remotion Video Workflow, Document & Audio to Text, Internet Research, YouTube Script & Retention, Podcast Episode Kit, Photo Restoration & Upscale, Claim Ledger Fact-Check, Owned Audience & Newsletter, Arabic Study & FSRS, AI Music for Reels, Creator Analytics, Owned Community, Video Storytelling, Skill Fusion, Timecode & Motion Plan, Silence Cut & Trimming
-- **Adapted, licensed & credited (26):** Arabic Humanizer, Reel Hooks & Captions, Arabic Explainer Video, Content Review Gates, Active Learning, Arabic Subtitles, Storyboard Director, Map Storytelling, YouTube Thumbnail (Arabic), Brand Identity Kit, Arabic Typography, SEO & GEO Content, Motion Canvas Explainer, givemotion Motion, Thinking Lens, Security Audit, Apple Design Review, Code-Driven 3D Film, Creator Benchmark Research, Voice Profile Writing, Plainspoken Diagnosis, Last 30 Days Scan, Technical Translation (Arabic ↔ English), Product Marketing Context, Skill Creator, Small Business Assistant
+- **Adapted, licensed & credited (28):** Arabic Humanizer, Reel Hooks & Captions, Arabic Explainer Video, Content Review Gates, Active Learning, Arabic Subtitles, Storyboard Director, Map Storytelling, YouTube Thumbnail (Arabic), Brand Identity Kit, Arabic Typography, SEO & GEO Content, Motion Canvas Explainer, givemotion Motion, Thinking Lens, Security Audit, Apple Design Review, Code-Driven 3D Film, Creator Benchmark Research, Voice Profile Writing, Plainspoken Diagnosis, Last 30 Days Scan, Technical Translation (Arabic ↔ English), Product Marketing Context, Skill Creator, Small Business Assistant, Evidence-First Reading, HTML to Video Render
 
 ## Forks & external contributions
 
