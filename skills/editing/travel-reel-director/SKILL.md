@@ -51,7 +51,7 @@ Fix a compositing flaw at its source (for example, crop above a crowd
 before mirroring), then extract and view the corrected frames again. Never
 deliver a cover you have not viewed separately from the video.
 
-Blocking sensitive-data gate: scan the same full-size frames for incidental sensitive content — documents, screens, licence plates, addresses, and identifiable bystanders. Crop, blur, or remove every hit (or replace the shot), then re-extract and re-view the corrected frames; any unresolved hit blocks delivery.
+Blocking sensitive-data gate: extract at least one full-size frame from **every shot** in the finished render — not only the compositing sample above — and scan each for incidental sensitive content: documents, screens, licence plates, addresses, and identifiable bystanders. In fast montages, sample every shot's opening frame plus any frame where text, signage, or faces appear. Crop, blur, or remove every hit (or replace the shot), then re-extract and re-view the corrected frames; any unresolved hit blocks delivery. Strip location/device metadata (EXIF/GPS) from the delivered file and cover image before sending.
 
 Check the audio track for presence, obvious clipping and alignment with
 the cuts, and count the cuts against the reference's pacing.

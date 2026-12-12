@@ -29,7 +29,7 @@ for the reference track.
 
 5. Before sending the result, inspect full-size frames from it: opening,
 text cards, any mirrored or composited shot, the ending, and the cover on
-its own. Fix any merged person, clipped text or misspelling first. Also scan those full-size frames for documents, screens, licence plates, addresses and identifiable bystanders; crop, blur or remove every hit, re-extract and re-inspect, and do not send the result while any hit remains.
+its own. Fix any merged person, clipped text or misspelling first. Also extract at least one full-size frame from every shot and scan each for documents, screens, licence plates, addresses and identifiable bystanders; crop, blur or remove every hit, re-extract and re-inspect, and do not send the result while any hit remains. Strip location/device metadata (EXIF/GPS) from the delivered file and cover before sending.
 
 6. Deliver the file with its duration, a ready-to-copy caption in my
 language, a cover image, and one short note on where it departs from the

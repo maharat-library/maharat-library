@@ -110,7 +110,7 @@ A content-creation toolkit — for AI models and clients.
 
 - [Candidates](docs/candidates.md): license-checked links, not published skills.
 - [Resources](docs/resources.md): source shelves with terms.
-- [Selection & safety](docs/selection-and-safety.md)
+- [Selection & safety](docs/selection-and-safety.md) · [Security](SECURITY.md)
 
 ## Use
 

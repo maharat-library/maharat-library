@@ -11,7 +11,7 @@ Original workflow skill built around two MIT-licensed open tools: Microsoft Mark
 
 Born-digital PDF/DOCX/PPTX/XLSX → MarkItDown to Markdown, keeping headings and tables. Scanned pages/images → OCR route (see ocr-text-workflow). Audio/video speech → Whisper transcription with language set explicitly (Arabic), then human correction of names and numbers.
 
-**Check input limits before converting:** file size, expanded (unzipped) size for office/archive formats, and page count or audio/video duration, each against a cap set before conversion. If any limit is exceeded, stop and report the excess instead of feeding the file to the parser.
+**Check input limits before converting:** default caps — file size ≤ 100 MB, expanded (unzipped) size ≤ 500 MB and ≤ 10× the file size (zip-bomb guard), ≤ 2,000 pages, audio/video ≤ 4 hours, no nested archives, conversion timeout 10 minutes. The user may raise a cap explicitly for a named file; never raise one silently. If any limit is exceeded, stop and report the excess instead of feeding the file to the parser.
 
 ## 2. Arabic quality checks
 
