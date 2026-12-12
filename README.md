@@ -99,6 +99,8 @@ A content-creation toolkit — for AI models and clients.
 | [Thinking Lens](skills/agent/thinking-lens/SKILL.md) | Sourced mental models from a thinker's real work, blind-tested on held-out material | Adapted · MIT | [card](paste-cards/thinking-lens.en.md) | [example](examples/thinking-lens.md) |
 | [Security Audit](skills/agent/security-audit/SKILL.md) | Unit-review audit, independent second check, diff review vs baseline | Adapted · MIT | [card](paste-cards/security-audit.en.md) | [example](examples/security-audit.md) |
 | [Last 30 Days Scan](skills/agent/last-30-days-scan/SKILL.md) | Fixed-window platform scan: hotspot clusters, honest coverage, source-linked report | Adapted · MIT | [card](paste-cards/last-30-days-scan.en.md) | [example](examples/last-30-days-scan.md) |
+| [Skill Creator](skills/agent/skill-creator/SKILL.md) | Draft, test with vs without, grade, revise, tune triggers on held-out queries | Adapted · Apache-2.0 | [card](paste-cards/skill-creator.en.md) | [example](examples/skill-creator.md) |
+| [Small Business Assistant](skills/agent/small-business-assistant/SKILL.md) | Plain-language router: one workflow, approval gates, one-page pulse | Adapted · Apache-2.0 | [card](paste-cards/small-business-assistant.en.md) | [example](examples/small-business-assistant.md) |
 
 ### Identity & typography
 
@@ -111,7 +113,7 @@ A content-creation toolkit — for AI models and clients.
 ## By origin
 
 - **Original (23):** Travel Reel Director, Cinematic Color Recipes, Audio Cleanup & Loudness, Carousel Director, Photo Retouch Checklist, Text Reading (OCR), Feynman Teach-Back, Remotion Video Workflow, Document & Audio to Text, Internet Research, YouTube Script & Retention, Podcast Episode Kit, Photo Restoration & Upscale, Claim Ledger Fact-Check, Owned Audience & Newsletter, Arabic Study & FSRS, AI Music for Reels, Creator Analytics, Owned Community, Video Storytelling, Skill Fusion, Timecode & Motion Plan, Silence Cut & Trimming
-- **Adapted, licensed & credited (24):** Arabic Humanizer, Reel Hooks & Captions, Arabic Explainer Video, Content Review Gates, Active Learning, Arabic Subtitles, Storyboard Director, Map Storytelling, YouTube Thumbnail (Arabic), Brand Identity Kit, Arabic Typography, SEO & GEO Content, Motion Canvas Explainer, givemotion Motion, Thinking Lens, Security Audit, Apple Design Review, Code-Driven 3D Film, Creator Benchmark Research, Voice Profile Writing, Plainspoken Diagnosis, Last 30 Days Scan, Technical Translation (Arabic ↔ English), Product Marketing Context
+- **Adapted, licensed & credited (26):** Arabic Humanizer, Reel Hooks & Captions, Arabic Explainer Video, Content Review Gates, Active Learning, Arabic Subtitles, Storyboard Director, Map Storytelling, YouTube Thumbnail (Arabic), Brand Identity Kit, Arabic Typography, SEO & GEO Content, Motion Canvas Explainer, givemotion Motion, Thinking Lens, Security Audit, Apple Design Review, Code-Driven 3D Film, Creator Benchmark Research, Voice Profile Writing, Plainspoken Diagnosis, Last 30 Days Scan, Technical Translation (Arabic ↔ English), Product Marketing Context, Skill Creator, Small Business Assistant
 
 ## Forks & external contributions
 
