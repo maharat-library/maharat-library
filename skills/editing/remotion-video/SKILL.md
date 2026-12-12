@@ -17,7 +17,7 @@ Load the Arabic font explicitly and wait for it before rendering frames. Animate
 
 ## 3. Data-driven scenes
 
-Feed scenes from a data file (titles, numbers, images) so variants render without code edits. Treat every data value as text only — never render raw HTML from data — and confine asset paths to the project folder, rejecting absolute paths, `../` escapes, and remote URLs unless explicitly approved. Keep assets local with known licenses; music and fonts carry their own terms — Remotion itself has a company license for larger teams, check before commercial scale.
+Feed scenes from a data file (titles, numbers, images) so variants render without code edits. Treat every data value as text only — never render raw HTML from data — and confine asset paths to the project folder, rejecting absolute paths, `../` escapes, symlinks that resolve outside the project folder, and remote URLs unless the user explicitly approves them. Keep assets local with known licenses; music and fonts carry their own terms — Remotion itself has a company license for larger teams, check before commercial scale.
 
 ## 4. Render checklist
 

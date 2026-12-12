@@ -14,7 +14,7 @@ Finish this sentence before choosing any tool: "Every [cadence], [who] gets [spe
 - Double opt-in where your provider supports it; a clear signup form stating what arrives and how often.
 - Never import scraped, bought, or "borrowed" addresses, and never add people from comments, orders, or business cards without explicit permission. One spam complaint wave can burn your domain's sending reputation for months.
 - One-click unsubscribe in every issue, honored immediately. A physical/postal address and honest sender name where the law of your readers' countries requires it — check, do not assume.
-- Every list export must carry the current suppression list (unsubscribes, bounces, complaints, and deletions), and any import must apply that suppression list before any send. Store exports encrypted with owner-only access, and delete superseded exports on a stated schedule — an old export must never revive a removed address.
+- Every list export must carry the current suppression list (unsubscribes, bounces, complaints, and deletions), and any import must apply that suppression list before any send. Store exports encrypted with owner-only access, and delete superseded exports within 30 days; where the platform allows, store suppression identifiers hashed rather than in plain form — an old export must never revive a removed address.
 
 ## 3. Welcome sequence (3 messages)
 1. Deliver the promise immediately (the guide/archive/link you offered) and set expectations.

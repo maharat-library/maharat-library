@@ -21,7 +21,7 @@ Do not change a person's features, body shape or age, or remove permanent marks,
 
 ## 4. 100% check and delivery
 
-Inspect at 100% zoom: repair edges, halos around the subject, repeated stamp patterns, over-whitened teeth/eyes. Blocking sensitive-data gate: scan the background at 100% for screens, documents, licence plates, addresses, and identifiable bystanders; crop, blur, or remove every hit, then re-check before/after at 100% — any unresolved hit blocks delivery. Blink-compare before/after. Export at the size and color space for the purpose, and deliver with a list of what changed.
+Inspect at 100% zoom: repair edges, halos around the subject, repeated stamp patterns, over-whitened teeth/eyes. Blocking sensitive-data gate: scan the background at 100% for screens, documents, licence plates, addresses, and identifiable bystanders; crop, blur, or remove every hit, then re-check before/after at 100% — any unresolved hit blocks delivery. Strip location/device metadata (EXIF/GPS) from the exported file before delivery. Blink-compare before/after. Export at the size and color space for the purpose, and deliver with a list of what changed.
 
 ## Honest limits
 

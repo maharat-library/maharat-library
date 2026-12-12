@@ -21,7 +21,7 @@ Text on the cover only by default: a small line above a large title, clear font,
 
 ## 4. Delivery
 
-Deliver frames numbered in order (01.jpg…) at one size, a ready caption, and a note on any softer frame or mood departure from the reference. Blocking sensitive-data gate: view every frame at full export size (1080×1350), not the contact sheet alone, and scan it for documents, screens, licence plates, addresses, and identifiable bystanders. Crop, blur, remove, or replace every hit frame, re-export, and re-inspect at full size and on the contact sheet; any unresolved hit blocks delivery. Inspect the cover separately at full size as well: it is what the audience sees first.
+Deliver frames numbered in order (01.jpg…) at one size, a ready caption, and a note on any softer frame or mood departure from the reference. Blocking sensitive-data gate: view every frame at full export size (1080×1350), not the contact sheet alone, and scan it for documents, screens, licence plates, addresses, and identifiable bystanders. Crop, blur, remove, or replace every hit frame, re-export, and re-inspect at full size and on the contact sheet; any unresolved hit blocks delivery. Strip location/device metadata (EXIF/GPS) from every exported frame before delivery. Inspect the cover separately at full size as well: it is what the audience sees first.
 
 ## Honest limits
 

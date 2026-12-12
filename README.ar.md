@@ -110,7 +110,7 @@
 
 - [المرشحون](docs/candidates.md): روابط مدققة الترخيص، ليست مهارات منشورة.
 - [الموارد](docs/resources.md): أرفف المصادر بشروطها.
-- [الانتقاء والأمان](docs/selection-and-safety.md)
+- [الانتقاء والأمان](docs/selection-and-safety.md) · [الأمان](SECURITY.md)
 
 ## الاستخدام
 

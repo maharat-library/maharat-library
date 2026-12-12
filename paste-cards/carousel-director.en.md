@@ -10,4 +10,4 @@ Copy the text below and paste it to your AI agent.
 
 3. Unify color on one recipe, contact-sheet before export, cut similar neighbours.
 
-4. Before delivery, view every frame at full export size (not the contact sheet alone) and scan for documents, screens, licence plates, addresses and identifiable bystanders; crop, blur, remove or replace every hit, re-export and re-inspect, and do not deliver while any hit remains. Deliver numbered frames and a ready caption; state any departure from the reference honestly. I publish it myself.
+4. Before delivery, view every frame at full export size (not the contact sheet alone) and scan for documents, screens, licence plates, addresses and identifiable bystanders; crop, blur, remove or replace every hit, re-export and re-inspect, and do not deliver while any hit remains. Deliver numbered frames and a ready caption; state any departure from the reference honestly. I publish it myself. Strip location/device metadata (EXIF/GPS) from every exported file before delivery.
