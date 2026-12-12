@@ -6,7 +6,7 @@ Writing · Editing/montage · Color · Audio · Photo & video · Retouching · T
 
 Not a copy-paste collection: a skill enters only if its license permits reuse (verified in the upstream LICENSE), its original author is credited in the skill folder and in [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md), and adaptation means rebuilding patterns and examples for the target language — not literal translation. Anything with an unverified license is **link-only** in [docs/candidates.md](docs/candidates.md); no text is copied from it.
 
-## Skills (34) — latest: skill fusion, video storytelling, silence cut & trimming, owned community, creator analytics, AI music for reels, Arabic study & FSRS, owned audience & newsletter, claim ledger fact-check, photo restoration & upscale, SEO & GEO content; YouTube script & retention, podcast episode kit; plus internet research and the v2 set (subtitles, storyboard, Remotion, maps, document-to-text, thumbnails, identity, typography)
+## Skills (35) — latest: timecode & motion plan, skill fusion, video storytelling, silence cut & trimming, owned community, creator analytics, AI music for reels, Arabic study & FSRS, owned audience & newsletter, claim ledger fact-check, photo restoration & upscale, SEO & GEO content; YouTube script & retention, podcast episode kit; plus internet research and the v2 set (subtitles, storyboard, Remotion, maps, document-to-text, thumbnails, identity, typography)
 
 | Skill | What it does | Origin | Paste card | Example |
 |---|---|---|---|---|
@@ -43,6 +43,7 @@ Not a copy-paste collection: a skill enters only if its license permits reuse (v
 | [Owned Community](skills/publishing/owned-community/SKILL.md) | Earn the room, rules before launch, Arabic RTL gate, rituals, exits | Original | [card](paste-cards/owned-community.en.md) | [example](examples/owned-community.md) |
 | [Video Storytelling](skills/writing/video-storytelling/SKILL.md) | Before/break/climb/turn/land arc, opposite opening, hero swap, peak-end | Original | [card](paste-cards/video-storytelling.en.md) | [example](examples/video-storytelling.md) |
 | [Skill Fusion](skills/agent/skill-fusion/SKILL.md) | Name the gap, audit, test parts for real, wrap not replace, prove the whole | Original | [card](paste-cards/skill-fusion.en.md) | [example](examples/skill-fusion.md) |
+| [Timecode & Motion Plan](skills/editing/timecode-motion-plan/SKILL.md) | First-cut Arabic timecode, SRT, shot/insert/motion table locked to narration | Original | [card](paste-cards/timecode-motion-plan.en.md) | [example](examples/timecode-motion-plan.md) |
 | [Silence Cut & Trimming](skills/editing/silence-cut-trimming/SKILL.md) | Lossless trims, Arabic-rhythm silence cuts, breaths protected, cuts reviewed | Original | [card](paste-cards/silence-cut-trimming.en.md) | [example](examples/silence-cut-trimming.md) |
 
 ## How to use — no code needed
