@@ -14,4 +14,6 @@ Copy the text below and paste it to your AI agent.
 
 5. Design my rituals: weekly question thread, monthly show-your-work, pinned best-answers index, and how the week's best threads feed my newsletter.
 
-6. Write my costs-and-exits sheet: monthly hosting/domain/backup cost, my moderation hours, a backup-restore test plan, and export confirmation for members/posts/emails in open formats.
+6. Write my costs-and-exits sheet: monthly hosting/domain/backup cost, my moderation hours, a backup-restore test plan, and export confirmation for members/posts/emails in open formats. Every backup/export must carry the current deletion/ban tombstone list, any restore/import must reapply it before reopening, pre-deletion copies are purged on a stated rotation, files stay encrypted and owner-only, restore-test copies are deleted after the test, and a retention limit is set.
+
+7. Run my launch gate before I invite members: admin MFA enabled, forum and plugins updated, RTL phone test passed, and export/backup access verified owner-only.

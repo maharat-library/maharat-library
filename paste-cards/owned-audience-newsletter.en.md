@@ -17,3 +17,5 @@ Copy the text below and paste it to your AI agent.
 6. Draft the honest announcement post for my platform followers: specific promise, one link, no fake scarcity.
 
 7. Set up my metrics log: net subscribers, replies, clicks, unsubscribes per issue — and warn me where open rates mislead.
+
+8. Set my export rule: every export carries the current suppression list (unsubscribes, bounces, complaints, deletions), imports apply it before any send, exports stay encrypted and owner-only, and superseded exports are deleted on a stated schedule.

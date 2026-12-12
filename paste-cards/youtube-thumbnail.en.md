@@ -12,4 +12,4 @@ Copy the text below and paste it to your AI agent.
 
 4. Show me 3 variants changing one variable each, tested at 120px and in dark mode.
 
-5. Honest curiosity only — no promise the video does not keep. I publish it myself.
+5. Honest curiosity only — no promise the video does not keep. Prepare variants only; do not publish or swap a live thumbnail until I explicitly approve the exact variant. I publish it myself.

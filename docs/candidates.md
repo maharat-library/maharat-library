@@ -1,7 +1,7 @@
 # Candidate skills to curate / adapt — مرشحون للمكتبة
 
-Prepared 2026-12-09, local only (GitHub not connected; nothing published).
-Sources: research report `~/workspace/research_notes/github-creative-tools-library-ideas-20261208-2211/report.md`
+Prepared 2026-12-09; updated continuously as candidates are verified.
+Sources: an internal research report (2026-12-08)
 (star counts labelled verified-live vs index there) plus web searches on 2026-12-09 (index snippets).
 Star counts move daily — re-check live before quoting publicly. **License rule: only adapt/copy where a
 permissive license (MIT / MIT-0 / Apache-2.0 / CC0) is stated; anything unverified is LINK-ONLY.**
@@ -12,7 +12,7 @@ Legend: ✅ adapt allowed (license stated) · 🔗 link-only (license unverified
 
 | # | Skill | Author | Category | Origin | License | Stars | Why respectable / useful | Arabic/English adaptation |
 |---|---|---|---|---|---|---|---|---|
-| 1 | [muse-active-learning](https://github.com/shuo4476-ship-it/muse-active-learning) | shuo4476-ship-it | Productivity / learning | Chinese | ✅ MIT (verified in local clone `~/workspace/tools/muse-active-learning/LICENSE`) | not found | Already installed and used by Mohamed: when stuck, check memory → search sources → recommend with limits → confirm → record method. Proven in real use. | Already bilingual-capable; ship Arabic + English edition with Egyptian-dialect examples; flagship "how this library itself works" skill. |
+| 1 | [muse-active-learning](https://github.com/shuo4476-ship-it/muse-active-learning) | shuo4476-ship-it | Productivity / learning | Chinese | ✅ MIT (LICENSE verified at source) | not found | Already installed and used by Mohamed: when stuck, check memory → search sources → recommend with limits → confirm → record method. Proven in real use. | Already bilingual-capable; ship Arabic + English edition with Egyptian-dialect examples; flagship "how this library itself works" skill. |
 | 2 | [explainer-video](https://github.com/bobobo2026/explainer-video) | bobobo2026 | Video/photo | Chinese | ✅ MIT (LICENSE read live 2026-12-10, © bobobo2026) | 2 (verified live 2026-12-10) — tiny/young, deprioritize | Full pipeline: fact-checked script → word-level narration timeline → whiteboard/talking-head visuals → mix at -14 LUFS → quality rubric → per-platform copy. Deterministic, re-renderable. | Adapt pipeline to Arabic narration + RTL word-level captions; platform copy for Reels/TikTok/YouTube Shorts instead of Douyin/Xiaohongshu/Bilibili. |
 | 3 | [xiaohongshu-content-workflow](https://github.com/zhengjy01/xiaohongshu-content-workflow) | zhengjy01 | Writing/marketing | Chinese | ✅ MIT (LICENSE read live 2026-12-10, © zhengjunyao) | 0 (verified live 2026-12-10) — no adoption yet, deprioritize | Distilled from 60+ real posts; pain-point topics, verifiable data, three human review gates the agent may not cross. | Generalize to "carousel/post workflow with review gates" for Instagram/Facebook; keep data-verification rules; Arabic topic examples. |
 | 4 | [lingzao-skill 灵造](https://github.com/atian-create/lingzao-skill) | atian-create | Writing/marketing | Chinese | ✅ MIT-0 (verified live 2026-12-09) ⚠️ full version upsells a paid API | 312 (push 2026-07-02) | Creator research pack: account diagnosis, viral-note breakdown, title/keyword design, pre-publish check, post-publish review. | Adapt the free lightweight skills only (diagnosis, breakdown, titles, keywords) to Instagram/Reels; drop API-dependent parts; disclose the upsell boundary. |

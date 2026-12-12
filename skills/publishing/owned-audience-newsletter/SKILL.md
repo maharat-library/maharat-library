@@ -14,6 +14,7 @@ Finish this sentence before choosing any tool: "Every [cadence], [who] gets [spe
 - Double opt-in where your provider supports it; a clear signup form stating what arrives and how often.
 - Never import scraped, bought, or "borrowed" addresses, and never add people from comments, orders, or business cards without explicit permission. One spam complaint wave can burn your domain's sending reputation for months.
 - One-click unsubscribe in every issue, honored immediately. A physical/postal address and honest sender name where the law of your readers' countries requires it — check, do not assume.
+- Every list export must carry the current suppression list (unsubscribes, bounces, complaints, and deletions), and any import must apply that suppression list before any send. Store exports encrypted with owner-only access, and delete superseded exports on a stated schedule — an old export must never revive a removed address.
 
 ## 3. Welcome sequence (3 messages)
 1. Deliver the promise immediately (the guide/archive/link you offered) and set expectations.
@@ -33,7 +34,7 @@ Announce the newsletter where your audience already is, with the specific promis
 Track subscribers (net, after unsubscribes), replies, clicks, and unsubscribes per issue. Open rates are inflated by mail privacy features — treat them as a rough trend, not truth. A small list that replies beats a large list that ignores you; prune long-inactive addresses instead of paying to mail ghosts.
 
 ## Publish gate
-Consent source recorded for every address; unsubscribe works; SPF/DKIM/DMARC verified; RTL + plain-text tested; promise on the form matches what the issue delivers. You send — the skill prepares.
+Consent source recorded for every address; unsubscribe works; SPF/DKIM/DMARC verified; RTL + plain-text tested; promise on the form matches what the issue delivers; latest export carries the current suppression list, is stored encrypted and owner-only, and superseded exports are deleted on schedule. You send — the skill prepares.
 
 ## Honest limits
-Email is owned, not magic: deliverability is earned slowly and lost fast, providers can still suspend accounts (export your list regularly), and no cadence trick substitutes for issues worth opening.
+Email is owned, not magic: deliverability is earned slowly and lost fast, providers can still suspend accounts (export your list regularly, with its current suppression list, to encrypted owner-only storage), and no cadence trick substitutes for issues worth opening.

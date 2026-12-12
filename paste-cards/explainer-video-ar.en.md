@@ -12,4 +12,4 @@ Copy the text below and paste it to your AI agent.
 
 4. One idea per shot, real screenshots, music ducked, measured −14 LUFS master.
 
-5. Contact-sheet every scene and inspect before delivery; include per-platform copy. I publish it myself.
+5. Contact-sheet every scene and inspect before delivery; also inspect every screenshot at full resolution for credentials or personal data — redact or re-shoot with a demo account, re-extract and re-inspect; do not deliver while any hit remains. Include per-platform copy. I publish it myself.

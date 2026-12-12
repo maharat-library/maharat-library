@@ -51,6 +51,8 @@ Fix a compositing flaw at its source (for example, crop above a crowd
 before mirroring), then extract and view the corrected frames again. Never
 deliver a cover you have not viewed separately from the video.
 
+Blocking sensitive-data gate: scan the same full-size frames for incidental sensitive content — documents, screens, licence plates, addresses, and identifiable bystanders. Crop, blur, or remove every hit (or replace the shot), then re-extract and re-view the corrected frames; any unresolved hit blocks delivery.
+
 Check the audio track for presence, obvious clipping and alignment with
 the cuts, and count the cuts against the reference's pacing.
 

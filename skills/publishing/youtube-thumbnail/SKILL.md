@@ -21,7 +21,7 @@ Shrink to ~120px wide and view in dark mode. If the subject or words need squint
 
 ## 4. Honest curiosity, then A/B
 
-Tease the payoff without lying about it — a thumbnail promise the video breaks tanks watch time and trust. Ship 2–3 variants changing one variable (text vs no text, face vs object), judge on CTR and watch time together over 1–2 weeks, and keep a consistent channel template so viewers recognize you in the feed.
+Tease the payoff without lying about it — a thumbnail promise the video breaks tanks watch time and trust. Prepare 2–3 variants changing one variable (text vs no text, face vs object), and publish or swap a live thumbnail only after explicit approval of the exact variant. Judge on CTR and watch time together over 1–2 weeks, and keep a consistent channel template so viewers recognize you in the feed.
 
 ## Honest limits
 

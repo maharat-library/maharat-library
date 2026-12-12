@@ -12,4 +12,4 @@ Copy the text below and paste it to your AI agent.
 
 4. Check RTL traps: numbers, English words, percentages, punctuation position — in the player, not just the editor.
 
-5. Deliver SRT/VTT sidecar; QC by watching muted. I publish it myself.
+5. Escape all subtitle text as plain text (no markup tags or control sequences from the transcript) before delivery or burn-in. Deliver SRT/VTT sidecar; QC by watching muted. I publish it myself.
