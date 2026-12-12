@@ -33,6 +33,7 @@ A content-creation toolkit — for AI models and clients.
 | [givemotion Motion](skills/editing/givemotion-motion/SKILL.md) | Agent-built motion graphics, frame self-checks, re-render only changed seconds | Adapted · MIT | [card](paste-cards/givemotion-motion.en.md) | [example](examples/givemotion-motion.md) |
 | [Code-Driven 3D Film](skills/editing/code-driven-3d-film/SKILL.md) | Brief + shotlist, builder per act, GPU-locked renders, measured exposure QC | Adapted · MIT | [card](paste-cards/code-driven-3d-film.en.md) | [example](examples/code-driven-3d-film.md) |
 | [HTML to Video Render](skills/editing/html-to-video-render/SKILL.md) | HTML composition → deterministic MP4: timed clips, seek-render, Arabic RTL captions | Adapted · Apache-2.0 | [card](paste-cards/html-to-video-render.en.md) | [example](examples/html-to-video-render.md) |
+| [AI Video Prompts & Clip Chaining](skills/editing/ai-video-prompt-chain/SKILL.md) | Six-part prompts, verbatim character blocks, segment chaining, frame-proof reports | Adapted · MIT | [card](paste-cards/ai-video-prompt-chain.en.md) | [example](examples/ai-video-prompt-chain.md) |
 
 ### Color
 
@@ -118,7 +119,7 @@ A content-creation toolkit — for AI models and clients.
 ## By origin
 
 - **Original (23):** Travel Reel Director, Cinematic Color Recipes, Audio Cleanup & Loudness, Carousel Director, Photo Retouch Checklist, Text Reading (OCR), Feynman Teach-Back, Remotion Video Workflow, Document & Audio to Text, Internet Research, YouTube Script & Retention, Podcast Episode Kit, Photo Restoration & Upscale, Claim Ledger Fact-Check, Owned Audience & Newsletter, Arabic Study & FSRS, AI Music for Reels, Creator Analytics, Owned Community, Video Storytelling, Skill Fusion, Timecode & Motion Plan, Silence Cut & Trimming
-- **Adapted, licensed & credited (31):** Arabic Humanizer, Reel Hooks & Captions, Arabic Explainer Video, Content Review Gates, Active Learning, Arabic Subtitles, Storyboard Director, Map Storytelling, YouTube Thumbnail (Arabic), Brand Identity Kit, Arabic Typography, SEO & GEO Content, Motion Canvas Explainer, givemotion Motion, Thinking Lens, Security Audit, Apple Design Review, Code-Driven 3D Film, Creator Benchmark Research, Voice Profile Writing, Plainspoken Diagnosis, Last 30 Days Scan, Technical Translation (Arabic ↔ English), Product Marketing Context, Skill Creator, Small Business Assistant, Evidence-First Reading, HTML to Video Render, Seasonal Content Calendar, UI/UX Design System, Anti-Slop Web Design
+- **Adapted, licensed & credited (32):** Arabic Humanizer, Reel Hooks & Captions, Arabic Explainer Video, Content Review Gates, Active Learning, Arabic Subtitles, Storyboard Director, Map Storytelling, YouTube Thumbnail (Arabic), Brand Identity Kit, Arabic Typography, SEO & GEO Content, Motion Canvas Explainer, givemotion Motion, Thinking Lens, Security Audit, Apple Design Review, Code-Driven 3D Film, Creator Benchmark Research, Voice Profile Writing, Plainspoken Diagnosis, Last 30 Days Scan, Technical Translation (Arabic ↔ English), Product Marketing Context, Skill Creator, Small Business Assistant, Evidence-First Reading, HTML to Video Render, Seasonal Content Calendar, UI/UX Design System, Anti-Slop Web Design, AI Video Prompts & Clip Chaining
 
 ## Forks & external contributions
 

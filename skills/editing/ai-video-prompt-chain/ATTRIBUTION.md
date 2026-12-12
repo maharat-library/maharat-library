@@ -1,0 +1,7 @@
+# Attribution — AI Video Prompts & Clip Chaining
+
+- Original author: Mason Mosen (masonmosen)
+- Upstream: https://github.com/masonmosen/muse-video-prompt-skill
+- License: MIT (verified 2026-12-13 against the upstream `LICENSE`, © 2026 Mason Mosen)
+- Upstream commit checked: `e184502501b0c2599117d5b6d1540797922c9792`
+- What we changed: The built-in-video production loop (six-part prompt template with POV, talking-head and multi-segment variants; beat-split segments chained through a continuation snapshot handle and stitched losslessly; verbatim character-block reuse and negative anchoring for consistency, with face-lock weakness stated honestly; frame-extraction verification with matched-versus-drifted reporting; user-approved prompt wording passed verbatim; a case card per experiment, failures included) adapted as a model-agnostic, Arabic-first procedure. This edition re-verifies each model's limits at run time instead of carrying one generator's dated measurements as universal, adds the Arabic layer (dialogue register named and lines quoted, Arabic lettering added in the edit rather than generated, reference-image scope declarations), a generation-budget approval gate before paid batches, likeness-consent and sensitive-data gates, and pinned OS-isolated local tooling in place of the upstream helper script, which is not bundled. The upstream's Taiwan-accented Mandarin dialogue default and Muse-specific operating rules were not carried over. No upstream text copied; all text, structure and examples written originally for this library.
