@@ -155,6 +155,12 @@ logs, and embed copyright metadata in your own published work.
 | Amiri / Noto Naskh Arabic | Classical naskh for long text | ✅ SIL OFL via Google Fonts | Free | Books, quotes, formal/heritage identities |
 | Fontpair / similar pairing guides | Font combination suggestions | 🔗 Terms not verified in this pass | Free | Ideas only — always get the font from its official source |
 
+### Web motion — حركة الويب
+
+| Resource | What it offers | License / terms | Cost | Creator note |
+|---|---|---|---|---|
+| [Lenis](https://github.com/darkroomengineering/lenis) | Lightweight smooth-scroll library on native scroll (sticky, anchors and accessibility keep working); drives GSAP ScrollTrigger, WebGL scenes and parallax from one loop; React/Vue/Framer adapters | ✅ **MIT** (© 2024 darkroom.engineering; verified live 2026-12-12) | Free | Shelved 2026-12-12 from candidate #285 (a library, not a skill). Use subtly for reading-first pages; always honor `prefers-reduced-motion`, keep keyboard and find-in-page intact, and never let smoothing fight native accessibility |
+
 **License safety — الهوية والألوان والخطوط:** A free font file from a random download site is
 not proof of license — get fonts from Google Fonts/foundry and archive the license file.
 OFL allows logo use, but your logo's trademarkability is separate. Icon/logo packs: the file

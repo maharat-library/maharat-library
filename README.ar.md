@@ -28,6 +28,7 @@
 | [قصّ الصمت والتشذيب](skills/editing/silence-cut-trimming/SKILL.ar.md) | تشذيب من غير ترميز، قصّ صمت على إيقاع العربي، أنفاس محمية، قصّات متراجعة | أصلية | [بطاقة](paste-cards/silence-cut-trimming.ar.md) | [مثال](examples/silence-cut-trimming.md) |
 | [شرح Motion Canvas](skills/editing/motion-canvas-explainer/SKILL.ar.md) | مشاهد مولّدة متزامنة مع التعليق، معاينة في المحرر، فحص تشكيل العربية | مكيّفة · MIT | [بطاقة](paste-cards/motion-canvas-explainer.ar.md) | [مثال](examples/motion-canvas-explainer.md) |
 | [موشن givemotion](skills/editing/givemotion-motion/SKILL.ar.md) | رسوم متحركة يبنيها الوكيل، فحص ذاتي للإطارات، إعادة تصدير الثواني المتغيرة فقط | مكيّفة · MIT | [بطاقة](paste-cards/givemotion-motion.ar.md) | [مثال](examples/givemotion-motion.md) |
+| [فيلم ثلاثي الأبعاد بالكود](skills/editing/code-driven-3d-film/SKILL.ar.md) | موجز وقائمة لقطات، بنّاء لكل فصل، تصيير بقفل GPU، فحص تعريض مقاس | مكيّفة · MIT | [بطاقة](paste-cards/code-driven-3d-film.ar.md) | [مثال](examples/code-driven-3d-film.md) |
 
 ### الألوان
 
@@ -99,11 +100,12 @@
 |---|---|---|---|---|
 | [عدّة الهوية البصرية](skills/identity/brand-identity-kit/SKILL.ar.md) | استراتيجية ← منظومة ← صوت ← دليل صفحة واحدة | مكيّفة · MIT | [بطاقة](paste-cards/brand-identity-kit.ar.md) | [مثال](examples/brand-identity-kit.md) |
 | [التيبوغرافيا العربية](skills/identity/typography-arabic/SKILL.ar.md) | تزاوج عربي وسلم وارتفاع سطر ومطابقة لاتيني | مكيّفة · MIT | [بطاقة](paste-cards/typography-arabic.ar.md) | [مثال](examples/typography-arabic.md) |
+| [مراجعة تصميم Apple](skills/identity/apple-design-review/SKILL.ar.md) | مطابقة HIG بأدلة منسوبة، إمكانية وصول مقاسة، طبقة عربية للاتجاه من اليمين | مكيّفة · MIT | [بطاقة](paste-cards/apple-design-review.ar.md) | [مثال](examples/apple-design-review.md) |
 
 ## حسب الأصل
 
 - **أصلية (23):** مخرج ريلز السفر، وصفات ألوان سينمائية، تنظيف الصوت والجهارة، مخرج الكاروسيل، قائمة تعديل الصور، قراءة النصوص، تعلّم فاينمان، سير عمل فيديو Remotion، المستندات والصوت إلى نص، بحث الإنترنت، سكريبت يوتيوب والاحتفاظ، عدة حلقة بودكاست، ترميم الصور وتكبيرها، سجل الادعاءات والتحقق، جمهور مملوك ونشرة بريدية، مذاكرة عربية وFSRS، موسيقى ذكاء اصطناعي للريلز، تحليلات صانع المحتوى، مجتمع مملوك، سرد الفيديو، دمج المهارات، التايم كود وخطة الموشن، قصّ الصمت والتشذيب
-- **مكيفة بترخيص ونسب (16):** مُنسّن النصوص العربية، هوكس وكابشنز الريلز، فيديو الشرح بالعربي، بوابات مراجعة المحتوى، التعلّم النشط، الترجمة المرئية بالعربي، مخرج الستوري بورد، الحكي بالخرائط، مصغّرة يوتيوب بالعربي، عدّة الهوية البصرية، التيبوغرافيا العربية، محتوى SEO وGEO، شرح Motion Canvas، موشن givemotion، عدسة التفكير، التدقيق الأمني
+- **مكيفة بترخيص ونسب (18):** مُنسّن النصوص العربية، هوكس وكابشنز الريلز، فيديو الشرح بالعربي، بوابات مراجعة المحتوى، التعلّم النشط، الترجمة المرئية بالعربي، مخرج الستوري بورد، الحكي بالخرائط، مصغّرة يوتيوب بالعربي، عدّة الهوية البصرية، التيبوغرافيا العربية، محتوى SEO وGEO، شرح Motion Canvas، موشن givemotion، عدسة التفكير، التدقيق الأمني، مراجعة تصميم Apple، فيلم ثلاثي الأبعاد بالكود
 
 ## الفوركات والمشاركات الخارجية
 

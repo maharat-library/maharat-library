@@ -28,6 +28,7 @@ A content-creation toolkit — for AI models and clients.
 | [Silence Cut & Trimming](skills/editing/silence-cut-trimming/SKILL.md) | Lossless trims, Arabic-rhythm silence cuts, breaths protected, cuts reviewed | Original | [card](paste-cards/silence-cut-trimming.en.md) | [example](examples/silence-cut-trimming.md) |
 | [Motion Canvas Explainer](skills/editing/motion-canvas-explainer/SKILL.md) | Generator scenes synced to voice-over, editor preview, Arabic shaping checks | Adapted · MIT | [card](paste-cards/motion-canvas-explainer.en.md) | [example](examples/motion-canvas-explainer.md) |
 | [givemotion Motion](skills/editing/givemotion-motion/SKILL.md) | Agent-built motion graphics, frame self-checks, re-render only changed seconds | Adapted · MIT | [card](paste-cards/givemotion-motion.en.md) | [example](examples/givemotion-motion.md) |
+| [Code-Driven 3D Film](skills/editing/code-driven-3d-film/SKILL.md) | Brief + shotlist, builder per act, GPU-locked renders, measured exposure QC | Adapted · MIT | [card](paste-cards/code-driven-3d-film.en.md) | [example](examples/code-driven-3d-film.md) |
 
 ### Color
 
@@ -99,11 +100,12 @@ A content-creation toolkit — for AI models and clients.
 |---|---|---|---|---|
 | [Brand Identity Kit](skills/identity/brand-identity-kit/SKILL.md) | Strategy → system → voice → one-page guideline | Adapted · MIT | [card](paste-cards/brand-identity-kit.en.md) | [example](examples/brand-identity-kit.md) |
 | [Arabic Typography](skills/identity/typography-arabic/SKILL.md) | Arabic pairing, scale, line-height, Latin matching | Adapted · MIT | [card](paste-cards/typography-arabic.en.md) | [example](examples/typography-arabic.md) |
+| [Apple Design Review](skills/identity/apple-design-review/SKILL.md) | HIG conformance with cited evidence, measured accessibility, Arabic RTL layer | Adapted · MIT | [card](paste-cards/apple-design-review.en.md) | [example](examples/apple-design-review.md) |
 
 ## By origin
 
 - **Original (23):** Travel Reel Director, Cinematic Color Recipes, Audio Cleanup & Loudness, Carousel Director, Photo Retouch Checklist, Text Reading (OCR), Feynman Teach-Back, Remotion Video Workflow, Document & Audio to Text, Internet Research, YouTube Script & Retention, Podcast Episode Kit, Photo Restoration & Upscale, Claim Ledger Fact-Check, Owned Audience & Newsletter, Arabic Study & FSRS, AI Music for Reels, Creator Analytics, Owned Community, Video Storytelling, Skill Fusion, Timecode & Motion Plan, Silence Cut & Trimming
-- **Adapted, licensed & credited (16):** Arabic Humanizer, Reel Hooks & Captions, Arabic Explainer Video, Content Review Gates, Active Learning, Arabic Subtitles, Storyboard Director, Map Storytelling, YouTube Thumbnail (Arabic), Brand Identity Kit, Arabic Typography, SEO & GEO Content, Motion Canvas Explainer, givemotion Motion, Thinking Lens, Security Audit
+- **Adapted, licensed & credited (18):** Arabic Humanizer, Reel Hooks & Captions, Arabic Explainer Video, Content Review Gates, Active Learning, Arabic Subtitles, Storyboard Director, Map Storytelling, YouTube Thumbnail (Arabic), Brand Identity Kit, Arabic Typography, SEO & GEO Content, Motion Canvas Explainer, givemotion Motion, Thinking Lens, Security Audit, Apple Design Review, Code-Driven 3D Film
 
 ## Forks & external contributions
 
