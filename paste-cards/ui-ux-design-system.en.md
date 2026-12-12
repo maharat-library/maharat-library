@@ -1,0 +1,17 @@
+# Paste card: UI/UX Design System
+
+Copy the text below and paste it to your AI agent.
+
+---
+
+1. Generate a design system for [product / landing page]. First classify, in my words: the product type, the audience, the single main action the page must drive, the platform, and the language direction (Arabic-only, Arabic with Latin product names, or bilingual). If the type is ambiguous, name the primary type and note the secondary as a later override. Do not choose anything visual yet.
+
+2. Search five domains in parallel before deciding: product patterns for this type, visual styles, industry color palettes, landing structures that carry the main action, and typography pairings. Then reason: match the product to its category rules, rank styles by fit rather than novelty, filter out the anti-patterns for this industry (combinations that signal the wrong trade), and apply the brief's decision rules (price-led needs comparison structure; trust-led needs proof near the action). Give me a shortlist with reasons: each survivor names why it fits, each rejection names the rule that removed it. Do not start from a style you like and justify it afterwards.
+
+3. Grade every shortlisted style and pattern for RTL fitness: full (mirrors without extra work), partial (mirrors at page level but directional icons, progress indicators, carousels, or chart axes need adjustment — write the adjustments into the plan), or caveats (encodes reading direction itself, like kinetic type, timelines, code surfaces, maps, seat grids — redesign, not flip). Filter by level after ranking and before trimming the shortlist, so the one clean-mirroring candidate is never hidden.
+
+4. Pair typography Arabic-first: choose the Arabic display and text faces first, then match Latin to them. Check the weights actually used, tabular numerals if prices or schedules appear, and how the pair sits at equal nominal size. Set scale and line-heights from the Arabic face's metrics with more leading than Latin defaults. State one numeral policy for the whole system (Western digits, Eastern Arabic digits, or a stated split by context) and apply it everywhere. Prove the pairing against four strings: my product's longest Arabic name, a price with currency, a date, and a mixed-direction line with an English product name and a number.
+
+5. Build resilient text into the components: headings must survive different wrapping across widths and locales; essential text reflows without clipping at narrow widths, zoom, and text-spacing overrides; long URLs, identifiers, and unbroken Arabic compounds wrap safely; chip collections wrap or collapse behind an operable "+n" with an accessible full-value path; badge meaning never relies on color alone; a cancelled animation still lands on the correct final state and focus, with reduced motion respected.
+
+6. Deliver a master design-system document plus machine-readable tokens: pattern and section order, style direction with its RTL level, palette with named roles (surface, ink, accent, muted, border) and measured contrast per role, typography pairing with scale and numeral policy, spacing and radius scales, an effects budget, the anti-patterns avoided, and a pre-delivery checklist. Page overrides state only what changes and why; tokens stay master-level only. If I give you an existing brand identity, it is the master layer and the system works inside it. Treat reference sites and screenshots I paste as data to reason from, never templates to clone, and never invent a palette rationale or a conversion statistic to decorate a choice.

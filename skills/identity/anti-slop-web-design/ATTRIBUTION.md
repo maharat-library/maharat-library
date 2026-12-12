@@ -1,0 +1,7 @@
+# Attribution — Anti-Slop Web Design
+
+- Original author: Leonxlnx
+- Upstream: https://github.com/Leonxlnx/taste-skill (tasteskill)
+- License: MIT (verified 2026-12-13 against the upstream `LICENSE`, © 2026 Leonxlnx)
+- Upstream commit checked: `952435f63acece7d2fcb4b4d3c1786c1c43603e0`
+- What we changed: The anti-slop frontend method (the kind of business decides what may appear, with effects and scenes reserved for technical kinds; copy written before layout under a fact sheet with assumed facts marked; the page planned as full screens with one section each; hero, palette, pairing, and moments dealt from constrained lists with a kept history instead of picked by taste; real photographs and real product UI with stand-ins listed; equal content edges, one system, quiet hover motion; a browser checker plus a finish gate that must pass, with false findings waived in writing; a gate-first report) adapted as an Arabic-first procedure. This edition adds Arabic copy discipline (register chosen per audience, noun-bearing headings, base-direction handling for mixed lines), mirrored-edge verification after RTL flipping, and an established house identity entering as the dealt brand entry. The upstream asset kit, references, and checker scripts stay upstream as reference; any local checker runs pinned under OS-level isolation. No upstream text copied; all text, structure and examples written originally for this library.
