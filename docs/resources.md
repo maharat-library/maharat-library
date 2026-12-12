@@ -168,6 +168,16 @@ license never transfers the depicted brand's trademark rights.
 
 ---
 
+## 7. فهارس المهارات — Skill Indexes
+
+| Resource | What it offers | License / terms | Cost | Creator note |
+|---|---|---|---|---|
+| [Awesome Agent Skills](https://github.com/VoltAgent/awesome-agent-skills) | Curated index of 1,497+ agent skills from official teams and community, compatible with Claude Code, Codex, Gemini CLI, Cursor and more | ✅ **MIT** for the list itself (© 2025 VoltAgent; verified live 2026-12-12, 38,034★); each linked skill keeps its own license | Free | Shelved 2026-12-12 from candidate #17 (a discovery index, not a skill). Use it to find candidate skills, then verify each entry's own LICENSE at its source before adapting anything; the list's MIT does not license the linked skills |
+
+**License safety — فهارس المهارات:** An index's license covers the list, never the entries. Treat every linked skill as unlicensed until its own repository proves otherwise.
+
+---
+
 ## ⚠️ أهم الفخاخ — Top license traps found
 
 1. **Mixkit "Restricted" items** look free but are personal-use only.
