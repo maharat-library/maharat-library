@@ -1,10 +1,12 @@
+![شنطة أدوات صناعة المحتوى](assets/cover.svg)
+
 # مكتبة مهارات — Maharat
 
-مهارات إبداعية بالعربية والإنجليزية. كل مهارة: ملف عربي وملف إنجليزي وبطاقة لصق ومثال.
+شنطة أدوات صناعة المحتوى — لنماذج الذكاء الاصطناعي والعملاء
 
 ## الفهرس
 
-### الكتابة (4)
+### الكتابة
 
 | المهارة | الوظيفة | الأصل | بطاقة | مثال |
 |---|---|---|---|---|
@@ -13,7 +15,7 @@
 | [سكريبت يوتيوب والاحتفاظ](skills/writing/youtube-script-retention/SKILL.ar.md) | التغليف أولًا، عقد سداد الافتتاحية، إعادة خطافات الفصول، تدقيق احتفاظ | أصلية | [بطاقة](paste-cards/youtube-script-retention.ar.md) | [مثال](examples/youtube-script-retention.md) |
 | [سرد الفيديو](skills/writing/video-storytelling/SKILL.ar.md) | قوس قبل/كسر/صعود/تحوّل/هبوط، افتتاح عكسي، تبديل البطل، ذروة ونهاية | أصلية | [بطاقة](paste-cards/video-storytelling.ar.md) | [مثال](examples/video-storytelling.md) |
 
-### مونتاج الفيديو (7)
+### مونتاج الفيديو
 
 | المهارة | الوظيفة | الأصل | بطاقة | مثال |
 |---|---|---|---|---|
@@ -25,13 +27,13 @@
 | [التايم كود وخطة الموشن](skills/editing/timecode-motion-plan/SKILL.ar.md) | تايم كود عربي من الفرست كت، SRT، جدول لقطات وإنسرتات وموشن مربوط بالتعليق | أصلية | [بطاقة](paste-cards/timecode-motion-plan.ar.md) | [مثال](examples/timecode-motion-plan.md) |
 | [قصّ الصمت والتشذيب](skills/editing/silence-cut-trimming/SKILL.ar.md) | تشذيب من غير ترميز، قصّ صمت على إيقاع العربي، أنفاس محمية، قصّات متراجعة | أصلية | [بطاقة](paste-cards/silence-cut-trimming.ar.md) | [مثال](examples/silence-cut-trimming.md) |
 
-### الألوان (1)
+### الألوان
 
 | المهارة | الوظيفة | الأصل | بطاقة | مثال |
 |---|---|---|---|---|
 | [وصفات ألوان سينمائية](skills/color/cinematic-color-recipes/SKILL.ar.md) | تصحيح أولًا ثم ثلاث وصفات قابلة للتكرار | أصلية | [بطاقة](paste-cards/cinematic-color-recipes.ar.md) | [مثال](examples/cinematic-color-recipes.md) |
 
-### الصوت (3)
+### الصوت
 
 | المهارة | الوظيفة | الأصل | بطاقة | مثال |
 |---|---|---|---|---|
@@ -39,28 +41,28 @@
 | [عدة حلقة بودكاست](skills/audio/podcast-episode-kit/SKILL.ar.md) | زاوية، موجز ضيف، قوس أسئلة، خريطة مونتاج، فصول، ملاحظات، مقاطع | أصلية | [بطاقة](paste-cards/podcast-episode-kit.ar.md) | [مثال](examples/podcast-episode-kit.md) |
 | [موسيقى ذكاء اصطناعي للريلز](skills/audio/ai-music-reels/SKILL.ar.md) | موجز، لحام لوب، فيتو كلمات عربية، سجل حقوق، إفصاح | أصلية | [بطاقة](paste-cards/ai-music-reels.ar.md) | [مثال](examples/ai-music-reels.md) |
 
-### الصور والفيديو (2)
+### الصور والفيديو
 
 | المهارة | الوظيفة | الأصل | بطاقة | مثال |
 |---|---|---|---|---|
 | [مخرج الكاروسيل](skills/photo-video/carousel-director/SKILL.ar.md) | كاروسيل ١٠٨٠×١٣٥٠ بسرد بصري | أصلية | [بطاقة](paste-cards/carousel-director.ar.md) | [مثال](examples/carousel-director.md) |
 | [الحكي بالخرائط](skills/photo-video/map-storytelling/SKILL.ar.md) | خرائط مسار/تاريخ صادقة بنسب صحيح | مكيّفة · MIT | [بطاقة](paste-cards/map-storytelling.ar.md) | [مثال](examples/map-storytelling.md) |
 
-### التعديل والترميم (2)
+### التعديل والترميم
 
 | المهارة | الوظيفة | الأصل | بطاقة | مثال |
 |---|---|---|---|---|
 | [قائمة تعديل الصور](skills/retouching/photo-retouch-checklist/SKILL.ar.md) | تعديل غير مرئي يحفظ الهوية وفحص ١٠٠٪ | أصلية | [بطاقة](paste-cards/photo-retouch-checklist.ar.md) | [مثال](examples/photo-retouch-checklist.md) |
 | [ترميم الصور وتكبيرها](skills/retouching/photo-restoration-upscale/SKILL.ar.md) | إصلاح قبل التكبير، فيتو هوية، إفصاح صادق | أصلية | [بطاقة](paste-cards/photo-restoration-upscale.ar.md) | [مثال](examples/photo-restoration-upscale.md) |
 
-### قراءة النصوص (2)
+### قراءة النصوص
 
 | المهارة | الوظيفة | الأصل | بطاقة | مثال |
 |---|---|---|---|---|
 | [قراءة النصوص](skills/text-reading/ocr-text-workflow/SKILL.ar.md) | استخراج عربي/إنجليزي قابل للتحقق ومواضع الشك موسومة | أصلية | [بطاقة](paste-cards/ocr-text-workflow.ar.md) | [مثال](examples/ocr-text-workflow.md) |
 | [المستندات والصوت إلى نص](skills/text-reading/document-to-text/SKILL.ar.md) | PDF/أوفيس/صوت ← نص نظيف قابل للتحقق | أصلية | [بطاقة](paste-cards/document-to-text.ar.md) | [مثال](examples/document-to-text.md) |
 
-### النشر (6)
+### النشر
 
 | المهارة | الوظيفة | الأصل | بطاقة | مثال |
 |---|---|---|---|---|
@@ -71,14 +73,14 @@
 | [تحليلات صانع المحتوى](skills/publishing/creator-analytics/SKILL.ar.md) | مقاييس تحترم الخصوصية، انضباط UTM، خط أساس، فيتو الغرور | أصلية | [بطاقة](paste-cards/creator-analytics.ar.md) | [مثال](examples/creator-analytics.md) |
 | [مجتمع مملوك](skills/publishing/owned-community/SKILL.ar.md) | اكسب الأوضة، قواعد قبل الإطلاق، بوابة عربي RTL، طقوس، مخارج | أصلية | [بطاقة](paste-cards/owned-community.ar.md) | [مثال](examples/owned-community.md) |
 
-### التعلم (2)
+### التعلم
 
 | المهارة | الوظيفة | الأصل | بطاقة | مثال |
 |---|---|---|---|---|
 | [تعلّم فاينمان](skills/learning/feynman-teachback/SKILL.ar.md) | تعلّم بالتدريس وكشف الفجوات ثم النقل | أصلية | [بطاقة](paste-cards/feynman-teachback.ar.md) | [مثال](examples/feynman-teachback.md) |
 | [مذاكرة عربية وFSRS](skills/learning/arabic-study-fsrs/SKILL.ar.md) | بطاقات عربية ذرّية، اختبار RTL، احتفاظ FSRS، ميزانية حمل مراجعة | أصلية | [بطاقة](paste-cards/arabic-study-fsrs.ar.md) | [مثال](examples/arabic-study-fsrs.md) |
 
-### الوكيل (4)
+### الوكيل
 
 | المهارة | الوظيفة | الأصل | بطاقة | مثال |
 |---|---|---|---|---|
@@ -87,7 +89,7 @@
 | [سجل الادعاءات والتحقق](skills/agent/claim-ledger-factcheck/SKILL.ar.md) | كل ادعاء بمصدره، حكم وثقة، إصلاح أو حذف | أصلية | [بطاقة](paste-cards/claim-ledger-factcheck.ar.md) | [مثال](examples/claim-ledger-factcheck.md) |
 | [دمج المهارات](skills/agent/skill-fusion/SKILL.ar.md) | سمّي الفجوة، دقّق، اختبر الأجزاء بجد، غلّف ما تستبدلش، واثبت الكل | أصلية | [بطاقة](paste-cards/skill-fusion.ar.md) | [مثال](examples/skill-fusion.md) |
 
-### الهوية والتيبوغرافيا (2)
+### الهوية والتيبوغرافيا
 
 | المهارة | الوظيفة | الأصل | بطاقة | مثال |
 |---|---|---|---|---|

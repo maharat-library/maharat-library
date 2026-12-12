@@ -1,10 +1,12 @@
+![Maharat — content-creation toolkit](assets/cover.svg)
+
 # Maharat — Skills Library
 
-Creative skills in Arabic and English. Each skill: Arabic file, English file, paste-card, example.
+A content-creation toolkit — for AI models and clients.
 
 ## Index
 
-### Writing (4)
+### Writing
 
 | Skill | Function | Origin | Card | Example |
 |---|---|---|---|---|
@@ -13,7 +15,7 @@ Creative skills in Arabic and English. Each skill: Arabic file, English file, pa
 | [YouTube Script & Retention](skills/writing/youtube-script-retention/SKILL.md) | Packaging first, cold-open payoff contract, chapter re-hooks, retention audit | Original | [card](paste-cards/youtube-script-retention.en.md) | [example](examples/youtube-script-retention.md) |
 | [Video Storytelling](skills/writing/video-storytelling/SKILL.md) | Before/break/climb/turn/land arc, opposite opening, hero swap, peak-end | Original | [card](paste-cards/video-storytelling.en.md) | [example](examples/video-storytelling.md) |
 
-### Video editing (7)
+### Video editing
 
 | Skill | Function | Origin | Card | Example |
 |---|---|---|---|---|
@@ -25,13 +27,13 @@ Creative skills in Arabic and English. Each skill: Arabic file, English file, pa
 | [Timecode & Motion Plan](skills/editing/timecode-motion-plan/SKILL.md) | First-cut Arabic timecode, SRT, shot/insert/motion table locked to narration | Original | [card](paste-cards/timecode-motion-plan.en.md) | [example](examples/timecode-motion-plan.md) |
 | [Silence Cut & Trimming](skills/editing/silence-cut-trimming/SKILL.md) | Lossless trims, Arabic-rhythm silence cuts, breaths protected, cuts reviewed | Original | [card](paste-cards/silence-cut-trimming.en.md) | [example](examples/silence-cut-trimming.md) |
 
-### Color (1)
+### Color
 
 | Skill | Function | Origin | Card | Example |
 |---|---|---|---|---|
 | [Cinematic Color Recipes](skills/color/cinematic-color-recipes/SKILL.md) | Correct first, then three repeatable looks | Original | [card](paste-cards/cinematic-color-recipes.en.md) | [example](examples/cinematic-color-recipes.md) |
 
-### Audio (3)
+### Audio
 
 | Skill | Function | Origin | Card | Example |
 |---|---|---|---|---|
@@ -39,28 +41,28 @@ Creative skills in Arabic and English. Each skill: Arabic file, English file, pa
 | [Podcast Episode Kit](skills/audio/podcast-episode-kit/SKILL.md) | Angle, guest brief, question arc, edit map, chapters, show notes, clips | Original | [card](paste-cards/podcast-episode-kit.en.md) | [example](examples/podcast-episode-kit.md) |
 | [AI Music for Reels](skills/audio/ai-music-reels/SKILL.md) | Brief, loop seam, Arabic-lyrics veto, rights ledger, disclosure | Original | [card](paste-cards/ai-music-reels.en.md) | [example](examples/ai-music-reels.md) |
 
-### Photo & video (2)
+### Photo & video
 
 | Skill | Function | Origin | Card | Example |
 |---|---|---|---|---|
 | [Carousel Director](skills/photo-video/carousel-director/SKILL.md) | 1080×1350 carousel with visual narrative | Original | [card](paste-cards/carousel-director.en.md) | [example](examples/carousel-director.md) |
 | [Map Storytelling](skills/photo-video/map-storytelling/SKILL.md) | Honest route/history maps with correct attribution | Adapted · MIT | [card](paste-cards/map-storytelling.en.md) | [example](examples/map-storytelling.md) |
 
-### Retouching (2)
+### Retouching
 
 | Skill | Function | Origin | Card | Example |
 |---|---|---|---|---|
 | [Photo Retouch Checklist](skills/retouching/photo-retouch-checklist/SKILL.md) | Invisible retouching, identity preserved, 100% check | Original | [card](paste-cards/photo-retouch-checklist.en.md) | [example](examples/photo-retouch-checklist.md) |
 | [Photo Restoration & Upscale](skills/retouching/photo-restoration-upscale/SKILL.md) | Repair before upscale, identity vetoes, honest disclosure | Original | [card](paste-cards/photo-restoration-upscale.en.md) | [example](examples/photo-restoration-upscale.md) |
 
-### Text reading (2)
+### Text reading
 
 | Skill | Function | Origin | Card | Example |
 |---|---|---|---|---|
 | [Text Reading (OCR)](skills/text-reading/ocr-text-workflow/SKILL.md) | Verifiable Arabic/English extraction, doubts marked | Original | [card](paste-cards/ocr-text-workflow.en.md) | [example](examples/ocr-text-workflow.md) |
 | [Document & Audio to Text](skills/text-reading/document-to-text/SKILL.md) | PDF/office/audio → clean verifiable text (MarkItDown/Whisper) | Original | [card](paste-cards/document-to-text.en.md) | [example](examples/document-to-text.md) |
 
-### Publishing (6)
+### Publishing
 
 | Skill | Function | Origin | Card | Example |
 |---|---|---|---|---|
@@ -71,14 +73,14 @@ Creative skills in Arabic and English. Each skill: Arabic file, English file, pa
 | [Creator Analytics](skills/publishing/creator-analytics/SKILL.md) | Privacy-first metrics, UTM discipline, baseline, vanity veto | Original | [card](paste-cards/creator-analytics.en.md) | [example](examples/creator-analytics.md) |
 | [Owned Community](skills/publishing/owned-community/SKILL.md) | Earn the room, rules before launch, Arabic RTL gate, rituals, exits | Original | [card](paste-cards/owned-community.en.md) | [example](examples/owned-community.md) |
 
-### Learning (2)
+### Learning
 
 | Skill | Function | Origin | Card | Example |
 |---|---|---|---|---|
 | [Feynman Teach-Back](skills/learning/feynman-teachback/SKILL.md) | Learn by teaching; gaps exposed, then transfer | Original | [card](paste-cards/feynman-teachback.en.md) | [example](examples/feynman-teachback.md) |
 | [Arabic Study & FSRS](skills/learning/arabic-study-fsrs/SKILL.md) | Atomic Arabic cards, RTL tests, FSRS retention, review-load budget | Original | [card](paste-cards/arabic-study-fsrs.en.md) | [example](examples/arabic-study-fsrs.md) |
 
-### Agent (4)
+### Agent
 
 | Skill | Function | Origin | Card | Example |
 |---|---|---|---|---|
@@ -87,7 +89,7 @@ Creative skills in Arabic and English. Each skill: Arabic file, English file, pa
 | [Claim Ledger Fact-Check](skills/agent/claim-ledger-factcheck/SKILL.md) | Every claim sourced, verdict + confidence, fix or cut | Original | [card](paste-cards/claim-ledger-factcheck.en.md) | [example](examples/claim-ledger-factcheck.md) |
 | [Skill Fusion](skills/agent/skill-fusion/SKILL.md) | Name the gap, audit, test parts for real, wrap not replace, prove the whole | Original | [card](paste-cards/skill-fusion.en.md) | [example](examples/skill-fusion.md) |
 
-### Identity & typography (2)
+### Identity & typography
 
 | Skill | Function | Origin | Card | Example |
 |---|---|---|---|---|
