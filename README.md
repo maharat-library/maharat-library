@@ -26,6 +26,8 @@ A content-creation toolkit — for AI models and clients.
 | [Remotion Video Workflow](skills/editing/remotion-video/SKILL.md) | Programmatic video: animated Arabic text, data-driven scenes | Original | [card](paste-cards/remotion-video.en.md) | [example](examples/remotion-video.md) |
 | [Timecode & Motion Plan](skills/editing/timecode-motion-plan/SKILL.md) | First-cut Arabic timecode, SRT, shot/insert/motion table locked to narration | Original | [card](paste-cards/timecode-motion-plan.en.md) | [example](examples/timecode-motion-plan.md) |
 | [Silence Cut & Trimming](skills/editing/silence-cut-trimming/SKILL.md) | Lossless trims, Arabic-rhythm silence cuts, breaths protected, cuts reviewed | Original | [card](paste-cards/silence-cut-trimming.en.md) | [example](examples/silence-cut-trimming.md) |
+| [Motion Canvas Explainer](skills/editing/motion-canvas-explainer/SKILL.md) | Generator scenes synced to voice-over, editor preview, Arabic shaping checks | Adapted · MIT | [card](paste-cards/motion-canvas-explainer.en.md) | [example](examples/motion-canvas-explainer.md) |
+| [givemotion Motion](skills/editing/givemotion-motion/SKILL.md) | Agent-built motion graphics, frame self-checks, re-render only changed seconds | Adapted · MIT | [card](paste-cards/givemotion-motion.en.md) | [example](examples/givemotion-motion.md) |
 
 ### Color
 
@@ -99,7 +101,7 @@ A content-creation toolkit — for AI models and clients.
 ## By origin
 
 - **Original (23):** Travel Reel Director, Cinematic Color Recipes, Audio Cleanup & Loudness, Carousel Director, Photo Retouch Checklist, Text Reading (OCR), Feynman Teach-Back, Remotion Video Workflow, Document & Audio to Text, Internet Research, YouTube Script & Retention, Podcast Episode Kit, Photo Restoration & Upscale, Claim Ledger Fact-Check, Owned Audience & Newsletter, Arabic Study & FSRS, AI Music for Reels, Creator Analytics, Owned Community, Video Storytelling, Skill Fusion, Timecode & Motion Plan, Silence Cut & Trimming
-- **Adapted, licensed & credited (12):** Arabic Humanizer, Reel Hooks & Captions, Arabic Explainer Video, Content Review Gates, Active Learning, Arabic Subtitles, Storyboard Director, Map Storytelling, YouTube Thumbnail (Arabic), Brand Identity Kit, Arabic Typography, SEO & GEO Content
+- **Adapted, licensed & credited (14):** Arabic Humanizer, Reel Hooks & Captions, Arabic Explainer Video, Content Review Gates, Active Learning, Arabic Subtitles, Storyboard Director, Map Storytelling, YouTube Thumbnail (Arabic), Brand Identity Kit, Arabic Typography, SEO & GEO Content, Motion Canvas Explainer, givemotion Motion
 
 ## Forks & external contributions
 
