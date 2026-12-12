@@ -413,3 +413,19 @@ Legend: ✅ adapt allowed (license stated) · 🔗 link-only (license unverified
 | 219 | [arabic-writing-skill (a-khalid)](https://github.com/a-khalid/arabic-writing-skill) | a-khalid | Writing / Arabic proofreading | Arabic | ✅ MIT (verified live 2026-12-12) | 2 | Arabic proofreading agent skill: spelling, grammar, punctuation, structure review and rhetorical phrasing. Very small repo, verify quality before relying. | Arabic proofreading card for pre-design/pre-publish checks. |
 
 | 220 | [humanizer-skills](https://github.com/abduallahJamal/humanizer-skills) | abduallahJamal | Writing / humanizer bilingual | English + Arabic (RTL) | ✅ MIT (verified live 2026-12-12) | 4 | Bilingual EN/Arabic-RTL humanization and anti-slop suite: 5 agent skills plus zero-dependency verification scripts. Small repo, watch quality. | Bilingual humanizer verification card. |
+
+| 221 | [mashhad-video](https://github.com/SultanAlfaifi/mashhad-video) | SultanAlfaifi | Design / Arabic motion typography | Arabic | ✅ MIT (verified live 2026-12-12) | 15 | Motion-design skill for Codex/Claude Code with Arabic typography and music-free sound. Small repo, watch quality. | Arabic kinetic-typography motion card for Hawamish. |
+
+| 222 | [arabic-calligraphy-skill](https://github.com/akin-demir/arabic-calligraphy-skill) | akin-demir | Design / Arabic calligraphy | Arabic | ✅ MIT (verified live 2026-12-12) | 2 | Offline Arabic typography/calligraphy tools for agents: editable Square Kufic studies, PNG/SVG/PDF export. Very small repo, verify quality. | Arabic calligraphy cover/poster card. |
+
+| 223 | [arabic-documents-skill](https://github.com/mamounjamous/arabic-documents-skill) | mamounjamous | Design / Arabic RTL documents | Arabic/English | ✅ MIT (verified live 2026-12-12) | 2 | Native-quality Arabic and bilingual documents with structurally correct RTL for HTML, DOCX, PPTX and PDF. Very small repo, verify quality. | Arabic RTL document/deck card. |
+
+| 224 | [arabic-ai-skills](https://github.com/theonlym7md/arabic-ai-skills) | theonlym7md | Design / Arabic RTL & localization | Arabic | ✅ MIT (verified live 2026-12-12) | 2 | Arabic UX writing, RTL design and product-localization skills for coding agents. Very small repo, verify quality. | Arabic RTL design/localization card. |
+
+| 225 | [dualkit](https://github.com/dualkit/dualkit) | dualkit | Design / bilingual Arabic-English | Arabic/English | ✅ MIT (verified live 2026-12-12) | 7 | Free tools for products shipping in Arabic and English: agent skills, Gulf formats, bilingual design system and checks. Small repo, watch quality. | Bilingual design-system card. |
+
+| 226 | [noor-ui](https://github.com/ositaka/noor-ui) | ositaka | Design / RTL design system | Arabic/English | ✅ MIT (verified live 2026-12-12) | 8 | RTL-first Arabic/English design system, 77+ components, bilingual email templates, WCAG AA. Small repo, watch quality. | RTL-first component/design card for the newspaper site. |
+
+| 227 | [creator-skills](https://github.com/mehbylabs/creator-skills) | mehbylabs | Design / creator image & thumbnails | English + Arabic dialects (voice) | ✅ MIT (verified live 2026-12-12) | 10 | Creator agent skills: image, video, voice incl. Arabic dialects, thumbnails, ads, explainers. Caution: generation backends such as Higgsfield may need paid credits. | Arabic thumbnail/ad image-prompt card; paid-generation caution. |
+
+| 228 | [arabic-editorial-infographic](https://github.com/elmarakpy/arabic-editorial-infographic) | elmarakpy | Design / Arabic infographic | Arabic | ✅ MIT (verified live 2026-12-12) | 0 | RTL Arabic editorial infographic generator preserving copy verbatim, scene/combined prompts, carousel support. No stars yet, verify quality before relying. | Arabic editorial infographic/carousel card for Hawamish. |
