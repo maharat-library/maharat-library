@@ -15,6 +15,7 @@ A content-creation toolkit — for AI models and clients.
 | [YouTube Script & Retention](skills/writing/youtube-script-retention/SKILL.md) | Packaging first, cold-open payoff contract, chapter re-hooks, retention audit | Original | [card](paste-cards/youtube-script-retention.en.md) | [example](examples/youtube-script-retention.md) |
 | [Video Storytelling](skills/writing/video-storytelling/SKILL.md) | Before/break/climb/turn/land arc, opposite opening, hero swap, peak-end | Original | [card](paste-cards/video-storytelling.en.md) | [example](examples/video-storytelling.md) |
 | [Voice Profile Writing](skills/writing/voice-profile-writing/SKILL.md) | Evidence-graded voice profile from your own texts; new facts, stable traits, overlap check | Adapted · MIT | [card](paste-cards/voice-profile-writing.en.md) | [example](examples/voice-profile-writing.md) |
+| [Plainspoken Diagnosis](skills/writing/plainspoken-diagnosis/SKILL.md) | Report-first text check: density-graded findings, rewrite only when asked | Adapted · MIT | [card](paste-cards/plainspoken-diagnosis.en.md) | [example](examples/plainspoken-diagnosis.md) |
 
 ### Video editing
 
@@ -95,6 +96,7 @@ A content-creation toolkit — for AI models and clients.
 | [Skill Fusion](skills/agent/skill-fusion/SKILL.md) | Name the gap, audit, test parts for real, wrap not replace, prove the whole | Original | [card](paste-cards/skill-fusion.en.md) | [example](examples/skill-fusion.md) |
 | [Thinking Lens](skills/agent/thinking-lens/SKILL.md) | Sourced mental models from a thinker's real work, blind-tested on held-out material | Adapted · MIT | [card](paste-cards/thinking-lens.en.md) | [example](examples/thinking-lens.md) |
 | [Security Audit](skills/agent/security-audit/SKILL.md) | Unit-review audit, independent second check, diff review vs baseline | Adapted · MIT | [card](paste-cards/security-audit.en.md) | [example](examples/security-audit.md) |
+| [Last 30 Days Scan](skills/agent/last-30-days-scan/SKILL.md) | Fixed-window platform scan: hotspot clusters, honest coverage, source-linked report | Adapted · MIT | [card](paste-cards/last-30-days-scan.en.md) | [example](examples/last-30-days-scan.md) |
 
 ### Identity & typography
 
@@ -107,7 +109,7 @@ A content-creation toolkit — for AI models and clients.
 ## By origin
 
 - **Original (23):** Travel Reel Director, Cinematic Color Recipes, Audio Cleanup & Loudness, Carousel Director, Photo Retouch Checklist, Text Reading (OCR), Feynman Teach-Back, Remotion Video Workflow, Document & Audio to Text, Internet Research, YouTube Script & Retention, Podcast Episode Kit, Photo Restoration & Upscale, Claim Ledger Fact-Check, Owned Audience & Newsletter, Arabic Study & FSRS, AI Music for Reels, Creator Analytics, Owned Community, Video Storytelling, Skill Fusion, Timecode & Motion Plan, Silence Cut & Trimming
-- **Adapted, licensed & credited (20):** Arabic Humanizer, Reel Hooks & Captions, Arabic Explainer Video, Content Review Gates, Active Learning, Arabic Subtitles, Storyboard Director, Map Storytelling, YouTube Thumbnail (Arabic), Brand Identity Kit, Arabic Typography, SEO & GEO Content, Motion Canvas Explainer, givemotion Motion, Thinking Lens, Security Audit, Apple Design Review, Code-Driven 3D Film, Creator Benchmark Research, Voice Profile Writing
+- **Adapted, licensed & credited (22):** Arabic Humanizer, Reel Hooks & Captions, Arabic Explainer Video, Content Review Gates, Active Learning, Arabic Subtitles, Storyboard Director, Map Storytelling, YouTube Thumbnail (Arabic), Brand Identity Kit, Arabic Typography, SEO & GEO Content, Motion Canvas Explainer, givemotion Motion, Thinking Lens, Security Audit, Apple Design Review, Code-Driven 3D Film, Creator Benchmark Research, Voice Profile Writing, Plainspoken Diagnosis, Last 30 Days Scan
 
 ## Forks & external contributions
 
