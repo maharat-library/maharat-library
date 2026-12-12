@@ -90,6 +90,8 @@ A content-creation toolkit — for AI models and clients.
 | [Internet Research](skills/agent/internet-research/SKILL.md) | Arabic-first cross-platform research brief: triangulation, dates, confidence | Original | [card](paste-cards/internet-research.en.md) | [example](examples/internet-research.md) |
 | [Claim Ledger Fact-Check](skills/agent/claim-ledger-factcheck/SKILL.md) | Every claim sourced, verdict + confidence, fix or cut | Original | [card](paste-cards/claim-ledger-factcheck.en.md) | [example](examples/claim-ledger-factcheck.md) |
 | [Skill Fusion](skills/agent/skill-fusion/SKILL.md) | Name the gap, audit, test parts for real, wrap not replace, prove the whole | Original | [card](paste-cards/skill-fusion.en.md) | [example](examples/skill-fusion.md) |
+| [Thinking Lens](skills/agent/thinking-lens/SKILL.md) | Sourced mental models from a thinker's real work, blind-tested on held-out material | Adapted · MIT | [card](paste-cards/thinking-lens.en.md) | [example](examples/thinking-lens.md) |
+| [Security Audit](skills/agent/security-audit/SKILL.md) | Unit-review audit, independent second check, diff review vs baseline | Adapted · MIT | [card](paste-cards/security-audit.en.md) | [example](examples/security-audit.md) |
 
 ### Identity & typography
 
@@ -101,7 +103,7 @@ A content-creation toolkit — for AI models and clients.
 ## By origin
 
 - **Original (23):** Travel Reel Director, Cinematic Color Recipes, Audio Cleanup & Loudness, Carousel Director, Photo Retouch Checklist, Text Reading (OCR), Feynman Teach-Back, Remotion Video Workflow, Document & Audio to Text, Internet Research, YouTube Script & Retention, Podcast Episode Kit, Photo Restoration & Upscale, Claim Ledger Fact-Check, Owned Audience & Newsletter, Arabic Study & FSRS, AI Music for Reels, Creator Analytics, Owned Community, Video Storytelling, Skill Fusion, Timecode & Motion Plan, Silence Cut & Trimming
-- **Adapted, licensed & credited (14):** Arabic Humanizer, Reel Hooks & Captions, Arabic Explainer Video, Content Review Gates, Active Learning, Arabic Subtitles, Storyboard Director, Map Storytelling, YouTube Thumbnail (Arabic), Brand Identity Kit, Arabic Typography, SEO & GEO Content, Motion Canvas Explainer, givemotion Motion
+- **Adapted, licensed & credited (16):** Arabic Humanizer, Reel Hooks & Captions, Arabic Explainer Video, Content Review Gates, Active Learning, Arabic Subtitles, Storyboard Director, Map Storytelling, YouTube Thumbnail (Arabic), Brand Identity Kit, Arabic Typography, SEO & GEO Content, Motion Canvas Explainer, givemotion Motion, Thinking Lens, Security Audit
 
 ## Forks & external contributions
 

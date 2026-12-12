@@ -1,0 +1,7 @@
+# Example — Security Audit / التدقيق الأمني
+
+Before publishing a small open-source library, its maintainer ran a full unit-review audit. The first pass reported 34 findings; the independent second check rejected six as unreachable, downgraded five to hardening suggestions, and merged twelve that shared three root causes — leaving 14 confirmed defects, each with file-and-line evidence. The maintainer validated every confirmed finding against the source before patching, fixed them in dependency order, and verified each fix closed its attack path. The baseline then made the next three pull requests cheap to review: diff review reported one new defect in the second PR and stayed silent about the already-fixed baseline items. The report stayed private until the fixed release shipped, and its coverage section stated plainly that the vendored parser was excluded and why.
+
+---
+
+قبل نشر مكتبة صغيرة مفتوحة المصدر، شغّل صاحبها تدقيقًا كاملًا بمراجعة الوحدات. أبلغ المرور الأول عن أربع وثلاثين ملاحظة؛ رفض الفحص الثاني المستقل ستًا منها لتعذر بلوغها، وخفض خمسًا إلى اقتراحات تقوية، ودمج اثنتي عشرة تشترك في ثلاثة أسباب جذرية — فبقي أربعة عشر عيبًا مؤكدًا، كلٌّ منها بدليل ملف وسطر. وثّق صاحب المكتبة كل ملاحظة مؤكدة مقابل المصدر قبل الإصلاح، وأصلحها بترتيب التبعيات، وتأكد أن كل إصلاح أغلق مسار هجومه. جعل خط الأساس بعدها مراجعة طلبات الدمج الثلاثة التالية رخيصة: أبلغت مراجعة الفروق عن عيب جديد واحد في الطلب الثاني وصمتت عن بنود خط الأساس المصلحة أصلًا. بقي التقرير خاصًا حتى نُشر الإصدار المصلح، وذكر قسم التغطية صراحة أن المحلل المضمّن مستثنى ولماذا.

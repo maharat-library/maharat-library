@@ -1,0 +1,7 @@
+# Example — Thinking Lens / عدسة التفكير
+
+A history channel prepared an episode on why dynasties decay, using Ibn Khaldun as its lens. The prior snapshot said "group feeling fades after three generations" and little else. Research in the Muqaddimah (Arabic edition, archived by chapter) sealed six documented positions as the exam, then extracted moves the snapshot had missed: measuring a state's age by the cohesion of its founding group, pricing luxury as a fiscal and moral variable at once, and treating taxation curves as a symptom rather than a cause. One popular model — "he predicted modern economics" — failed the third check (generic hindsight) and was cut. The blind exam graded the lens consistent on five of six sealed positions and honest on the sixth, where the sources are silent about cities without a founding group; the episode script said so on air instead of inventing an answer.
+
+---
+
+أعدّت قناة تاريخية حلقة عن أسباب انحلال الدول، متخذة ابن خلدون عدسة لها. قالت اللقطة الأولية «تضعف العصبية بعد ثلاثة أجيال» ولم تزد كثيرًا. حجز البحث في المقدمة (الطبعة العربية، مؤرشفة بالفصول) ستة مواقف موثقة امتحانًا، ثم استخرج حركات فاتت اللقطة: قياس عمر الدولة بتماسك جماعتها المؤسسة، وحساب الترف متغيرًا ماليًا وأخلاقيًا في آن، ومعاملة منحنيات الجباية عرَضًا لا سببًا. سقط نموذج شائع — «تنبأ بالاقتصاد الحديث» — في الفحص الثالث (حكمة لاحقة عامة) فحُذف. قيّم الامتحان الأعمى العدسة متسقة في خمسة من المواقف الستة المحجوبة وصريحة في السادس، حيث تصمت المصادر عن مدن بلا جماعة مؤسسة؛ فقال نص الحلقة ذلك على الهواء بدل اختلاق إجابة.
