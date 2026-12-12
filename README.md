@@ -81,6 +81,7 @@ A content-creation toolkit — for AI models and clients.
 | [Owned Community](skills/publishing/owned-community/SKILL.md) | Earn the room, rules before launch, Arabic RTL gate, rituals, exits | Original | [card](paste-cards/owned-community.en.md) | [example](examples/owned-community.md) |
 | [Creator Benchmark Research](skills/publishing/creator-benchmark-research/SKILL.md) | Peer gates, strong-post breakdowns, account diagnosis, titles from evidence | Adapted · MIT-0 | [card](paste-cards/creator-benchmark-research.en.md) | [example](examples/creator-benchmark-research.md) |
 | [Product Marketing Context](skills/publishing/product-marketing-context/SKILL.md) | One shared brief every marketing task reads first: positioning, proof, voice, learnings | Adapted · MIT | [card](paste-cards/product-marketing-context.en.md) | [example](examples/product-marketing-context.md) |
+| [Seasonal Content Calendar](skills/publishing/seasonal-content-calendar/SKILL.md) | Pillars, honest capacity, sourced Hijri/national dates, batched production, month review | Adapted · MIT | [card](paste-cards/seasonal-content-calendar.en.md) | [example](examples/seasonal-content-calendar.md) |
 
 ### Learning
 

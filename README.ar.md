@@ -81,6 +81,7 @@
 | [مجتمع مملوك](skills/publishing/owned-community/SKILL.ar.md) | اكسب الأوضة، قواعد قبل الإطلاق، بوابة عربي RTL، طقوس، مخارج | أصلية | [بطاقة](paste-cards/owned-community.ar.md) | [مثال](examples/owned-community.md) |
 | [بحث الأقران لصانع المحتوى](skills/publishing/creator-benchmark-research/SKILL.ar.md) | بوابات أقران، تفكيك منشورات قوية، تشخيص حساب، عناوين من الأدلة | مكيّفة · MIT-0 | [بطاقة](paste-cards/creator-benchmark-research.ar.md) | [مثال](examples/creator-benchmark-research.md) |
 | [سياق تسويق المنتج](skills/publishing/product-marketing-context/SKILL.ar.md) | موجز مشترك واحد تقرأه كل مهمة تسويقية أولًا: تموضع وأدلة وصوت ودروس | مكيّفة · MIT | [بطاقة](paste-cards/product-marketing-context.ar.md) | [مثال](examples/product-marketing-context.md) |
+| [تقويم المحتوى الموسمي](skills/publishing/seasonal-content-calendar/SKILL.ar.md) | ركائز وطاقة صادقة وتواريخ هجرية ووطنية مصدرية وإنتاج مجمع ومراجعة شهرية | مكيّفة · MIT | [بطاقة](paste-cards/seasonal-content-calendar.ar.md) | [مثال](examples/seasonal-content-calendar.md) |
 
 ### التعلم
 
