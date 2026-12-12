@@ -1,0 +1,7 @@
+# Example — Voice Profile Writing / الكتابة بملف الصوت
+
+A travel creator filed nine transcripts of her own reels: seven checked against the audio, two automatic. The profile found stable traits across the seven strong samples — a place named in the first line, short sentences under twelve words, one sensory detail per scene, and a closing question to the viewer — while a formal Fusha opening appeared only in the two automatic transcripts and was marked conflicting, then traced to transcription cleanup rather than her voice. For a new reel about a mountain market, the fact list came first: altitude, three stalls, one price. The draft applied the stable traits to those facts only. The overlap check caught one sentence lifted from an older reel about a coastal market; it was rewritten from the new facts, and the delivery note recorded the change.
+
+---
+
+حفظت صانعة محتوى سفر تسعة تفريغات من ريلزها: سبعة مفحوصة مقابل الصوت، واثنان تلقائيان. وجد الملف سمات مستقرة عبر العينات القوية السبع — مكان يُسمّى في السطر الأول، وجمل قصيرة دون اثنتي عشرة كلمة، وتفصيل حسي واحد لكل مشهد، وسؤال ختامي للمشاهد — بينما ظهر افتتاح بالفصحى الرسمية في التفريغين التلقائيين فقط فوُسم متعارضًا، ثم تبيّن أنه من تنظيف التفريغ لا من صوتها. لريل جديد عن سوق جبلي، جاءت قائمة الوقائع أولًا: الارتفاع، وثلاثة أكشاك، وسعر واحد. طبّقت المسودة السمات المستقرة على تلك الوقائع فقط. التقط فحص التداخل جملة واحدة مأخوذة من ريل أقدم عن سوق ساحلي؛ أُعيدت كتابتها من الوقائع الجديدة، وسجّلت ملاحظة التسليم التغيير.

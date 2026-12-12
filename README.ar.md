@@ -14,6 +14,7 @@
 | [هوكس وكابشنز الريلز](skills/writing/reel-hooks-captions/SKILL.ar.md) | تقييم الهوك قبل التصوير وفحص نافذة الكابشن | مكيّفة · MIT | [بطاقة](paste-cards/reel-hooks-captions.ar.md) | [مثال](examples/reel-hooks-captions.md) |
 | [سكريبت يوتيوب والاحتفاظ](skills/writing/youtube-script-retention/SKILL.ar.md) | التغليف أولًا، عقد سداد الافتتاحية، إعادة خطافات الفصول، تدقيق احتفاظ | أصلية | [بطاقة](paste-cards/youtube-script-retention.ar.md) | [مثال](examples/youtube-script-retention.md) |
 | [سرد الفيديو](skills/writing/video-storytelling/SKILL.ar.md) | قوس قبل/كسر/صعود/تحوّل/هبوط، افتتاح عكسي، تبديل البطل، ذروة ونهاية | أصلية | [بطاقة](paste-cards/video-storytelling.ar.md) | [مثال](examples/video-storytelling.md) |
+| [الكتابة بملف الصوت](skills/writing/voice-profile-writing/SKILL.ar.md) | ملف صوت مصنف الأدلة من نصوصك؛ وقائع جديدة وسمات مستقرة وفحص تداخل | مكيّفة · MIT | [بطاقة](paste-cards/voice-profile-writing.ar.md) | [مثال](examples/voice-profile-writing.md) |
 
 ### مونتاج الفيديو
 
@@ -75,6 +76,7 @@
 | [جمهور مملوك ونشرة بريدية](skills/publishing/owned-audience-newsletter/SKILL.ar.md) | قائمة بالموافقة، سلسلة ترحيب، وصول للإنبوكس، مقاييس صادقة | أصلية | [بطاقة](paste-cards/owned-audience-newsletter.ar.md) | [مثال](examples/owned-audience-newsletter.md) |
 | [تحليلات صانع المحتوى](skills/publishing/creator-analytics/SKILL.ar.md) | مقاييس تحترم الخصوصية، انضباط UTM، خط أساس، فيتو الغرور | أصلية | [بطاقة](paste-cards/creator-analytics.ar.md) | [مثال](examples/creator-analytics.md) |
 | [مجتمع مملوك](skills/publishing/owned-community/SKILL.ar.md) | اكسب الأوضة، قواعد قبل الإطلاق، بوابة عربي RTL، طقوس، مخارج | أصلية | [بطاقة](paste-cards/owned-community.ar.md) | [مثال](examples/owned-community.md) |
+| [بحث الأقران لصانع المحتوى](skills/publishing/creator-benchmark-research/SKILL.ar.md) | بوابات أقران، تفكيك منشورات قوية، تشخيص حساب، عناوين من الأدلة | مكيّفة · MIT-0 | [بطاقة](paste-cards/creator-benchmark-research.ar.md) | [مثال](examples/creator-benchmark-research.md) |
 
 ### التعلم
 
@@ -105,7 +107,7 @@
 ## حسب الأصل
 
 - **أصلية (23):** مخرج ريلز السفر، وصفات ألوان سينمائية، تنظيف الصوت والجهارة، مخرج الكاروسيل، قائمة تعديل الصور، قراءة النصوص، تعلّم فاينمان، سير عمل فيديو Remotion، المستندات والصوت إلى نص، بحث الإنترنت، سكريبت يوتيوب والاحتفاظ، عدة حلقة بودكاست، ترميم الصور وتكبيرها، سجل الادعاءات والتحقق، جمهور مملوك ونشرة بريدية، مذاكرة عربية وFSRS، موسيقى ذكاء اصطناعي للريلز، تحليلات صانع المحتوى، مجتمع مملوك، سرد الفيديو، دمج المهارات، التايم كود وخطة الموشن، قصّ الصمت والتشذيب
-- **مكيفة بترخيص ونسب (18):** مُنسّن النصوص العربية، هوكس وكابشنز الريلز، فيديو الشرح بالعربي، بوابات مراجعة المحتوى، التعلّم النشط، الترجمة المرئية بالعربي، مخرج الستوري بورد، الحكي بالخرائط، مصغّرة يوتيوب بالعربي، عدّة الهوية البصرية، التيبوغرافيا العربية، محتوى SEO وGEO، شرح Motion Canvas، موشن givemotion، عدسة التفكير، التدقيق الأمني، مراجعة تصميم Apple، فيلم ثلاثي الأبعاد بالكود
+- **مكيفة بترخيص ونسب (20):** مُنسّن النصوص العربية، هوكس وكابشنز الريلز، فيديو الشرح بالعربي، بوابات مراجعة المحتوى، التعلّم النشط، الترجمة المرئية بالعربي، مخرج الستوري بورد، الحكي بالخرائط، مصغّرة يوتيوب بالعربي، عدّة الهوية البصرية، التيبوغرافيا العربية، محتوى SEO وGEO، شرح Motion Canvas، موشن givemotion، عدسة التفكير، التدقيق الأمني، مراجعة تصميم Apple، فيلم ثلاثي الأبعاد بالكود، بحث الأقران لصانع المحتوى، الكتابة بملف الصوت
 
 ## الفوركات والمشاركات الخارجية
 

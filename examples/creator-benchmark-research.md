@@ -1,0 +1,7 @@
+# Example — Creator Benchmark Research / بحث الأقران لصانع المحتوى
+
+A history channel with 40,000 subscribers wanted to know why its explainers stalled at half the views of similar channels. The peer gates admitted four Arabic history accounts between 15,000 and 300,000 subscribers, each with a recent video beating its own median. Breakdowns showed all four opened on a concrete object or date in the first three seconds, while the channel opened on a general question. The diagnosis named that single gap first: titles promised topics, peers promised answers. Three new titles were drafted per video — payoff, problem, surprising fact — and the next video opened on the object itself. At the 48-hour review it passed the channel median; at 7 days the note recorded which title style carried the saves, and the peer set was kept for the next quarter.
+
+---
+
+أرادت قناة تاريخ بأربعين ألف مشترك معرفة سبب توقف شروحاتها عند نصف مشاهدات قنوات مشابهة. قبلت بوابات الأقران أربعة حسابات تاريخ عربية بين خمسة عشر ألفًا وثلاثمائة ألف مشترك، لكل منها فيديو حديث تفوق على وسيط صاحبه. أظهرت التفكيكات أن الأربعة افتتحوا بشيء ملموس أو تاريخ في الثواني الثلاث الأولى، بينما افتتحت القناة بسؤال عام. سمّى التشخيص تلك الفجوة الواحدة أولًا: العناوين وعدت بموضوعات، والأقران وعدوا بإجابات. صُنعت ثلاثة عناوين جديدة لكل فيديو — العائد، والمشكلة، والحقيقة المفاجئة — وافتتح الفيديو التالي بالشيء نفسه. في مراجعة الثماني والأربعين ساعة تجاوز وسيط القناة؛ وفي مراجعة الأيام السبعة سجّلت الملاحظة أي أسلوب عنوان حمل الحفظ، وحُفظت مجموعة الأقران للربع التالي.
