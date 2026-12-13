@@ -17,6 +17,7 @@
 | [الكتابة بملف الصوت](skills/writing/voice-profile-writing/SKILL.ar.md) | ملف صوت مصنف الأدلة من نصوصك؛ وقائع جديدة وسمات مستقرة وفحص تداخل | مكيّفة · MIT | [بطاقة](paste-cards/voice-profile-writing.ar.md) | [مثال](examples/voice-profile-writing.md) |
 | [تشخيص النص قبل النشر](skills/writing/plainspoken-diagnosis/SKILL.ar.md) | فحص يبدأ بالتقرير: نتائج مدرجة بالكثافة، وإعادة كتابة عند الطلب فقط | مكيّفة · MIT | [بطاقة](paste-cards/plainspoken-diagnosis.ar.md) | [مثال](examples/plainspoken-diagnosis.md) |
 | [الترجمة التقنية (عربي ↔ إنجليزي)](skills/writing/technical-translation-ar/SKILL.ar.md) | حماية الكود والتخطيط، ومسرد ملزم، ومراجعة فقرات مدرجة | مكيّفة · MIT | [بطاقة](paste-cards/technical-translation-ar.ar.md) | [مثال](examples/technical-translation-ar.md) |
+| [ترجمة الكتب](skills/writing/book-translation-ar/SKILL.ar.md) | ترجمة كتاب كامل إلى العربية فصلًا فصلًا: بوابة حقوق، ومسرد ملزم، وفصل تجريبي، ونقاط حفظ، ومراجعة دقة بالعينة، وتنضيد من اليمين إلى اليسار. |
 
 ### مونتاج الفيديو
 
@@ -36,12 +37,14 @@
 | [فيلم ثلاثي الأبعاد بالكود](skills/editing/code-driven-3d-film/SKILL.ar.md) | موجز وقائمة لقطات، بنّاء لكل فصل، تصيير بقفل GPU، فحص تعريض مقاس | مكيّفة · MIT | [بطاقة](paste-cards/code-driven-3d-film.ar.md) | [مثال](examples/code-driven-3d-film.md) |
 | [تحويل HTML إلى فيديو](skills/editing/html-to-video-render/SKILL.ar.md) | تركيب HTML إلى MP4 حتمي: مقاطع مؤقتة، عرض بالبحث، ترجمة عربية من اليمين إلى اليسار | مكيّفة · Apache-2.0 | [بطاقة](paste-cards/html-to-video-render.ar.md) | [مثال](examples/html-to-video-render.md) |
 | [برومبتات فيديو الذكاء الاصطناعي وسلسلة المقاطع](skills/editing/ai-video-prompt-chain/SKILL.ar.md) | برومبتات سداسية، كتل شخصية حرفية، تسلسل مقاطع، تقارير إثبات بالإطارات | مكيّفة · MIT | [بطاقة](paste-cards/ai-video-prompt-chain.ar.md) | [مثال](examples/ai-video-prompt-chain.md) |
+| [إعادة مزامنة الترجمة](skills/editing/subtitle-resync/SKILL.ar.md) | إصلاح ترجمات عربية منجرفة: تشخيص الإزاحة مقابل التمدد مقابل تلف المقاطع، والمحاذاة مع الكلام، والتحقق عند ثلاث نقاط، وإعادة فحص سرعة القراءة واليمين إلى اليسار. |
 
 ### الألوان
 
 | المهارة | الوظيفة | الأصل | بطاقة | مثال |
 |---|---|---|---|---|
 | [وصفات ألوان سينمائية](skills/color/cinematic-color-recipes/SKILL.ar.md) | تصحيح أولًا ثم ثلاث وصفات قابلة للتكرار | أصلية | [بطاقة](paste-cards/cinematic-color-recipes.ar.md) | [مثال](examples/cinematic-color-recipes.md) |
+| [إدارة الألوان](skills/color/color-management/SKILL.ar.md) | الحفاظ على اتساق الألوان من الكاميرا إلى التصدير: جرد المصادر، وفضاء عمل وتحويل عرض واحد، وتحويلات مفردة، وفحوص مقاييس، وتصديرات معلنة. |
 
 ### الصوت
 

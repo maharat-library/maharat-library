@@ -17,6 +17,7 @@ A content-creation toolkit — for AI models and clients.
 | [Voice Profile Writing](skills/writing/voice-profile-writing/SKILL.md) | Evidence-graded voice profile from your own texts; new facts, stable traits, overlap check | Adapted · MIT | [card](paste-cards/voice-profile-writing.en.md) | [example](examples/voice-profile-writing.md) |
 | [Plainspoken Diagnosis](skills/writing/plainspoken-diagnosis/SKILL.md) | Report-first text check: density-graded findings, rewrite only when asked | Adapted · MIT | [card](paste-cards/plainspoken-diagnosis.en.md) | [example](examples/plainspoken-diagnosis.md) |
 | [Technical Translation (Arabic ↔ English)](skills/writing/technical-translation-ar/SKILL.md) | Protected code/layout, binding glossary, scored paragraph review | Adapted · MIT | [card](paste-cards/technical-translation-ar.en.md) | [example](examples/technical-translation-ar.md) |
+| [book-translation-ar](skills/writing/book-translation-ar/SKILL.md) | Translate a whole book into Arabic chapter by chapter: rights gate, binding glossary, pilot chapter, checkpoints, sampled accuracy review, RTL typesetting. |
 
 ### Video editing
 
@@ -36,12 +37,14 @@ A content-creation toolkit — for AI models and clients.
 | [Code-Driven 3D Film](skills/editing/code-driven-3d-film/SKILL.md) | Brief + shotlist, builder per act, GPU-locked renders, measured exposure QC | Adapted · MIT | [card](paste-cards/code-driven-3d-film.en.md) | [example](examples/code-driven-3d-film.md) |
 | [HTML to Video Render](skills/editing/html-to-video-render/SKILL.md) | HTML composition → deterministic MP4: timed clips, seek-render, Arabic RTL captions | Adapted · Apache-2.0 | [card](paste-cards/html-to-video-render.en.md) | [example](examples/html-to-video-render.md) |
 | [AI Video Prompts & Clip Chaining](skills/editing/ai-video-prompt-chain/SKILL.md) | Six-part prompts, verbatim character blocks, segment chaining, frame-proof reports | Adapted · MIT | [card](paste-cards/ai-video-prompt-chain.en.md) | [example](examples/ai-video-prompt-chain.md) |
+| [subtitle-resync](skills/editing/subtitle-resync/SKILL.md) | Repair drifted Arabic subtitles: diagnose offset vs stretch vs segment damage, align to speech, verify at three points, re-check reading speed and RTL. |
 
 ### Color
 
 | Skill | Function | Origin | Card | Example |
 |---|---|---|---|---|
 | [Cinematic Color Recipes](skills/color/cinematic-color-recipes/SKILL.md) | Correct first, then three repeatable looks | Original | [card](paste-cards/cinematic-color-recipes.en.md) | [example](examples/cinematic-color-recipes.md) |
+| [color-management](skills/color/color-management/SKILL.md) | Keep color consistent from camera to export: source inventory, one working space and display transform, single conversions, scope checks, declared exports. |
 
 ### Audio
 
@@ -126,7 +129,7 @@ A content-creation toolkit — for AI models and clients.
 ## By origin
 
 - **Original (23):** Travel Reel Director, Cinematic Color Recipes, Audio Cleanup & Loudness, Carousel Director, Photo Retouch Checklist, Text Reading (OCR), Feynman Teach-Back, Remotion Video Workflow, Document & Audio to Text, Internet Research, YouTube Script & Retention, Podcast Episode Kit, Photo Restoration & Upscale, Claim Ledger Fact-Check, Owned Audience & Newsletter, Arabic Study & FSRS, AI Music for Reels, Creator Analytics, Owned Community, Video Storytelling, Skill Fusion, Timecode & Motion Plan, Silence Cut & Trimming
-- **Adapted, licensed & credited (39):** Arabic Humanizer, Reel Hooks & Captions, Arabic Explainer Video, Content Review Gates, Active Learning, Arabic Subtitles, Storyboard Director, Map Storytelling, YouTube Thumbnail (Arabic), Brand Identity Kit, Arabic Typography, SEO & GEO Content, Motion Canvas Explainer, givemotion Motion, Thinking Lens, Security Audit, Apple Design Review, Code-Driven 3D Film, Creator Benchmark Research, Voice Profile Writing, Plainspoken Diagnosis, Last 30 Days Scan, Technical Translation (Arabic ↔ English), Product Marketing Context, Skill Creator, Small Business Assistant, Evidence-First Reading, HTML to Video Render, Seasonal Content Calendar, UI/UX Design System, Anti-Slop Web Design, AI Video Prompts & Clip Chaining, Remotion Production Rules, Narrated Video Pipeline, Creator Knowledge Base, Technical SEO Audit, Video to Notes, Free Model Rotation, Data Story Workflow
+- **Adapted, licensed & credited (42):** Arabic Humanizer, Reel Hooks & Captions, Arabic Explainer Video, Content Review Gates, Active Learning, Arabic Subtitles, Storyboard Director, Map Storytelling, YouTube Thumbnail (Arabic), Brand Identity Kit, Arabic Typography, SEO & GEO Content, Motion Canvas Explainer, givemotion Motion, Thinking Lens, Security Audit, Apple Design Review, Code-Driven 3D Film, Creator Benchmark Research, Voice Profile Writing, Plainspoken Diagnosis, Last 30 Days Scan, Technical Translation (Arabic ↔ English), Product Marketing Context, Skill Creator, Small Business Assistant, Evidence-First Reading, HTML to Video Render, Seasonal Content Calendar, UI/UX Design System, Anti-Slop Web Design, AI Video Prompts & Clip Chaining, Remotion Production Rules, Narrated Video Pipeline, Creator Knowledge Base, Technical SEO Audit, Video to Notes, Free Model Rotation, Data Story Workflow, Color Management, Book Translation Ar, Subtitle Resync
 
 ## Forks & external contributions
 
