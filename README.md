@@ -85,6 +85,7 @@ A content-creation toolkit — for AI models and clients.
 | [Creator Benchmark Research](skills/publishing/creator-benchmark-research/SKILL.md) | Peer gates, strong-post breakdowns, account diagnosis, titles from evidence | Adapted · MIT-0 | [card](paste-cards/creator-benchmark-research.en.md) | [example](examples/creator-benchmark-research.md) |
 | [Product Marketing Context](skills/publishing/product-marketing-context/SKILL.md) | One shared brief every marketing task reads first: positioning, proof, voice, learnings | Adapted · MIT | [card](paste-cards/product-marketing-context.en.md) | [example](examples/product-marketing-context.md) |
 | [Seasonal Content Calendar](skills/publishing/seasonal-content-calendar/SKILL.md) | Pillars, honest capacity, sourced Hijri/national dates, batched production, month review | Adapted · MIT | [card](paste-cards/seasonal-content-calendar.en.md) | [example](examples/seasonal-content-calendar.md) |
+| [Technical SEO Audit](skills/publishing/technical-seo-audit/SKILL.md) | Fatal-first crawl/index triage, revenue-ordered fixes as owner-approved diffs, Arabic hreflang discipline | Adapted · MIT | [card](paste-cards/technical-seo-audit.en.md) | [example](examples/technical-seo-audit.md) |
 
 ### Learning
 
@@ -93,6 +94,7 @@ A content-creation toolkit — for AI models and clients.
 | [Feynman Teach-Back](skills/learning/feynman-teachback/SKILL.md) | Learn by teaching; gaps exposed, then transfer | Original | [card](paste-cards/feynman-teachback.en.md) | [example](examples/feynman-teachback.md) |
 | [Arabic Study & FSRS](skills/learning/arabic-study-fsrs/SKILL.md) | Atomic Arabic cards, RTL tests, FSRS retention, review-load budget | Original | [card](paste-cards/arabic-study-fsrs.en.md) | [example](examples/arabic-study-fsrs.md) |
 | [Evidence-First Reading](skills/learning/evidence-first-reading/SKILL.md) | Rebuild the argument: claim tree, evidence ledger, confidence labels, recall check | Adapted · MIT | [card](paste-cards/evidence-first-reading.en.md) | [example](examples/evidence-first-reading.md) |
+| [Video to Notes](skills/learning/video-to-notes/SKILL.md) | Timestamp-anchored notes from subtitles first: chapters, two depths, queued batches, per-source attribution | Adapted · MIT | [card](paste-cards/video-to-notes.en.md) | [example](examples/video-to-notes.md) |
 
 ### Agent
 
@@ -122,7 +124,7 @@ A content-creation toolkit — for AI models and clients.
 ## By origin
 
 - **Original (23):** Travel Reel Director, Cinematic Color Recipes, Audio Cleanup & Loudness, Carousel Director, Photo Retouch Checklist, Text Reading (OCR), Feynman Teach-Back, Remotion Video Workflow, Document & Audio to Text, Internet Research, YouTube Script & Retention, Podcast Episode Kit, Photo Restoration & Upscale, Claim Ledger Fact-Check, Owned Audience & Newsletter, Arabic Study & FSRS, AI Music for Reels, Creator Analytics, Owned Community, Video Storytelling, Skill Fusion, Timecode & Motion Plan, Silence Cut & Trimming
-- **Adapted, licensed & credited (35):** Arabic Humanizer, Reel Hooks & Captions, Arabic Explainer Video, Content Review Gates, Active Learning, Arabic Subtitles, Storyboard Director, Map Storytelling, YouTube Thumbnail (Arabic), Brand Identity Kit, Arabic Typography, SEO & GEO Content, Motion Canvas Explainer, givemotion Motion, Thinking Lens, Security Audit, Apple Design Review, Code-Driven 3D Film, Creator Benchmark Research, Voice Profile Writing, Plainspoken Diagnosis, Last 30 Days Scan, Technical Translation (Arabic ↔ English), Product Marketing Context, Skill Creator, Small Business Assistant, Evidence-First Reading, HTML to Video Render, Seasonal Content Calendar, UI/UX Design System, Anti-Slop Web Design, AI Video Prompts & Clip Chaining, Remotion Production Rules, Narrated Video Pipeline, Creator Knowledge Base
+- **Adapted, licensed & credited (37):** Arabic Humanizer, Reel Hooks & Captions, Arabic Explainer Video, Content Review Gates, Active Learning, Arabic Subtitles, Storyboard Director, Map Storytelling, YouTube Thumbnail (Arabic), Brand Identity Kit, Arabic Typography, SEO & GEO Content, Motion Canvas Explainer, givemotion Motion, Thinking Lens, Security Audit, Apple Design Review, Code-Driven 3D Film, Creator Benchmark Research, Voice Profile Writing, Plainspoken Diagnosis, Last 30 Days Scan, Technical Translation (Arabic ↔ English), Product Marketing Context, Skill Creator, Small Business Assistant, Evidence-First Reading, HTML to Video Render, Seasonal Content Calendar, UI/UX Design System, Anti-Slop Web Design, AI Video Prompts & Clip Chaining, Remotion Production Rules, Narrated Video Pipeline, Creator Knowledge Base, Technical SEO Audit, Video to Notes
 
 ## Forks & external contributions
 
