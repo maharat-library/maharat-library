@@ -25,4 +25,4 @@ Still-frame contact sheet of every scene before full render; check clipped text,
 
 ## Honest limits
 
-Remotion needs a developer or an agent who codes; the paste card plans the video, it does not render by itself. Check Remotion's license for your team size.
+Remotion needs a developer or an agent who codes; the paste card plans the video, it does not render by itself. Check Remotion's license for your team size. For production depth in code — metadata-derived duration, premounting, spring timing, the captions pipeline, transition arithmetic — see Remotion Production Rules, which carries this plan into a deterministic render.
