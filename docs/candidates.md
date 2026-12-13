@@ -2,7 +2,7 @@
 
 Every entry below records a source reviewed for the library and its outcome: published as an adapted skill, shelved as a resource, or listed link-only with its reason. New sources go straight into the published library; this file is the running record of sources, licenses, and decisions.
 
-Started 2026-12-09. A quality review on 2026-12-13 removed 105 entries that did not meet the library's bar (marked ❌ below, each with its reason). 266 sources remain published: 146 adapted skills (150 skills in the library including the four humanizer skills), 86 shelved resources, and 34 link-only entries.
+Started 2026-12-09. A quality review on 2026-12-13 removed 105 entries that did not meet the library's bar (marked ❌ below, each with its reason). 268 sources remain published: 146 adapted skills (150 skills in the library including the four humanizer skills), 88 shelved resources, and 34 link-only entries.
 Sources: research notes from 2026-12-08 and web searches on 2026-12-09. Star counts move daily; check the source repository before quoting them. **License rule: only adapt/copy where a
 permissive license (MIT / MIT-0 / Apache-2.0 / CC0) is stated; anything unverified is LINK-ONLY.**
 
@@ -679,3 +679,12 @@ Legend: ✅ adapt allowed (license stated) · 🔗 link-only (license unverified
 
 | # | Project | Author | Category | Language | License | Stars | Summary | Arabic adaptation |
 |---|---|---|---|---|---|---|---|---|
+
+## Added 2026-12-13 (Ryorugg post: Anthropic agent guides + 14-resource learning list, checked)
+
+| # | Project | Author | Category | Language | License | Stars | Summary | Arabic adaptation |
+|---|---|---|---|---|---|---|---|---|
+| 372 | [ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | Microsoft | Learning / AI agents course | English + Arabic translation (50+ languages) | ✅ MIT (checked 2026-12-13) | 83,085 (checked 2026-12-13) | 18 lessons: agent design patterns, tool use, agentic RAG, multi-agent, context engineering, memory, production, protocols (MCP/A2A), security. Official Arabic translation included. Cloud samples run on Microsoft Foundry and need an Azure subscription; patterns transfer beyond the vendor stack. | 📚 Shelved 2026-12-13 as a resource in docs/resources.md §10 (learning catalogs). Not a skill: a full course is a reference to study, and its Arabic edition serves Arabic-speaking learners directly. |
+| 373 | [agents-course](https://github.com/huggingface/agents-course) | Hugging Face | Learning / AI agents course | English | ✅ Apache-2.0 (checked 2026-12-13) | 36,396 (checked 2026-12-13) | Free 4-unit course: agent fundamentals, smolagents/LangGraph/LlamaIndex, observability and evaluation, agentic RAG, final benchmarked project with certification. | 📚 Shelved 2026-12-13 as a resource in docs/resources.md §10 (learning catalogs). The evaluation/observability unit is the differentiator; not converted to a skill because the course itself is the reference. |
+
+Checked and not added from the same post: the 8 visual guide images are the post author's own condensation of Anthropic documentation (not reusable material, and the harness/orchestration method is already our practice); CrewAI, AutoGen, Awesome LLM Apps, Anthropic courses/cookbooks and Claude Academy are already in the library; Anthropic's prompt-engineering tutorial carries no license file and references retired model names, overlapping the shelved cookbooks; the remaining beginner catalogs (Microsoft Generative AI for Beginners, Google Cloud generative-ai notebooks, dair-ai Prompt Engineering Guide, OpenAI Cookbook) overlap the shelved learning references; Karpathy's nn-zero-to-hero is ML theory outside the library's creator scope.
