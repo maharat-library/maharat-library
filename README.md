@@ -86,6 +86,7 @@ A content-creation toolkit — for AI models and clients.
 | [Product Marketing Context](skills/publishing/product-marketing-context/SKILL.md) | One shared brief every marketing task reads first: positioning, proof, voice, learnings | Adapted · MIT | [card](paste-cards/product-marketing-context.en.md) | [example](examples/product-marketing-context.md) |
 | [Seasonal Content Calendar](skills/publishing/seasonal-content-calendar/SKILL.md) | Pillars, honest capacity, sourced Hijri/national dates, batched production, month review | Adapted · MIT | [card](paste-cards/seasonal-content-calendar.en.md) | [example](examples/seasonal-content-calendar.md) |
 | [Technical SEO Audit](skills/publishing/technical-seo-audit/SKILL.md) | Fatal-first crawl/index triage, revenue-ordered fixes as owner-approved diffs, Arabic hreflang discipline | Adapted · MIT | [card](paste-cards/technical-seo-audit.en.md) | [example](examples/technical-seo-audit.md) |
+| [Data Story Workflow](skills/publishing/data-story-workflow/SKILL.md) | Dataset to checkable story: five lenses, plain-language statistics, Arabic chart layer, methodology note | Adapted · MIT | [card](paste-cards/data-story-workflow.en.md) | [example](examples/data-story-workflow.md) |
 
 ### Learning
 
@@ -110,6 +111,7 @@ A content-creation toolkit — for AI models and clients.
 | [Skill Creator](skills/agent/skill-creator/SKILL.md) | Draft, test with vs without, grade, revise, tune triggers on held-out queries | Adapted · Apache-2.0 | [card](paste-cards/skill-creator.en.md) | [example](examples/skill-creator.md) |
 | [Small Business Assistant](skills/agent/small-business-assistant/SKILL.md) | Plain-language router: one workflow, approval gates, one-page pulse | Adapted · Apache-2.0 | [card](paste-cards/small-business-assistant.en.md) | [example](examples/small-business-assistant.md) |
 | [Creator Knowledge Base](skills/agent/creator-knowledge-base/SKILL.md) | Provenance vault: subtitle-first ingest, evidence briefs, subscription review queue | Adapted · MIT | [card](paste-cards/creator-knowledge-base.en.md) | [example](examples/creator-knowledge-base.md) |
+| [Free Model Rotation](skills/agent/free-model-rotation/SKILL.md) | Pinned free-route order, weekly micro-benchmark, error taxonomy, measured swaps | Adapted · MIT | [card](paste-cards/free-model-rotation.en.md) | [example](examples/free-model-rotation.md) |
 
 ### Identity & typography
 
@@ -124,7 +126,7 @@ A content-creation toolkit — for AI models and clients.
 ## By origin
 
 - **Original (23):** Travel Reel Director, Cinematic Color Recipes, Audio Cleanup & Loudness, Carousel Director, Photo Retouch Checklist, Text Reading (OCR), Feynman Teach-Back, Remotion Video Workflow, Document & Audio to Text, Internet Research, YouTube Script & Retention, Podcast Episode Kit, Photo Restoration & Upscale, Claim Ledger Fact-Check, Owned Audience & Newsletter, Arabic Study & FSRS, AI Music for Reels, Creator Analytics, Owned Community, Video Storytelling, Skill Fusion, Timecode & Motion Plan, Silence Cut & Trimming
-- **Adapted, licensed & credited (37):** Arabic Humanizer, Reel Hooks & Captions, Arabic Explainer Video, Content Review Gates, Active Learning, Arabic Subtitles, Storyboard Director, Map Storytelling, YouTube Thumbnail (Arabic), Brand Identity Kit, Arabic Typography, SEO & GEO Content, Motion Canvas Explainer, givemotion Motion, Thinking Lens, Security Audit, Apple Design Review, Code-Driven 3D Film, Creator Benchmark Research, Voice Profile Writing, Plainspoken Diagnosis, Last 30 Days Scan, Technical Translation (Arabic ↔ English), Product Marketing Context, Skill Creator, Small Business Assistant, Evidence-First Reading, HTML to Video Render, Seasonal Content Calendar, UI/UX Design System, Anti-Slop Web Design, AI Video Prompts & Clip Chaining, Remotion Production Rules, Narrated Video Pipeline, Creator Knowledge Base, Technical SEO Audit, Video to Notes
+- **Adapted, licensed & credited (39):** Arabic Humanizer, Reel Hooks & Captions, Arabic Explainer Video, Content Review Gates, Active Learning, Arabic Subtitles, Storyboard Director, Map Storytelling, YouTube Thumbnail (Arabic), Brand Identity Kit, Arabic Typography, SEO & GEO Content, Motion Canvas Explainer, givemotion Motion, Thinking Lens, Security Audit, Apple Design Review, Code-Driven 3D Film, Creator Benchmark Research, Voice Profile Writing, Plainspoken Diagnosis, Last 30 Days Scan, Technical Translation (Arabic ↔ English), Product Marketing Context, Skill Creator, Small Business Assistant, Evidence-First Reading, HTML to Video Render, Seasonal Content Calendar, UI/UX Design System, Anti-Slop Web Design, AI Video Prompts & Clip Chaining, Remotion Production Rules, Narrated Video Pipeline, Creator Knowledge Base, Technical SEO Audit, Video to Notes, Free Model Rotation, Data Story Workflow
 
 ## Forks & external contributions
 
