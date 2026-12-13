@@ -61,6 +61,11 @@
 | [شارح الرسوم الرياضية](skills/editing/math-animation-explainer/SKILL.ar.md) | رياضيات متحركة: تحول واحد لكل مشهد ومعادلات حدًا حدًا وقيم متحقق منها | مكيّفة · MIT | [بطاقة](paste-cards/math-animation-explainer.ar.md) | [مثال](examples/math-animation-explainer.md) |
 | [سير عمل وكيل بلندر](skills/editing/blender-agent-workflow/SKILL.ar.md) | توجيه وكيل ذكاء اصطناعي عبر عمل بلندر احترافي بوصفه خط أنابيب مرتبًا لا كومة موجهات | مكيّفة · MIT | [بطاقة](paste-cards/blender-agent-workflow.ar.md) | [مثال](examples/blender-agent-workflow.md) |
 | [الطباعة العربية الحركية](skills/editing/arabic-kinetic-typography/SKILL.ar.md) | بناء قطع حركة تحمل فيها الكلمات العربية نفسها المشهد | مكيّفة · MIT | [بطاقة](paste-cards/arabic-kinetic-typography.ar.md) | [مثال](examples/arabic-kinetic-typography.md) |
+| [فيديو موسيقي متزامن مع الضربة](skills/editing/beat-synced-music-video/SKILL.ar.md) | فيديو موسيقي معروض بشيفرة مقفل على شبكة ضربات مقيسة: تحليل مسارات ومحاذاة كلمات قسرية ولوحات على ضربات قوية وعرض حتمي | مكيّفة · MIT (code only) | [بطاقة](paste-cards/beat-synced-music-video.ar.md) | [مثال](examples/beat-synced-music-video.md) |
+| [رسوم مرسومة باليد](skills/editing/hand-painted-animation/SKILL.ar.md) | رسوم قصيرة مرسومة باليد من شيفرة: وسط فرشاة صلب وسرد بلا نص وتوقيت قائم على القراءات ووجوه ممثلة ومراجعة بثلاثة تقريبات | مكيّفة · MIT | [بطاقة](paste-cards/hand-painted-animation.ar.md) | [مثال](examples/hand-painted-animation.md) |
+| [التقاط عرض طلب السحب](skills/editing/pr-demo-capture/SKILL.ar.md) | فيديوهات عرض قصيرة لتغيرات منتج للمراجعين: التقاط مزروع وتحرير سيناريو تصريحي وحجب معتم بمرورين واعتماد ملف دقيق | مكيّفة · Apache-2.0 | [بطاقة](paste-cards/pr-demo-capture.ar.md) | [مثال](examples/pr-demo-capture.md) |
+| [تحرير فيديو بالوكيل](skills/editing/agent-video-editing/SKILL.ar.md) | تحرير لقطات بالمحادثة: نصوص على مستوى الكلمة واستراتيجية مؤكدة وقطع بقائمة قرارات وقواعد عرض صارمة وتقييم ذاتي على الناتج | مكيّفة · MIT | [بطاقة](paste-cards/agent-video-editing.ar.md) | [مثال](examples/agent-video-editing.md) |
+| [عرض وصفات اللقطات](skills/editing/shot-recipe-promo/SKILL.ar.md) | عروض منتج سينمائية من التقاطات صفحات حقيقية وبطاقات وصفات لقطات مضبوطة، بوضع قالب أو مستقل أو إنشاء مشترك، مقفلة على الضربة ومراجعة باستقلال | مكيّفة · Apache-2.0 | [بطاقة](paste-cards/shot-recipe-promo.ar.md) | [مثال](examples/shot-recipe-promo.md) |
 
 ### الألوان
 
@@ -79,6 +84,7 @@
 | [sound-design-foley](skills/audio/sound-design-foley/SKILL.ar.md) | مرور تحديد أولًا ومداخل عشرية الحقول وتوريد بخطة حقوق ومزج حوار أولًا وأرضية معايير | مكيّفة · MIT | [بطاقة](paste-cards/sound-design-foley.ar.md) | [مثال](examples/sound-design-foley.md) |
 | [توقيت الكلمات وتمييز المتحدثين](skills/audio/word-timing-diarization/SKILL.ar.md) | محاذاة على مستوى الكلمة، أدوار متحدثين، فحوص عيّنة عدائية للتوقيت | مكيّفة · BSD-2-Clause | [بطاقة](paste-cards/word-timing-diarization.ar.md) | [مثال](examples/word-timing-diarization.md) |
 | [إنقاذ فصل السيقان](skills/audio/stem-separation-rescue/SKILL.ar.md) | تقسيم مزيج إلى سيقان، تدقيق الآثار بالأذن، إعادة استعمال محكومة بالحقوق | مكيّفة · MIT | [بطاقة](paste-cards/stem-separation-rescue.ar.md) | [مثال](examples/stem-separation-rescue.md) |
+| [تصميم صوت بالوكيل](skills/audio/agent-sound-design/SKILL.ar.md) | مؤثرات صوتية لوكلاء لا يستطيعون السمع: طلبات بقواعد كلمات وعروض مرتبة بقياسات ولا تطابق صادق وبناء من أجزاء ومصدر لكل صوت | مكيّفة · MIT | [بطاقة](paste-cards/agent-sound-design.ar.md) | [مثال](examples/agent-sound-design.md) |
 
 ### الصور والفيديو
 
@@ -187,6 +193,7 @@
 | [نمذجة التهديدات](skills/agent/threat-modeling/SKILL.ar.md) | نمذجة ما يستطيع مهاجم فعله فعلًا: نموذج نظام مبني على أدلة، وحدود ملموسة، ومسارات إساءة مرتبة باستدلال، وافتراضات متحقق منها مع المالك، وتخفيفات مرتبطة بمواضع. |
 | [الأهداف القابلة للقياس](skills/agent/measurable-goals/SKILL.ar.md) | تحويل قصد غامض إلى هدف قابل للفحص: نتيجة وأثر وتحقق ونطاق وشرط توقف — مقيسة بمدققات وعتبات، ومخضعة لمعيار خمسة أسئلة. |
 | [التأسيس على الوثائق الرسمية](skills/agent/official-docs-grounding/SKILL.ar.md) | الإجابة عن أسئلة منصات من صفحات المزود الحالية الخاصة: مسار مصدر مثبت، وهيئات واجهات متحقق منها بالمواصفات، وادعاءات مستشهد بها، وعدم يقين محدود صادق. |
+| [مراجعة الفيل والسمكة الذهبية](skills/agent/elephant-goldfish-review/SKILL.ar.md) | مراجعة تصميم بعيون جديدة: صياغة بسياق كامل ثم تدقيق بمراحل سياق نظيف ونتائج مستشهد بها وحلول مصنفة | مكيّفة · Apache-2.0 | [بطاقة](paste-cards/elephant-goldfish-review.ar.md) | [مثال](examples/elephant-goldfish-review.md) |
 
 ### الهوية والتيبوغرافيا
 
@@ -207,6 +214,8 @@
 | [web-comp-design](skills/identity/web-comp-design) | نماذج صفحات بعرض متصفح وطية صريحة: وظيفة وإجراء واحد لكل صفحة، واختبارا الثواني الخمس والتحديق، وتكرار بنية قبل سطح، ومواصفة بناء. |
 | [تصميم الخط العربي](skills/identity/arabic-calligraphy-design/SKILL.ar.md) | تصميم أغلفة وملصقات وفن عناوين يكون فيها الخط العربي الصورة نفسها | مكيّفة · MIT | [بطاقة](paste-cards/arabic-calligraphy-design.ar.md) | [مثال](examples/arabic-calligraphy-design.md) |
 | [توطين تجربة المستخدم العربية](skills/identity/arabic-ux-localization/SKILL.ar.md) | توطين واجهة منتج إلى العربية بوصفها تجربة أصلية لا مترجمة | مكيّفة · MIT | [بطاقة](paste-cards/arabic-ux-localization.ar.md) | [مثال](examples/arabic-ux-localization.md) |
+| [حركة ويب GSAP](skills/identity/gsap-web-motion/SKILL.ar.md) | انضباط تنفيذ GSAP: تحريكات تحويل وخطوط زمنية ملصقة ونظافة ScrollTrigger وإضافات وتنظيف أطر عمل وأداء وعناية عربية يمينًا إلى يسار | مكيّفة · MIT (skills repository) | [بطاقة](paste-cards/gsap-web-motion.ar.md) | [مثال](examples/gsap-web-motion.md) |
+| [مبادئ الحركة](skills/identity/motion-principles/SKILL.ar.md) | نظام قرار حركة: شجرة توجيه ونماذج شخصية بنطاقات رقمية وثلاث طبقات ومدد مقيسة بمسافة وميزانيات تصميم رقصات | مكيّفة · MIT | [بطاقة](paste-cards/motion-principles.ar.md) | [مثال](examples/motion-principles.md) |
 
 ## حسب الأصل
 
