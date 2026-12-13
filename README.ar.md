@@ -89,6 +89,8 @@
 | [image-reverse-prompt](skills/photo-video/image-reverse-prompt/SKILL.ar.md) | هندسة صورة مرجعية عكسيًا إلى وصفة توليد طبقية بحسم حقوق وسجل ملاحظ مقابل مستنتج واختبار متغيرات مقابل البنية وتنقيح طبقة في كل مرة. | مقتبسة · MIT | [بطاقة](paste-cards/image-reverse-prompt.ar.md) | [مثال](examples/image-reverse-prompt.md) |
 | [image-reverse-prompt](skills/photo-video/image-reverse-prompt) | هندسة صورة مرجعية عكسيًا إلى وصفة توليد طبقية بحسم حقوق وسجل ملاحظ مقابل مستنتج واختبار متغيرات مقابل البنية وتنقيح طبقة في كل مرة. |
 | [image-generation-direction](skills/photo-video/image-generation-direction/SKILL.ar.md) | النمط أولًا وقرار نقطي/متجهي وموجز خماسي ونص عربي في التحرير وفحص بحجم كامل | مكيّفة · Apache-2.0 | [بطاقة](paste-cards/image-generation-direction.ar.md) | [مثال](examples/image-generation-direction.md) |
+| [كشف التشريح](skills/photo-video/anatomy-reveal/SKILL.ar.md) | شرح جسم بفكه: أجزاء حقيقية بمقياس حقيقي، وانفجار مثبت، وصفحة تشريح تفاعلية مع فيلم كشف عمودي، ووسوم عربية متحقق منها على إطارات. |
+| [الطاقم الافتراضي](skills/photo-video/virtual-film-crew/SKILL.ar.md) | تخطيط فيديو كإنتاج: أدوار طاقم ببوابات مراجعة، وأسلوب مؤسس على حالات، وأصول مستشهد بها بمعرف، وبوابة تأكيد واحدة، وحزم تنفيذ متحقق منها بتشغيل جاف قبل إنفاق. |
 
 ### التعديل والترميم
 
@@ -103,6 +105,7 @@
 |---|---|---|---|---|
 | [قراءة النصوص](skills/text-reading/ocr-text-workflow/SKILL.ar.md) | استخراج عربي/إنجليزي قابل للتحقق ومواضع الشك موسومة | أصلية | [بطاقة](paste-cards/ocr-text-workflow.ar.md) | [مثال](examples/ocr-text-workflow.md) |
 | [المستندات والصوت إلى نص](skills/text-reading/document-to-text/SKILL.ar.md) | PDF/أوفيس/صوت ← نص نظيف قابل للتحقق | أصلية | [بطاقة](paste-cards/document-to-text.ar.md) | [مثال](examples/document-to-text.md) |
+| [ضمان جودة PDF البصري](skills/text-reading/pdf-visual-qa/SKILL.ar.md) | صنع ملفات PDF ببرنامج وإثباتها صفحة صفحة: فحص صفحات معروضة، وفحوص محتوى منفصلة، وفحص تشكيل واتجاه عربي، وبوابة تسليم بصفر عيوب. |
 
 ### النشر
 
@@ -138,6 +141,7 @@
 | [من الفيديو إلى ملاحظات](skills/learning/video-to-notes/SKILL.ar.md) | ملاحظات مربوطة بالطوابع الزمنية من الترجمة أولًا: فصول وعمقان ودفعات بقائمة ونسبة كل مصدر على حدة | مكيّفة · MIT | [بطاقة](paste-cards/video-to-notes.ar.md) | [مثال](examples/video-to-notes.md) |
 | [خطة الإعداد للمقابلات](skills/learning/interview-prep-plan/SKILL.ar.md) | بيان هدف وخريطة فجوات من قياس أساس مصحح وأربعة أسابيع تدريب مؤقت وبنك قصص ومحاكاة مصححة | مكيّفة · MIT | [بطاقة](paste-cards/interview-prep-plan.ar.md) | [مثال](examples/interview-prep-plan.md) |
 | [الشرح بالبناء](skills/learning/explain-by-building/SKILL.ar.md) | شكل متساوي القياس تفاعلي: متغير واحد وسلوكيات موثقة واختبار توقع ثم كشف | مكيّفة · MIT | [بطاقة](paste-cards/explain-by-building.ar.md) | [مثال](examples/explain-by-building.md) |
+| [الدفاتر القابلة لإعادة الإنتاج](skills/learning/reproducible-notebooks/SKILL.ar.md) | دفاتر يستطيع غريب إعادة تشغيلها: تثبيت قصد، وانطلاق من قالب، وخطوة واحدة لكل خلية، وبيئة مثبتة بمصادر مسجلة، وتحقق جديد من الأعلى إلى الأسفل. |
 
 ### الوكيل
 
@@ -179,6 +183,10 @@
 | [حلقة بناء تطبيقات الويب](skills/agent/web-app-build-loop/SKILL.ar.md) | مفهوم وأقسام ومطابقة بصرية وحلقة ضمان جودة متصفح وبوابات دفع وبيانات | مكيّفة · MIT | [بطاقة](paste-cards/web-app-build-loop.ar.md) | [مثال](examples/web-app-build-loop.md) |
 | [فرز أخطاء الإنتاج](skills/agent/production-error-triage/SKILL.ar.md) | فرز أخطاء قراءة فقط: ترتيب بضرر المستخدم وقراءة التتبع أولًا وإصلاحات متحقق منها | مكيّفة · Apache-2.0 | [بطاقة](paste-cards/production-error-triage.ar.md) | [مثال](examples/production-error-triage.md) |
 | [تنسيق الذاكرة](skills/agent/memory-curation/SKILL.ar.md) | ذاكرة طويلة الأمد مودعة بالمشاهد مع تقاعد قائم على الأدلة | مكيّفة · MIT | [بطاقة](paste-cards/memory-curation.ar.md) | [مثال](examples/memory-curation.md) |
+| [التقاط الأدلة البصرية](skills/agent/visual-evidence-capture/SKILL.ar.md) | التقاط لقطات شاشة أدلة قابلة للفحص: مسار صائب أولًا، وفحص إذن تمهيدي، وأضيق نطاق، ومسارات مبلغ عنها دائمًا، وشاشات معاملة حساسة حتى تُفحص. |
+| [نمذجة التهديدات](skills/agent/threat-modeling/SKILL.ar.md) | نمذجة ما يستطيع مهاجم فعله فعلًا: نموذج نظام مبني على أدلة، وحدود ملموسة، ومسارات إساءة مرتبة باستدلال، وافتراضات متحقق منها مع المالك، وتخفيفات مرتبطة بمواضع. |
+| [الأهداف القابلة للقياس](skills/agent/measurable-goals/SKILL.ar.md) | تحويل قصد غامض إلى هدف قابل للفحص: نتيجة وأثر وتحقق ونطاق وشرط توقف — مقيسة بمدققات وعتبات، ومخضعة لمعيار خمسة أسئلة. |
+| [التأسيس على الوثائق الرسمية](skills/agent/official-docs-grounding/SKILL.ar.md) | الإجابة عن أسئلة منصات من صفحات المزود الحالية الخاصة: مسار مصدر مثبت، وهيئات واجهات متحقق منها بالمواصفات، وادعاءات مستشهد بها، وعدم يقين محدود صادق. |
 
 ### الهوية والتيبوغرافيا
 
