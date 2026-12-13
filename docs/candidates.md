@@ -1,6 +1,8 @@
-# Candidate skills to curate / adapt — مرشحون للمكتبة
+# Curated sources record — سجل المصادر المنتقاة
 
-Prepared 2026-12-09; updated continuously as candidates are verified.
+**Final state 2026-12-13: the candidate staging stage is abolished.** Every entry below has been processed and published in the library — as an adapted skill, a shelved resource, or a link-only entry with its reason. From now on, approved sources go straight into the published library; this file remains as the historical record of sources, licenses, and decisions.
+
+Prepared 2026-12-09; conversion completed 2026-12-13 (371 entries: 146 published skills in the library, the rest shelved as resources or link-only with reasons).
 Sources: an internal research report (2026-12-08)
 (star counts labelled verified-live vs index there) plus web searches on 2026-12-09 (index snippets).
 Star counts move daily — re-check live before quoting publicly. **License rule: only adapt/copy where a

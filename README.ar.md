@@ -17,7 +17,7 @@
 | [الكتابة بملف الصوت](skills/writing/voice-profile-writing/SKILL.ar.md) | ملف صوت مصنف الأدلة من نصوصك؛ وقائع جديدة وسمات مستقرة وفحص تداخل | مكيّفة · MIT | [بطاقة](paste-cards/voice-profile-writing.ar.md) | [مثال](examples/voice-profile-writing.md) |
 | [تشخيص النص قبل النشر](skills/writing/plainspoken-diagnosis/SKILL.ar.md) | فحص يبدأ بالتقرير: نتائج مدرجة بالكثافة، وإعادة كتابة عند الطلب فقط | مكيّفة · MIT | [بطاقة](paste-cards/plainspoken-diagnosis.ar.md) | [مثال](examples/plainspoken-diagnosis.md) |
 | [الترجمة التقنية (عربي ↔ إنجليزي)](skills/writing/technical-translation-ar/SKILL.ar.md) | حماية الكود والتخطيط، ومسرد ملزم، ومراجعة فقرات مدرجة | مكيّفة · MIT | [بطاقة](paste-cards/technical-translation-ar.ar.md) | [مثال](examples/technical-translation-ar.md) |
-| [ترجمة الكتب](skills/writing/book-translation-ar/SKILL.ar.md) | ترجمة كتاب كامل إلى العربية فصلًا فصلًا: بوابة حقوق، ومسرد ملزم، وفصل تجريبي، ونقاط حفظ، ومراجعة دقة بالعينة، وتنضيد من اليمين إلى اليسار. |
+| [ترجمة الكتب](skills/writing/book-translation-ar/SKILL.ar.md) | ترجمة كتاب كامل إلى العربية فصلًا فصلًا: بوابة حقوق، ومسرد ملزم، وفصل تجريبي، ونقاط حفظ، ومراجعة دقة بالعينة، وتنضيد من اليمين إلى اليسار. | مقتبسة | [بطاقة](paste-cards/book-translation-ar.ar.md) | [مثال](examples/book-translation-ar.md) |
 | [english-de-ai-writing](skills/writing/english-de-ai-writing/SKILL.ar.md) | إعادة كتابة إنجليزية ضد البصمة الآلية بجرد ادعاءات وكشف علامات بالعائلات وإعادة كتابة بالاستبدال وتسجيل قبل وبعد مرسو وسجل تسليم شفاف. | مقتبسة · MIT | [بطاقة](paste-cards/english-de-ai-writing.ar.md) | [مثال](examples/english-de-ai-writing.md) |
 | [english-de-ai-writing](skills/writing/english-de-ai-writing) | إعادة كتابة إنجليزية ضد البصمة الآلية بجرد ادعاءات وكشف علامات بالعائلات وإعادة كتابة بالاستبدال وتسجيل قبل وبعد مرسو وسجل تسليم شفاف. |
 | [youtube-storytelling](skills/writing/youtube-storytelling/SKILL.ar.md) | وسوم مصدرية حقيقة/تمثيل/فجوة واختبار تغيير ودراما داخل وسوم وفحوص سلامة وتدقيق إيقاعات | مكيّفة · MIT | [بطاقة](paste-cards/youtube-storytelling.ar.md) | [مثال](examples/youtube-storytelling.md) |
@@ -43,7 +43,7 @@
 | [فيلم ثلاثي الأبعاد بالكود](skills/editing/code-driven-3d-film/SKILL.ar.md) | موجز وقائمة لقطات، بنّاء لكل فصل، تصيير بقفل GPU، فحص تعريض مقاس | مكيّفة · MIT | [بطاقة](paste-cards/code-driven-3d-film.ar.md) | [مثال](examples/code-driven-3d-film.md) |
 | [تحويل HTML إلى فيديو](skills/editing/html-to-video-render/SKILL.ar.md) | تركيب HTML إلى MP4 حتمي: مقاطع مؤقتة، عرض بالبحث، ترجمة عربية من اليمين إلى اليسار | مكيّفة · Apache-2.0 | [بطاقة](paste-cards/html-to-video-render.ar.md) | [مثال](examples/html-to-video-render.md) |
 | [برومبتات فيديو الذكاء الاصطناعي وسلسلة المقاطع](skills/editing/ai-video-prompt-chain/SKILL.ar.md) | برومبتات سداسية، كتل شخصية حرفية، تسلسل مقاطع، تقارير إثبات بالإطارات | مكيّفة · MIT | [بطاقة](paste-cards/ai-video-prompt-chain.ar.md) | [مثال](examples/ai-video-prompt-chain.md) |
-| [إعادة مزامنة الترجمة](skills/editing/subtitle-resync/SKILL.ar.md) | إصلاح ترجمات عربية منجرفة: تشخيص الإزاحة مقابل التمدد مقابل تلف المقاطع، والمحاذاة مع الكلام، والتحقق عند ثلاث نقاط، وإعادة فحص سرعة القراءة واليمين إلى اليسار. |
+| [إعادة مزامنة الترجمة](skills/editing/subtitle-resync/SKILL.ar.md) | إصلاح ترجمات عربية منجرفة: تشخيص الإزاحة مقابل التمدد مقابل تلف المقاطع، والمحاذاة مع الكلام، والتحقق عند ثلاث نقاط، وإعادة فحص سرعة القراءة واليمين إلى اليسار. | مقتبسة | [بطاقة](paste-cards/subtitle-resync.ar.md) | [مثال](examples/subtitle-resync.md) |
 | [فيلم رسوم متحركة قصير](skills/editing/animated-short-film/SKILL.ar.md) | من الفكرة إلى قصير منجز: بطاقات شخصيات وإطارات مفتاحية وموجّهات مجمعة ومونتاج موقوت بالتعليق | مكيّفة · MIT | [بطاقة](paste-cards/animated-short-film.ar.md) | [مثال](examples/animated-short-film.md) |
 | [فيديو شرح مرسوم باليد](skills/editing/handdrawn-explainer-video/SKILL.ar.md) | نبضات قابلة للرسم، مشاهد بترتيب الضربات، رسم موقوت بالتعليق، كتابة عربية على الشاشة | مكيّفة · MIT | [بطاقة](paste-cards/handdrawn-explainer-video.ar.md) | [مثال](examples/handdrawn-explainer-video.md) |
 | [فيديو قصة رجل عصوي](skills/editing/stickman-story-video/SKILL.ar.md) | مشاهد قابلة للتمثيل، طاقم علامات مميزة، مفردات أوضاع، تعليق وموسيقى موقوتان بالنبضات | مكيّفة · MIT | [بطاقة](paste-cards/stickman-story-video.ar.md) | [مثال](examples/stickman-story-video.md) |
@@ -72,7 +72,7 @@
 | المهارة | الوظيفة | الأصل | بطاقة | مثال |
 |---|---|---|---|---|
 | [وصفات ألوان سينمائية](skills/color/cinematic-color-recipes/SKILL.ar.md) | تصحيح أولًا ثم ثلاث وصفات قابلة للتكرار | أصلية | [بطاقة](paste-cards/cinematic-color-recipes.ar.md) | [مثال](examples/cinematic-color-recipes.md) |
-| [إدارة الألوان](skills/color/color-management/SKILL.ar.md) | الحفاظ على اتساق الألوان من الكاميرا إلى التصدير: جرد المصادر، وفضاء عمل وتحويل عرض واحد، وتحويلات مفردة، وفحوص مقاييس، وتصديرات معلنة. |
+| [إدارة الألوان](skills/color/color-management/SKILL.ar.md) | الحفاظ على اتساق الألوان من الكاميرا إلى التصدير: جرد المصادر، وفضاء عمل وتحويل عرض واحد، وتحويلات مفردة، وفحوص مقاييس، وتصديرات معلنة. | مقتبسة | [بطاقة](paste-cards/color-management.ar.md) | [مثال](examples/color-management.md) |
 
 ### الصوت
 
@@ -95,8 +95,8 @@
 | [image-reverse-prompt](skills/photo-video/image-reverse-prompt/SKILL.ar.md) | هندسة صورة مرجعية عكسيًا إلى وصفة توليد طبقية بحسم حقوق وسجل ملاحظ مقابل مستنتج واختبار متغيرات مقابل البنية وتنقيح طبقة في كل مرة. | مقتبسة · MIT | [بطاقة](paste-cards/image-reverse-prompt.ar.md) | [مثال](examples/image-reverse-prompt.md) |
 | [image-reverse-prompt](skills/photo-video/image-reverse-prompt) | هندسة صورة مرجعية عكسيًا إلى وصفة توليد طبقية بحسم حقوق وسجل ملاحظ مقابل مستنتج واختبار متغيرات مقابل البنية وتنقيح طبقة في كل مرة. |
 | [image-generation-direction](skills/photo-video/image-generation-direction/SKILL.ar.md) | النمط أولًا وقرار نقطي/متجهي وموجز خماسي ونص عربي في التحرير وفحص بحجم كامل | مكيّفة · Apache-2.0 | [بطاقة](paste-cards/image-generation-direction.ar.md) | [مثال](examples/image-generation-direction.md) |
-| [كشف التشريح](skills/photo-video/anatomy-reveal/SKILL.ar.md) | شرح جسم بفكه: أجزاء حقيقية بمقياس حقيقي، وانفجار مثبت، وصفحة تشريح تفاعلية مع فيلم كشف عمودي، ووسوم عربية متحقق منها على إطارات. |
-| [الطاقم الافتراضي](skills/photo-video/virtual-film-crew/SKILL.ar.md) | تخطيط فيديو كإنتاج: أدوار طاقم ببوابات مراجعة، وأسلوب مؤسس على حالات، وأصول مستشهد بها بمعرف، وبوابة تأكيد واحدة، وحزم تنفيذ متحقق منها بتشغيل جاف قبل إنفاق. |
+| [كشف التشريح](skills/photo-video/anatomy-reveal/SKILL.ar.md) | شرح جسم بفكه: أجزاء حقيقية بمقياس حقيقي، وانفجار مثبت، وصفحة تشريح تفاعلية مع فيلم كشف عمودي، ووسوم عربية متحقق منها على إطارات. | مقتبسة | [بطاقة](paste-cards/anatomy-reveal.ar.md) | [مثال](examples/anatomy-reveal.md) |
+| [الطاقم الافتراضي](skills/photo-video/virtual-film-crew/SKILL.ar.md) | تخطيط فيديو كإنتاج: أدوار طاقم ببوابات مراجعة، وأسلوب مؤسس على حالات، وأصول مستشهد بها بمعرف، وبوابة تأكيد واحدة، وحزم تنفيذ متحقق منها بتشغيل جاف قبل إنفاق. | مقتبسة | [بطاقة](paste-cards/virtual-film-crew.ar.md) | [مثال](examples/virtual-film-crew.md) |
 
 ### التعديل والترميم
 
@@ -111,7 +111,7 @@
 |---|---|---|---|---|
 | [قراءة النصوص](skills/text-reading/ocr-text-workflow/SKILL.ar.md) | استخراج عربي/إنجليزي قابل للتحقق ومواضع الشك موسومة | أصلية | [بطاقة](paste-cards/ocr-text-workflow.ar.md) | [مثال](examples/ocr-text-workflow.md) |
 | [المستندات والصوت إلى نص](skills/text-reading/document-to-text/SKILL.ar.md) | PDF/أوفيس/صوت ← نص نظيف قابل للتحقق | أصلية | [بطاقة](paste-cards/document-to-text.ar.md) | [مثال](examples/document-to-text.md) |
-| [ضمان جودة PDF البصري](skills/text-reading/pdf-visual-qa/SKILL.ar.md) | صنع ملفات PDF ببرنامج وإثباتها صفحة صفحة: فحص صفحات معروضة، وفحوص محتوى منفصلة، وفحص تشكيل واتجاه عربي، وبوابة تسليم بصفر عيوب. |
+| [ضمان جودة PDF البصري](skills/text-reading/pdf-visual-qa/SKILL.ar.md) | صنع ملفات PDF ببرنامج وإثباتها صفحة صفحة: فحص صفحات معروضة، وفحوص محتوى منفصلة، وفحص تشكيل واتجاه عربي، وبوابة تسليم بصفر عيوب. | مقتبسة | [بطاقة](paste-cards/pdf-visual-qa.ar.md) | [مثال](examples/pdf-visual-qa.md) |
 
 ### النشر
 
@@ -147,7 +147,7 @@
 | [من الفيديو إلى ملاحظات](skills/learning/video-to-notes/SKILL.ar.md) | ملاحظات مربوطة بالطوابع الزمنية من الترجمة أولًا: فصول وعمقان ودفعات بقائمة ونسبة كل مصدر على حدة | مكيّفة · MIT | [بطاقة](paste-cards/video-to-notes.ar.md) | [مثال](examples/video-to-notes.md) |
 | [خطة الإعداد للمقابلات](skills/learning/interview-prep-plan/SKILL.ar.md) | بيان هدف وخريطة فجوات من قياس أساس مصحح وأربعة أسابيع تدريب مؤقت وبنك قصص ومحاكاة مصححة | مكيّفة · MIT | [بطاقة](paste-cards/interview-prep-plan.ar.md) | [مثال](examples/interview-prep-plan.md) |
 | [الشرح بالبناء](skills/learning/explain-by-building/SKILL.ar.md) | شكل متساوي القياس تفاعلي: متغير واحد وسلوكيات موثقة واختبار توقع ثم كشف | مكيّفة · MIT | [بطاقة](paste-cards/explain-by-building.ar.md) | [مثال](examples/explain-by-building.md) |
-| [الدفاتر القابلة لإعادة الإنتاج](skills/learning/reproducible-notebooks/SKILL.ar.md) | دفاتر يستطيع غريب إعادة تشغيلها: تثبيت قصد، وانطلاق من قالب، وخطوة واحدة لكل خلية، وبيئة مثبتة بمصادر مسجلة، وتحقق جديد من الأعلى إلى الأسفل. |
+| [الدفاتر القابلة لإعادة الإنتاج](skills/learning/reproducible-notebooks/SKILL.ar.md) | دفاتر يستطيع غريب إعادة تشغيلها: تثبيت قصد، وانطلاق من قالب، وخطوة واحدة لكل خلية، وبيئة مثبتة بمصادر مسجلة، وتحقق جديد من الأعلى إلى الأسفل. | مقتبسة | [بطاقة](paste-cards/reproducible-notebooks.ar.md) | [مثال](examples/reproducible-notebooks.md) |
 
 ### الوكيل
 
@@ -189,10 +189,10 @@
 | [حلقة بناء تطبيقات الويب](skills/agent/web-app-build-loop/SKILL.ar.md) | مفهوم وأقسام ومطابقة بصرية وحلقة ضمان جودة متصفح وبوابات دفع وبيانات | مكيّفة · MIT | [بطاقة](paste-cards/web-app-build-loop.ar.md) | [مثال](examples/web-app-build-loop.md) |
 | [فرز أخطاء الإنتاج](skills/agent/production-error-triage/SKILL.ar.md) | فرز أخطاء قراءة فقط: ترتيب بضرر المستخدم وقراءة التتبع أولًا وإصلاحات متحقق منها | مكيّفة · Apache-2.0 | [بطاقة](paste-cards/production-error-triage.ar.md) | [مثال](examples/production-error-triage.md) |
 | [تنسيق الذاكرة](skills/agent/memory-curation/SKILL.ar.md) | ذاكرة طويلة الأمد مودعة بالمشاهد مع تقاعد قائم على الأدلة | مكيّفة · MIT | [بطاقة](paste-cards/memory-curation.ar.md) | [مثال](examples/memory-curation.md) |
-| [التقاط الأدلة البصرية](skills/agent/visual-evidence-capture/SKILL.ar.md) | التقاط لقطات شاشة أدلة قابلة للفحص: مسار صائب أولًا، وفحص إذن تمهيدي، وأضيق نطاق، ومسارات مبلغ عنها دائمًا، وشاشات معاملة حساسة حتى تُفحص. |
-| [نمذجة التهديدات](skills/agent/threat-modeling/SKILL.ar.md) | نمذجة ما يستطيع مهاجم فعله فعلًا: نموذج نظام مبني على أدلة، وحدود ملموسة، ومسارات إساءة مرتبة باستدلال، وافتراضات متحقق منها مع المالك، وتخفيفات مرتبطة بمواضع. |
-| [الأهداف القابلة للقياس](skills/agent/measurable-goals/SKILL.ar.md) | تحويل قصد غامض إلى هدف قابل للفحص: نتيجة وأثر وتحقق ونطاق وشرط توقف — مقيسة بمدققات وعتبات، ومخضعة لمعيار خمسة أسئلة. |
-| [التأسيس على الوثائق الرسمية](skills/agent/official-docs-grounding/SKILL.ar.md) | الإجابة عن أسئلة منصات من صفحات المزود الحالية الخاصة: مسار مصدر مثبت، وهيئات واجهات متحقق منها بالمواصفات، وادعاءات مستشهد بها، وعدم يقين محدود صادق. |
+| [التقاط الأدلة البصرية](skills/agent/visual-evidence-capture/SKILL.ar.md) | التقاط لقطات شاشة أدلة قابلة للفحص: مسار صائب أولًا، وفحص إذن تمهيدي، وأضيق نطاق، ومسارات مبلغ عنها دائمًا، وشاشات معاملة حساسة حتى تُفحص. | مقتبسة | [بطاقة](paste-cards/visual-evidence-capture.ar.md) | [مثال](examples/visual-evidence-capture.md) |
+| [نمذجة التهديدات](skills/agent/threat-modeling/SKILL.ar.md) | نمذجة ما يستطيع مهاجم فعله فعلًا: نموذج نظام مبني على أدلة، وحدود ملموسة، ومسارات إساءة مرتبة باستدلال، وافتراضات متحقق منها مع المالك، وتخفيفات مرتبطة بمواضع. | مقتبسة | [بطاقة](paste-cards/threat-modeling.ar.md) | [مثال](examples/threat-modeling.md) |
+| [الأهداف القابلة للقياس](skills/agent/measurable-goals/SKILL.ar.md) | تحويل قصد غامض إلى هدف قابل للفحص: نتيجة وأثر وتحقق ونطاق وشرط توقف — مقيسة بمدققات وعتبات، ومخضعة لمعيار خمسة أسئلة. | مقتبسة | [بطاقة](paste-cards/measurable-goals.ar.md) | [مثال](examples/measurable-goals.md) |
+| [التأسيس على الوثائق الرسمية](skills/agent/official-docs-grounding/SKILL.ar.md) | الإجابة عن أسئلة منصات من صفحات المزود الحالية الخاصة: مسار مصدر مثبت، وهيئات واجهات متحقق منها بالمواصفات، وادعاءات مستشهد بها، وعدم يقين محدود صادق. | مقتبسة | [بطاقة](paste-cards/official-docs-grounding.ar.md) | [مثال](examples/official-docs-grounding.md) |
 | [مراجعة الفيل والسمكة الذهبية](skills/agent/elephant-goldfish-review/SKILL.ar.md) | مراجعة تصميم بعيون جديدة: صياغة بسياق كامل ثم تدقيق بمراحل سياق نظيف ونتائج مستشهد بها وحلول مصنفة | مكيّفة · Apache-2.0 | [بطاقة](paste-cards/elephant-goldfish-review.ar.md) | [مثال](examples/elephant-goldfish-review.md) |
 
 ### الهوية والتيبوغرافيا
@@ -229,7 +229,7 @@
 
 ## المرشحون والموارد
 
-- [المرشحون](docs/candidates.md): روابط مدققة الترخيص، ليست مهارات منشورة.
+- [سجل المصادر المنتقاة](docs/candidates.md): كل مصدر معتمد منشور كمهارة أو مورد أو رابط مصنّف بترخيصه وقراره (أُلغيت مرحلة الترشيح في 2026-12-13).
 - [الموارد](docs/resources.md): أرفف المصادر بشروطها.
 - [الانتقاء والأمان](docs/selection-and-safety.md) · [الأمان](SECURITY.md)
 
