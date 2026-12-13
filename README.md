@@ -223,7 +223,7 @@ A content-creation toolkit — for AI models and clients.
 
 ## Candidates & resources
 
-- [Curated sources record](docs/candidates.md): every approved source, published as a skill, resource, or link-only entry with its license and decision (staging stage abolished 2026-12-13).
+- [Curated sources record](docs/candidates.md): every approved source, published as a skill, resource, or link-only entry with its license and decision.
 - [Resources](docs/resources.md): source shelves with terms.
 - [Selection & safety](docs/selection-and-safety.md) · [Security](SECURITY.md)
 
