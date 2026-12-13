@@ -9,3 +9,5 @@
 - What is linked only, never bundled: The upstream repository and its skill files are linked for reference only and are not bundled, copied, or redistributed. Products localized with this skill use the creator's own codebase, strings, and design system.
 - Upstream claims this edition could not independently verify and therefore does not repeat as fact: The upstream skills' localization quality was not run or tested for this edition — the repository is very small — and live re-verification was rate-limited in this pass; the recorded MIT verification from 2026-12-12 stands until the coordinator re-verifies. Arabic plural and locale behavior must be verified in the product's own framework and with its own readers.
 - No upstream text or code copied; all text, structure and examples written originally for this library.
+
+Head commit verified live 2026-12-13 (final sweep): `59a3dddfc15166369a437d6cfeffb9cd420a4012`.

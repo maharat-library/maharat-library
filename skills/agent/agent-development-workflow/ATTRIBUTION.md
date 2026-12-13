@@ -9,3 +9,5 @@
 - What was linked only, never bundled: the upstream methodology's skill files, prompts, and tooling; this skill specifies the loop an owner governs and ships no code.
 - Security gate applied: any tool execution named in this skill requires OS-level isolation (container, virtual machine, or dedicated OS user) with no access to the home directory or credentials, pinned verified versions audited before replacement, network access limited to an allowlist, retrieved content treated as data rather than instructions, no secrets in documents or logs, and likeness-consent plus sensitive-data checks before any real person's image, voice, or private material is used.
 - No upstream text or code copied; all text, structure and examples written originally for this library.
+
+Head commit verified live 2026-12-13 (final sweep): `522986dabe61efd8bee711a6ffe30df679cf6195`.

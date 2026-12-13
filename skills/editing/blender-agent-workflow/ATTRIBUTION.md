@@ -9,3 +9,5 @@
 - What is linked only, never bundled: The upstream repository and its skill files are linked for reference only and are not bundled, copied, or redistributed. Blender itself is the creator's own installation from its official source; this skill directs work inside it and ships no Blender code, add-ons, or assets.
 - Upstream claims this edition could not independently verify and therefore does not repeat as fact: Upstream workflow quality, script behavior, and any speed or quality claims were not run or tested for this edition, and live re-verification of the repository was rate-limited in this pass; the recorded MIT verification from 2026-12-11 stands until the coordinator re-verifies. Blender version-specific behavior must be checked against the creator's installed version.
 - No upstream text or code copied; all text, structure and examples written originally for this library.
+
+Head commit verified live 2026-12-13 (final sweep): `ab56338e2c785a959d99fbaf31424e3dbae301fd`.

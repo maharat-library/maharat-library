@@ -9,3 +9,5 @@
 - What is linked only, never bundled: The upstream repository and any templates or sound assets distributed with it are linked for reference only and are not bundled, copied, or redistributed. Typefaces and sounds in pieces made with this skill are the creator's own licensed choices.
 - Upstream claims this edition could not independently verify and therefore does not repeat as fact: The upstream skill's output quality and its Arabic shaping reliability in specific agent environments were not run or tested for this edition — the repository is small and its quality remains to be proven in use — and live re-verification was rate-limited in this pass; the recorded MIT verification from 2026-12-12 stands until the coordinator re-verifies. Shaping behavior must be verified in the creator's own tool with the motion test before production.
 - No upstream text or code copied; all text, structure and examples written originally for this library.
+
+Head commit verified live 2026-12-13 (final sweep): `4dc7e82f3b0cd99a164d3910198b047d375232c9`.

@@ -9,3 +9,5 @@
 - What is linked only, never bundled: The upstream repository and its tools are linked for reference only and are not bundled, copied, or redistributed. Creators use their own vector or calligraphy tools and licensed fonts; this skill ships no fonts, ornaments, or compositions.
 - Upstream claims this edition could not independently verify and therefore does not repeat as fact: The upstream tools' output correctness — especially whether their Square Kufic constructions always produce correctly reading letterforms — was not run or tested for this edition, and live re-verification was rate-limited in this pass; the recorded MIT verification from 2026-12-12 stands until the coordinator re-verifies. Every composition must pass the construction check in the creator's own workflow regardless of tool.
 - No upstream text or code copied; all text, structure and examples written originally for this library.
+
+Head commit verified live 2026-12-13 (final sweep): `64a01f9ba5567e547a125d5e0b765b5808cade1e`.

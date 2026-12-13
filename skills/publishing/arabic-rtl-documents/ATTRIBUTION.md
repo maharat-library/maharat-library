@@ -9,3 +9,5 @@
 - What is linked only, never bundled: The upstream repository and its templates are linked for reference only and are not bundled, copied, or redistributed. Documents produced with this skill are built in the creator's own toolchain under its own licenses.
 - Upstream claims this edition could not independently verify and therefore does not repeat as fact: The upstream skill's per-format output quality was not run or tested for this edition — the repository is very small — and live re-verification was rate-limited in this pass; the recorded MIT verification from 2026-12-12 stands until the coordinator re-verifies. Bidirectional rendering must be verified in the readers the document's audience actually uses, since implementations differ.
 - No upstream text or code copied; all text, structure and examples written originally for this library.
+
+Head commit verified live 2026-12-13 (final sweep): `511c0f9d167aa957cd2e2463c3c90fb57729a8d2`.

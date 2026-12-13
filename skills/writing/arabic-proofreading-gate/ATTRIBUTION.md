@@ -9,3 +9,5 @@
 - What is linked only, never bundled: The upstream repository and its skill files are linked for reference only and are not bundled, copied, or redistributed. No upstream prompt text or examples are reproduced in this skill.
 - Upstream claims this edition could not independently verify and therefore does not repeat as fact: The upstream skill's correction quality and coverage were not run or tested for this edition — the repository is very small and its quality remains to be proven in use — and live re-verification was rate-limited in this pass; the recorded MIT verification from 2026-12-12 stands until the coordinator re-verifies. The method here is written to stand on its own discipline regardless of the upstream implementation's maturity.
 - No upstream text or code copied; all text, structure and examples written originally for this library.
+
+Head commit verified live 2026-12-13 (final sweep): `8df4082f5c0f676253dc83778d9cbda8e6036465`.

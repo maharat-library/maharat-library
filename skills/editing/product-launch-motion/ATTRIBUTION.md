@@ -9,3 +9,5 @@
 - What is linked only, never bundled: The upstream repository, its templates, and any example films or music assets are linked for reference only and are not bundled, copied, or redistributed by this skill. Music beds a creator composes or generates for their own film remain theirs under whatever terms they created them.
 - Upstream claims this edition could not independently verify and therefore does not repeat as fact: Upstream quality claims, example-film results, and any performance or conversion figures associated with the upstream skill were not run or tested for this edition, and live re-verification of the repository was rate-limited in this pass; the recorded MIT verification from 2026-12-11 stands until the coordinator re-verifies.
 - No upstream text or code copied; all text, structure and examples written originally for this library.
+
+Head commit verified live 2026-12-13 (final sweep): `eae3d7ff7195b03eba2c386e9c5f163696abc28e`.

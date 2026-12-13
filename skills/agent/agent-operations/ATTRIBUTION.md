@@ -9,3 +9,5 @@
 - What is linked only, never bundled: The upstream repository and its kit documents are linked for reference only and are not bundled, copied, or redistributed. The charter, logs, and reviews produced with this skill belong to the owner's own operation.
 - Upstream claims this edition could not independently verify and therefore does not repeat as fact: The upstream kit's effectiveness claims and any reported outcomes from its author's operation were not run or tested for this edition, and live re-verification was rate-limited in this pass; the recorded MIT verification from 2026-12-13 stands until the coordinator re-verifies. Whether the kit's specific templates suit a given agent platform must be judged in the owner's own setup.
 - No upstream text or code copied; all text, structure and examples written originally for this library.
+
+Head commit verified live 2026-12-13 (final sweep): `80bc8accef96553eaf64670c755530a39a13c44e`.

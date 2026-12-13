@@ -9,3 +9,5 @@
 - What is linked only, never bundled: The upstream repository, its generator, prompts, and templates are linked for reference only and are not bundled, copied, or redistributed. Infographics made with this skill use the creator's own copy, data, and design tools.
 - Upstream claims this edition could not independently verify and therefore does not repeat as fact: The upstream generator's verbatim-preservation reliability and output quality were not run or tested for this edition — the repository had no stars at recorded verification — and live re-verification was rate-limited in this pass; the recorded MIT verification from 2026-12-12 stands until the coordinator re-verifies. Copy fidelity must be verified character by character in the creator's own workflow regardless of tool.
 - No upstream text or code copied; all text, structure and examples written originally for this library.
+
+Head commit verified live 2026-12-13 (final sweep): `101da88b0faa156d3df1c39e2df70ef40154e880`.

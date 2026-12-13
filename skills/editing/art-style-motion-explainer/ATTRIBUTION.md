@@ -9,3 +9,5 @@
 - What is linked only, never bundled: The upstream repository, its style and grammar catalogs, and any example artwork are linked for reference only and are not bundled, copied, or redistributed. Artwork in pieces made with this skill is the creator's own or generated under terms they record.
 - Upstream claims this edition could not independently verify and therefore does not repeat as fact: The upstream counts of styles and grammars and any quality claims for its examples were not independently verified for this edition, and live re-verification of the repository was rate-limited in this pass; the recorded MIT verification from 2026-12-11 stands until the coordinator re-verifies. No upstream style or grammar is endorsed here by name.
 - No upstream text or code copied; all text, structure and examples written originally for this library.
+
+Head commit verified live 2026-12-13 (final sweep): `ca7faa69ef7fd4e811a097ed4363d04810767157`.
