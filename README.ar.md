@@ -20,6 +20,7 @@
 | [ترجمة الكتب](skills/writing/book-translation-ar/SKILL.ar.md) | ترجمة كتاب كامل إلى العربية فصلًا فصلًا: بوابة حقوق، ومسرد ملزم، وفصل تجريبي، ونقاط حفظ، ومراجعة دقة بالعينة، وتنضيد من اليمين إلى اليسار. |
 | [english-de-ai-writing](skills/writing/english-de-ai-writing/SKILL.ar.md) | إعادة كتابة إنجليزية ضد البصمة الآلية بجرد ادعاءات وكشف علامات بالعائلات وإعادة كتابة بالاستبدال وتسجيل قبل وبعد مرسو وسجل تسليم شفاف. | مقتبسة · MIT | [بطاقة](paste-cards/english-de-ai-writing.ar.md) | [مثال](examples/english-de-ai-writing.md) |
 | [english-de-ai-writing](skills/writing/english-de-ai-writing) | إعادة كتابة إنجليزية ضد البصمة الآلية بجرد ادعاءات وكشف علامات بالعائلات وإعادة كتابة بالاستبدال وتسجيل قبل وبعد مرسو وسجل تسليم شفاف. |
+| [youtube-storytelling](skills/writing/youtube-storytelling/SKILL.ar.md) | وسوم مصدرية حقيقة/تمثيل/فجوة واختبار تغيير ودراما داخل وسوم وفحوص سلامة وتدقيق إيقاعات | مكيّفة · MIT | [بطاقة](paste-cards/youtube-storytelling.ar.md) | [مثال](examples/youtube-storytelling.md) |
 
 ### مونتاج الفيديو
 
@@ -48,6 +49,8 @@
 | [قاموس الحركات المسماة](skills/editing/named-motion-dictionary/SKILL.ar.md) | مفردات حركات ثنائية اللغة: اختبارات قبول وربط مواضع وبرهان اختبار تسمية | مكيّفة · MIT | [بطاقة](paste-cards/named-motion-dictionary.ar.md) | [مثال](examples/named-motion-dictionary.md) |
 | [motion-design-system](skills/editing/motion-design-system) | أساسيات الحركة معاد بناؤها قواعد حركة محكومة: حركات مسماة الوظيفة، وسلم مدد ومنحنيات ثابت، وأربع مفردات منفصلة، وتوقيع حركي واحد للهوية، واختيار محرك وفق القيد الملزم، وتدقيق إطارات وإيقاع وترتيب قراءة. |
 | [ffmpeg-agent-workflow](skills/editing/ffmpeg-agent-workflow) | عمليات FFmpeg خطًا قابلًا للتدقيق: فحص أولًا، وعمليات مخططة بخصائص متوقعة، وأصول غير قابلة للتغيير، وتحقق بإعادة فحص وإطارات وجهارة، ودفعات بوصفة واحدة، وتنفيذ معزول مثبت. |
+| [shot-direction](skills/editing/shot-direction/SKILL.ar.md) | جملة مهمة درامية وسبع وظائف تحريرية وحجم بمعلومة وكاميرا مقفلة افتراضيًا ووسوم أدلة | مكيّفة · MIT | [بطاقة](paste-cards/shot-direction.ar.md) | [مثال](examples/shot-direction.md) |
+| [character-continuity](skills/editing/character-continuity/SKILL.ar.md) | ورقة مراسي هوية ومراسٍ مقفلة/متغيرة وتقدير لكل لقطة وسجل انجراف وتصعيد صادق | مكيّفة · MIT | [بطاقة](paste-cards/character-continuity.ar.md) | [مثال](examples/character-continuity.md) |
 
 ### الألوان
 
@@ -63,6 +66,7 @@
 | [تنظيف الصوت والجهارة](skills/audio/audio-cleanup-loudness/SKILL.ar.md) | تنظيف تعليق الموبايل ومكساج مقاس −١٤ LUFS | أصلية | [بطاقة](paste-cards/audio-cleanup-loudness.ar.md) | [مثال](examples/audio-cleanup-loudness.md) |
 | [عدة حلقة بودكاست](skills/audio/podcast-episode-kit/SKILL.ar.md) | زاوية، موجز ضيف، قوس أسئلة، خريطة مونتاج، فصول، ملاحظات، مقاطع | أصلية | [بطاقة](paste-cards/podcast-episode-kit.ar.md) | [مثال](examples/podcast-episode-kit.md) |
 | [موسيقى ذكاء اصطناعي للريلز](skills/audio/ai-music-reels/SKILL.ar.md) | موجز، لحام لوب، فيتو كلمات عربية، سجل حقوق، إفصاح | أصلية | [بطاقة](paste-cards/ai-music-reels.ar.md) | [مثال](examples/ai-music-reels.md) |
+| [sound-design-foley](skills/audio/sound-design-foley/SKILL.ar.md) | مرور تحديد أولًا ومداخل عشرية الحقول وتوريد بخطة حقوق ومزج حوار أولًا وأرضية معايير | مكيّفة · MIT | [بطاقة](paste-cards/sound-design-foley.ar.md) | [مثال](examples/sound-design-foley.md) |
 
 ### الصور والفيديو
 
@@ -72,6 +76,7 @@
 | [الحكي بالخرائط](skills/photo-video/map-storytelling/SKILL.ar.md) | خرائط مسار/تاريخ صادقة بنسب صحيح | مكيّفة · MIT | [بطاقة](paste-cards/map-storytelling.ar.md) | [مثال](examples/map-storytelling.md) |
 | [image-reverse-prompt](skills/photo-video/image-reverse-prompt/SKILL.ar.md) | هندسة صورة مرجعية عكسيًا إلى وصفة توليد طبقية بحسم حقوق وسجل ملاحظ مقابل مستنتج واختبار متغيرات مقابل البنية وتنقيح طبقة في كل مرة. | مقتبسة · MIT | [بطاقة](paste-cards/image-reverse-prompt.ar.md) | [مثال](examples/image-reverse-prompt.md) |
 | [image-reverse-prompt](skills/photo-video/image-reverse-prompt) | هندسة صورة مرجعية عكسيًا إلى وصفة توليد طبقية بحسم حقوق وسجل ملاحظ مقابل مستنتج واختبار متغيرات مقابل البنية وتنقيح طبقة في كل مرة. |
+| [image-generation-direction](skills/photo-video/image-generation-direction/SKILL.ar.md) | النمط أولًا وقرار نقطي/متجهي وموجز خماسي ونص عربي في التحرير وفحص بحجم كامل | مكيّفة · Apache-2.0 | [بطاقة](paste-cards/image-generation-direction.ar.md) | [مثال](examples/image-generation-direction.md) |
 
 ### التعديل والترميم
 
@@ -104,6 +109,7 @@
 | [سير عمل قصة البيانات](skills/publishing/data-story-workflow/SKILL.ar.md) | من مجموعة بيانات إلى قصة قابلة للفحص: خمس عدسات وإحصاءات بلغة بسيطة وطبقة رسوم عربية ومذكرة منهجية | مكيّفة · MIT | [بطاقة](paste-cards/data-story-workflow.ar.md) | [مثال](examples/data-story-workflow.md) |
 | [frame-cover-design](skills/publishing/frame-cover-design/SKILL.ar.md) | أغلفة معدّنة من إطارات الفيديو ذاته: استخراج عند ذروات الوعد، وترتيب بثلاثة معايير، وبوابة صدق، وتركيب داخل عرض الإطار، واختبار جيران بحجم خلاصة. | مقتبسة · MIT | [بطاقة](paste-cards/frame-cover-design.ar.md) | [مثال](examples/frame-cover-design.md) |
 | [frame-cover-design](skills/publishing/frame-cover-design) | أغلفة معدّنة من إطارات الفيديو ذاته: استخراج عند ذروات الوعد، وترتيب بثلاثة معايير، وبوابة صدق، وتركيب داخل عرض الإطار، واختبار جيران بحجم خلاصة. |
+| [creator-monetization](skills/publishing/creator-monetization/SKILL.ar.md) | خريطة إيرادات متحقق منها وعروض صادقة وإفصاح داخل محتوى وقاعدة قنوات مملوكة ومراجعة صافي لكل ساعة | مكيّفة · MIT | [بطاقة](paste-cards/creator-monetization.ar.md) | [مثال](examples/creator-monetization.md) |
 
 ### التعلم
 
@@ -141,6 +147,12 @@
 | [خط أنابيب استخراج الويب](skills/agent/web-extraction-pipeline/SKILL.ar.md) | زحف بالمخطط أولًا إلى نص ترميزي وبيانات متحقق منها، مع سجل حداثة ومصادر | مكيّفة · Apache-2.0 | [بطاقة](paste-cards/web-extraction-pipeline.ar.md) | [مثال](examples/web-extraction-pipeline.md) |
 | [x-post-reading](skills/agent/x-post-reading) | انضباط قراءة إكس العامة للقراءة فقط: حل الروابط إلى سجلات منشورات كاملة، وقراءة السلاسل كاملة، وإبقاء الردود طبقة تلقٍّ، والتحقق قبل الاستشهاد، والأرشفة بتواريخ استرجاع، والاعتراف بالثغرات. |
 | [agent-development-workflow](skills/agent/agent-development-workflow) | عمل برمجي للوكلاء حلقة هندسية: خطط قابلة للتحقق بفحوص قبول، ومهام صغيرة معزولة، واختبارات فاشلة أولًا، وتصحيح بالتضييق، ومراجعة بعيون جديدة، واكتمال على دليل فقط. |
+| [spec-driven-development](skills/agent/spec-driven-development/SKILL.ar.md) | دستور ومواصفات مقدرة وخطة ومهام وبوابة موافقة وتدقيق معايير بالأدلة | مكيّفة · MIT | [بطاقة](paste-cards/spec-driven-development.ar.md) | [مثال](examples/spec-driven-development.md) |
+| [agent-session-memory](skills/agent/agent-session-memory/SKILL.ar.md) | التقاط ملاحظات مؤرخة وضغط وبوابة خصوصية واسترجاع انتقائي وفحص تقادم وتسليم | مكيّفة · Apache-2.0 | [بطاقة](paste-cards/agent-session-memory.ar.md) | [مثال](examples/agent-session-memory.md) |
+| [version-pinned-docs](skills/agent/version-pinned-docs/SKILL.ar.md) | تثبيت النسخ من ملف القفل وجلب وثائق رسمية واستشهاد بالسطر وحسم الاختلافات | مكيّفة · MIT | [بطاقة](paste-cards/version-pinned-docs.ar.md) | [مثال](examples/version-pinned-docs.md) |
+| [test-first-gate](skills/agent/test-first-gate/SKILL.ar.md) | اختبار فاشل مسجل قبل التنفيذ وأصغر خطوة ناجحة وإصلاحات تُشحن باختباراتها الممسكة | مكيّفة · MIT | [بطاقة](paste-cards/test-first-gate.ar.md) | [مثال](examples/test-first-gate.md) |
+| [agent-cost-ledger](skills/agent/agent-cost-ledger/SKILL.ar.md) | مداخل من سجلات ومناظر يوم/جلسة/نموذج وسطر كلفة لكل تسليم وعتبات وتسوية فاتورة | مكيّفة · MIT | [بطاقة](paste-cards/agent-cost-ledger.ar.md) | [مثال](examples/agent-cost-ledger.md) |
+| [browser-qa-evidence](skills/agent/browser-qa-evidence/SKILL.ar.md) | فحص متطلبات وتفتيش بلقطة بنية أولًا وتدفقات مقادة وأدلة لقطات ونتائج معاد إنتاجها | مكيّفة · Apache-2.0 | [بطاقة](paste-cards/browser-qa-evidence.ar.md) | [مثال](examples/browser-qa-evidence.md) |
 
 ### الهوية والتيبوغرافيا
 

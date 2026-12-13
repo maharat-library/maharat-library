@@ -1,0 +1,7 @@
+# Example — Image Generation Direction / توجيه توليد الصور
+
+A fictional Arabic publisher needed 12 cover visuals for a short series. Mode was recorded per asset: 8 generated new and 4 edited from supplied product photos, and 8 + 4 = 12. The bitmap-versus-vector decision kept 3 assets native — 1 logo lockup and 2 diagrams — so generated bitmap work covered 12 − 3 = 9 assets. Variant batches produced 36 candidates for those 9 assets, 4 per asset; inspection at full size kept 9, rejected 18 for named failures (7 anatomy, 6 palette drift, 5 background lettering, and 7 + 6 + 5 = 18), and sent 9 back for one corrected round, and 9 + 18 + 9 = 36. Arabic titles were typeset in the edit on all 12 covers, so generated Arabic lettering numbered 0. Delivery carried provenance for all 12 assets: 9 generated bitmaps, 3 native graphics composited with edited photos, and 12 of 12 inspected at full resolution.
+
+---
+
+احتاج ناشر عربي خيالي ١٢ صورة غلاف لسلسلة قصيرة. سُجل نمط لكل أصل: ٨ وُلدت جديدة و٤ حُررت من صور منتج مقدمة، و٨ + ٤ = ١٢. أبقى قرار نقطي مقابل متجهي ٣ أصول أصلية — تركيب شعار واحد ومخططان — فغطى عمل نقطي مولد ١٢ − ٣ = ٩ أصول. أنتجت دفعات بدائل ٣٦ مرشحًا لتلك الأصول التسعة بواقع ٤ لكل أصل؛ احتفظ فحص بحجم كامل بـ٩ ورفض ١٨ لإخفاقات مسماة (٧ تشريح و٦ انجراف لوحة ألوان و٥ حروف خلفية، و٧ + ٦ + ٥ = ١٨) وأعاد ٩ لجولة مصححة واحدة، و٩ + ١٨ + ٩ = ٣٦. نُسّقت عناوين عربية في تحرير على الأغلفة ١٢ كلها فبلغت حروف عربية مولدة ٠. حمل تسليم مصدرًا للأصول ١٢ كلها: ٩ نقطيات مولدة و٣ رسوميات أصلية مركبة مع صور محررة و١٢ من ١٢ مفحوصة بدقة كاملة.
