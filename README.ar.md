@@ -38,6 +38,9 @@
 | [تحويل HTML إلى فيديو](skills/editing/html-to-video-render/SKILL.ar.md) | تركيب HTML إلى MP4 حتمي: مقاطع مؤقتة، عرض بالبحث، ترجمة عربية من اليمين إلى اليسار | مكيّفة · Apache-2.0 | [بطاقة](paste-cards/html-to-video-render.ar.md) | [مثال](examples/html-to-video-render.md) |
 | [برومبتات فيديو الذكاء الاصطناعي وسلسلة المقاطع](skills/editing/ai-video-prompt-chain/SKILL.ar.md) | برومبتات سداسية، كتل شخصية حرفية، تسلسل مقاطع، تقارير إثبات بالإطارات | مكيّفة · MIT | [بطاقة](paste-cards/ai-video-prompt-chain.ar.md) | [مثال](examples/ai-video-prompt-chain.md) |
 | [إعادة مزامنة الترجمة](skills/editing/subtitle-resync/SKILL.ar.md) | إصلاح ترجمات عربية منجرفة: تشخيص الإزاحة مقابل التمدد مقابل تلف المقاطع، والمحاذاة مع الكلام، والتحقق عند ثلاث نقاط، وإعادة فحص سرعة القراءة واليمين إلى اليسار. |
+| [فيلم رسوم متحركة قصير](skills/editing/animated-short-film/SKILL.ar.md) | من الفكرة إلى قصير منجز: بطاقات شخصيات وإطارات مفتاحية وموجّهات مجمعة ومونتاج موقوت بالتعليق | مكيّفة · MIT | [بطاقة](paste-cards/animated-short-film.ar.md) | [مثال](examples/animated-short-film.md) |
+| [فيديو شرح مرسوم باليد](skills/editing/handdrawn-explainer-video/SKILL.ar.md) | نبضات قابلة للرسم، مشاهد بترتيب الضربات، رسم موقوت بالتعليق، كتابة عربية على الشاشة | مكيّفة · MIT | [بطاقة](paste-cards/handdrawn-explainer-video.ar.md) | [مثال](examples/handdrawn-explainer-video.md) |
+| [فيديو قصة رجل عصوي](skills/editing/stickman-story-video/SKILL.ar.md) | مشاهد قابلة للتمثيل، طاقم علامات مميزة، مفردات أوضاع، تعليق وموسيقى موقوتان بالنبضات | مكيّفة · MIT | [بطاقة](paste-cards/stickman-story-video.ar.md) | [مثال](examples/stickman-story-video.md) |
 
 ### الألوان
 
@@ -128,6 +131,8 @@
 | [مراجعة تصميم Apple](skills/identity/apple-design-review/SKILL.ar.md) | مطابقة HIG بأدلة منسوبة، إمكانية وصول مقاسة، طبقة عربية للاتجاه من اليمين | مكيّفة · MIT | [بطاقة](paste-cards/apple-design-review.ar.md) | [مثال](examples/apple-design-review.md) |
 | [منظومة تصميم الواجهات](skills/identity/ui-ux-design-system/SKILL.ar.md) | استدلال من المنتج: بحث خمسة مجالات، مستويات اتجاه، تزاوج عربي أولًا، رموز رئيسة | مكيّفة · MIT | [بطاقة](paste-cards/ui-ux-design-system.ar.md) | [مثال](examples/ui-ux-design-system.md) |
 | [تصميم ويب بلا قالب](skills/identity/anti-slop-web-design/SKILL.ar.md) | النوع يقرر، النص أولًا، اختيارات موزعة، صور حقيقية، فاحص متصفح وبوابة إنهاء | مكيّفة · MIT | [بطاقة](paste-cards/anti-slop-web-design.ar.md) | [مثال](examples/anti-slop-web-design.md) |
+| [مفردات نقد التصميم](skills/identity/design-critique-vocabulary/SKILL.ar.md) | نقد بالفئات، درجات توجيه مضبوطة، تدقيق مضاد للتعميم، سجل ملحوظات | مكيّفة · Apache-2.0 | [بطاقة](paste-cards/design-critique-vocabulary.ar.md) | [مثال](examples/design-critique-vocabulary.md) |
+| [ملف هوية DESIGN.md](skills/identity/design-md-identity-file/SKILL.ar.md) | ملف هوية مقروء للوكلاء: رموز وقواعد عربية ومن اليمين إلى اليسار واختبار وكيل بارد وسجل تغييرات | مكيّفة · Apache-2.0 | [بطاقة](paste-cards/design-md-identity-file.ar.md) | [مثال](examples/design-md-identity-file.md) |
 
 ## حسب الأصل
 
