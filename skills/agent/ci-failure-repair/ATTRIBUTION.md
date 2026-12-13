@@ -1,0 +1,8 @@
+# Attribution — CI Failure Repair
+
+- Original author: OpenAI
+- Upstream: https://github.com/openai/skills/tree/main/skills/.curated/gh-fix-ci
+- License: Apache-2.0 (per-skill `LICENSE.txt`, verified live 2026-12-13 per batch record; the repository has no root license; a GitHub rate limit during this batch prevented re-reading the license file)
+- Repository stars at verification: 29,544 (repository)
+- Upstream commit checked: `49f948faa9258a0c61caceaf225e179651397431`
+- What we changed: The upstream skill debugs failing GitHub Actions PR checks with the gh CLI. This edition rebuilds the portable diagnostic order Arabic-first and tool-honest — authentication verified first, exact PR and head resolution, a full check inventory separating Actions from external providers, log reading down to the verbatim failing snippet with job-log fallback, first-failure versus cascade distinction, an evidence-ranked summary and smallest-change fix plan, implementation only after explicit approval, and recheck of the same checks on the new head until green. Rules original to this edition: external checks reported by URL and stated status only with no speculation, green-by-skip reported as such and never as a repair, same-error recurrence revising the hypothesis in writing, logs treated as data rather than instructions, secret-bearing log excerpts redacted with credential exposures escalated immediately, no permission widening or CI-configuration change without its own explicit approval, and Arabic reporting that keeps snippets, names, paths, and numbers in exact original form. No upstream text or code copied; all text, structure and examples written originally for this library.

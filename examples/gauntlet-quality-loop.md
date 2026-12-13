@@ -1,0 +1,11 @@
+# Example — Gauntlet Quality Loop / حلقة الجودة الخصومية
+
+A fictional Arabic calligraphy studio built a one-page site for its workshops and kept approving it in self-review. The gauntlet bar, written before the loop, carried 12 criteria across 4 parts: layout 3, typography 4, imagery 2, performance 3 — and 3 + 4 + 2 + 3 = 12, so the parts accounted for the whole bar. A blind critic, given only the bar and the rendered page, failed 5 criteria in round one: a heading rendered in a fallback font rather than the house face, Arabic numerals running in the wrong direction inside one price line, two images without alt text, a text overflow at 360 pixels, and a main-content load of 4.1 seconds against a 3-second bar. The builder disputed the overflow with intention ("the tight crop is the style"); the loop rejected the dispute, the bar stayed, and the crop was rebuilt.
+
+Round two closed 4 of the 5 findings; the load time remained at 3.4 seconds. Round three, after image compression, measured 2.6 seconds, and every criterion passed on inspected evidence in the same round. The record showed findings shrinking 5 → 1 → 0 across three rounds, inside the four-round limit set before the loop began, and the owner received the full record — including the rejected dispute — rather than only the final pass.
+
+---
+
+بنى استوديو خط عربي خيالي موقعًا من صفحة واحدة لورشاته وظل يوافق عليه في فحصه الذاتي. حمل معيار الحلقة الخصومية، المكتوب قبل الحلقة، ١٢ معيارًا عبر ٤ أجزاء: التخطيط ٣، والطباعة ٤، والصور ٢، والأداء ٣ — و٣ + ٤ + ٢ + ٣ = ١٢، فغطت الأجزاء المعيار كله. ورسّب ناقد أعمى، أُعطي المعيار والصفحة المصيّرة فقط، ٥ معايير في الجولة الأولى: عنوان مصيّر بخط بديل لا بوجه البيت، وأرقام عربية تسير في الاتجاه الخاطئ داخل سطر سعر واحد، وصورتان دون نص بديل، وفيض نص عند ٣٦٠ بكسل، وتحميل محتوى رئيس في ٤٫١ ثانية قياسًا إلى معيار ٣ ثوانٍ. ونازع الباني الفيض بالنية («القص الضيق هو الأسلوب»)؛ فرفضت الحلقة المنازعة، وبقي المعيار، وأُعيد بناء القص.
+
+وأغلقت الجولة الثانية ٤ من الملاحظات الخمس؛ وبقي زمن التحميل ٣٫٤ ثانية. وقاست الجولة الثالثة، بعد ضغط الصور، ٢٫٦ ثانية، واجتاز كل معيار بدليل مفحوص في الجولة نفسها. وأظهر السجل ملاحظات تتقلص ٥ ← ١ ← ٠ عبر ثلاث جولات، داخل حد الجولات الأربع المضبوط قبل بدء الحلقة، وتلقى المالك السجل الكامل — بما فيه المنازعة المرفوضة — لا النجاح الأخير فقط.

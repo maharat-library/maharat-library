@@ -23,6 +23,7 @@
 | [youtube-storytelling](skills/writing/youtube-storytelling/SKILL.ar.md) | وسوم مصدرية حقيقة/تمثيل/فجوة واختبار تغيير ودراما داخل وسوم وفحوص سلامة وتدقيق إيقاعات | مكيّفة · MIT | [بطاقة](paste-cards/youtube-storytelling.ar.md) | [مثال](examples/youtube-storytelling.md) |
 | [فحص النثر — أسلوب الدار](skills/writing/prose-lint-house-style/SKILL.ar.md) | أسلوب الدار قواعد قابلة للقرار، طبقة ميكانيكية عربية، نتائج مفرزة | مكيّفة · MIT | [بطاقة](paste-cards/prose-lint-house-style.ar.md) | [مثال](examples/prose-lint-house-style.md) |
 | [بوابة التدقيق اللغوي العربي](skills/writing/arabic-proofreading-gate/SKILL.ar.md) | تمريرات إملاء ونحو وترقيم وبنية مع سجل تصحيحات قابل للتدقيق | مكيّفة · MIT | [بطاقة](paste-cards/arabic-proofreading-gate.ar.md) | [مثال](examples/arabic-proofreading-gate.md) |
+| [موجزات توليف البحث](skills/writing/research-synthesis-briefs/SKILL.ar.md) | مصادر كثيرة في موجز أو مقارنة أو تقرير واحد مستشهد | مكيّفة · MIT | [بطاقة](paste-cards/research-synthesis-briefs.ar.md) | [مثال](examples/research-synthesis-briefs.md) |
 
 ### مونتاج الفيديو
 
@@ -124,6 +125,8 @@
 | [نشر الحديقة الرقمية](skills/publishing/digital-garden-publishing/SKILL.ar.md) | ملاحظات Markdown مملوكة، وسوم نضج، انضباط روابط، فحوص عربية من اليمين إلى اليسار | مكيّفة · MIT | [بطاقة](paste-cards/digital-garden-publishing.ar.md) | [مثال](examples/digital-garden-publishing.md) |
 | [وثائق عربية من اليمين إلى اليسار](skills/publishing/arabic-rtl-documents/SKILL.ar.md) | إنتاج وثائق عربية وثنائية اللغة بنيتها من اليمين إلى اليسار صائبة على المستوى البنيوي لا مقلوبة بصريًا فحسب | مكيّفة · MIT | [بطاقة](paste-cards/arabic-rtl-documents.ar.md) | [مثال](examples/arabic-rtl-documents.md) |
 | [إنفوغرافيك عربي تحريري](skills/publishing/arabic-editorial-infographic/SKILL.ar.md) | بناء إنفوغرافيك وكاروسيلات عربية تحريرية تحمل مرئياتها حقائق متحققًا منها دون تشويهها | مكيّفة · MIT | [بطاقة](paste-cards/arabic-editorial-infographic.ar.md) | [مثال](examples/arabic-editorial-infographic.md) |
+| [إعادة توظيف المحتوى](skills/publishing/content-repurposing/SKILL.ar.md) | مصدر واحد إلى قطع أصيلة لكل منصة: جرد وإسناد زوايا وخطافات لكل صيغة وفحص وفاء | مكيّفة · MIT | [بطاقة](paste-cards/content-repurposing.ar.md) | [مثال](examples/content-repurposing.md) |
+| [نشر المواقع الثابتة](skills/publishing/static-site-publishing/SKILL.ar.md) | منهج واحد لـ Cloudflare Pages وVercel وNetlify وGitHub Pages: معاينة أولًا وفحوص إطلاق عربية وتحقق حي | مكيّفة · Apache-2.0 | [بطاقة](paste-cards/static-site-publishing.ar.md) | [مثال](examples/static-site-publishing.md) |
 
 ### التعلم
 
@@ -170,6 +173,12 @@
 | [اكتشاف المهارات والتحقق منها](skills/agent/skill-discovery-verification/SKILL.ar.md) | العثور على مهارات لفجوة مسماة، تحقق عند المصدر، اختبار معزول قبل التثبيت | مكيّفة · MIT | [بطاقة](paste-cards/skill-discovery-verification.ar.md) | [مثال](examples/skill-discovery-verification.md) |
 | [بوابات جودة الهندسة](skills/agent/engineering-quality-gates/SKILL.ar.md) | مواصفة، زيادات قابلة للتحقق، اختبارات مع الكود، مراجعة مقابل المواصفة، إطلاق قابل للعكس | مكيّفة · MIT | [بطاقة](paste-cards/engineering-quality-gates.ar.md) | [مثال](examples/engineering-quality-gates.md) |
 | [تشغيل الوكلاء](skills/agent/agent-operations/SKILL.ar.md) | تشغيل وكيل ذكاء اصطناعي شخصي على مدى أشهر دون أن تتعفن جودته بصمت | مكيّفة · MIT | [بطاقة](paste-cards/agent-operations.ar.md) | [مثال](examples/agent-operations.md) |
+| [حلقة الجودة الخصومية](skills/agent/gauntlet-quality-loop/SKILL.ar.md) | بناء وناقد أعمى ومراجعة قياسًا إلى معيار صارم: فحص الأثر أولًا وقواعد إيقاف بإعلان الهزيمة | مكيّفة · MIT | [بطاقة](paste-cards/gauntlet-quality-loop.ar.md) | [مثال](examples/gauntlet-quality-loop.md) |
+| [إصلاح إخفاق التكامل المستمر](skills/agent/ci-failure-repair/SKILL.ar.md) | إصلاح فحوص GitHub الراسبة من دليل السجلات: جرد ومقتطفات حرفية وخطة معتمدة وإعادة فحص | مكيّفة · Apache-2.0 | [بطاقة](paste-cards/ci-failure-repair.ar.md) | [مثال](examples/ci-failure-repair.md) |
+| [تعليقات مراجعة طلبات السحب](skills/agent/pr-review-comments/SKILL.ar.md) | سلاسل مراجعة مرقمة ومصنفة، المالك يختار، والإصلاحات تُجاب في موضعها | مكيّفة · Apache-2.0 | [بطاقة](paste-cards/pr-review-comments.ar.md) | [مثال](examples/pr-review-comments.md) |
+| [حلقة بناء تطبيقات الويب](skills/agent/web-app-build-loop/SKILL.ar.md) | مفهوم وأقسام ومطابقة بصرية وحلقة ضمان جودة متصفح وبوابات دفع وبيانات | مكيّفة · MIT | [بطاقة](paste-cards/web-app-build-loop.ar.md) | [مثال](examples/web-app-build-loop.md) |
+| [فرز أخطاء الإنتاج](skills/agent/production-error-triage/SKILL.ar.md) | فرز أخطاء قراءة فقط: ترتيب بضرر المستخدم وقراءة التتبع أولًا وإصلاحات متحقق منها | مكيّفة · Apache-2.0 | [بطاقة](paste-cards/production-error-triage.ar.md) | [مثال](examples/production-error-triage.md) |
+| [تنسيق الذاكرة](skills/agent/memory-curation/SKILL.ar.md) | ذاكرة طويلة الأمد مودعة بالمشاهد مع تقاعد قائم على الأدلة | مكيّفة · MIT | [بطاقة](paste-cards/memory-curation.ar.md) | [مثال](examples/memory-curation.md) |
 
 ### الهوية والتيبوغرافيا
 

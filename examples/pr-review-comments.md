@@ -1,0 +1,11 @@
+# Example — PR Review Comments / تعليقات مراجعة طلبات السحب
+
+A fictional Arabic open-source maintainer received a pull request improving her library's date handling, and review returned 9 open threads. The inventory classified them: 3 code changes, 2 clarifications, 1 disagreement, 2 questions, and 1 optional suggestion — 3 + 2 + 1 + 2 + 1 = 9, so every thread was accounted for before any choice was made. One of the 3 change threads was marked blocking by its reviewer. At the choice gate the owner selected 7 threads for the round — the blocking change, the other 2 changes, both clarifications, and both questions — and deferred the disagreement and the optional suggestion explicitly, recording that the disagreement needed a benchmark first: 7 addressed + 2 deferred = 9.
+
+Fixes landed thread by thread, each commit naming its thread number; the two clarification threads were answered with code comments rather than guessed changes. Every addressed thread received an in-thread reply naming the commit and line. The blocking thread's reviewer re-reviewed and resolved it herself; the owner left resolution to her rather than closing it unilaterally. The round summary reported 5 threads resolved by their reviewers, 2 awaiting re-review, and 2 deferred with reasons — 5 + 2 + 2 = 9 — with the merge still waiting on one required approval, stated plainly.
+
+---
+
+تلقت مشرفة عربية خيالية على مشروع مفتوح المصدر طلب سحب يحسّن معالجة التواريخ في مكتبتها، وعادت المراجعة بـ٩ سلاسل مفتوحة. وصنفها الجرد: ٣ تغييرات شيفرة، وتوضيحان، وخلاف واحد، وسؤالان، واقتراح اختياري واحد — ٣ + ٢ + ١ + ٢ + ١ = ٩، فحُوسبت كل سلسلة قبل أي اختيار. ووُسمت إحدى سلاسل التغيير الثلاث حاجبة من مراجعها. وعند بوابة الاختيار اختار المالك ٧ سلاسل للجولة — التغيير الحاجب والتغييرين الآخرين والتوضيحين والسؤالين — وأجّل الخلاف والاقتراح الاختياري صراحة، مسجلًا أن الخلاف يحتاج قياس أداء أولًا: ٧ معالجة + ٢ مؤجلة = ٩.
+
+وهبطت الإصلاحات سلسلة سلسلة، كل كوميت يسمي رقم سلسلته؛ وأُجيب التوضيحان بتعليقات شيفرة لا بتغييرات مخمنة. وتلقت كل سلسلة معالجة ردًا داخلها يسمي الكوميت والسطر. وأعادت مراجعة السلسلة الحاجبة مراجعتها وحلتها بنفسها؛ وترك المالك الحل لها بدل إغلاقه منفردًا. وأبلغ ملخص الجولة عن ٥ سلاسل حلها مراجعوها، و٢ تنتظران إعادة المراجعة، و٢ مؤجلتين بأسبابهما — ٥ + ٢ + ٢ = ٩ — مع بقاء الدمج منتظرًا موافقة مطلوبة واحدة، مصرّحًا بها بصراحة.
