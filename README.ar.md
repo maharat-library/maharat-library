@@ -99,6 +99,7 @@
 | [مذاكرة عربية وFSRS](skills/learning/arabic-study-fsrs/SKILL.ar.md) | بطاقات عربية ذرّية، اختبار RTL، احتفاظ FSRS، ميزانية حمل مراجعة | أصلية | [بطاقة](paste-cards/arabic-study-fsrs.ar.md) | [مثال](examples/arabic-study-fsrs.md) |
 | [القراءة العميقة بالأدلة](skills/learning/evidence-first-reading/SKILL.ar.md) | إعادة بناء الحجة: شجرة دعاوى، سجل أدلة، عناوين ثقة، فحص استرجاع | مكيّفة · MIT | [بطاقة](paste-cards/evidence-first-reading.ar.md) | [مثال](examples/evidence-first-reading.md) |
 | [من الفيديو إلى ملاحظات](skills/learning/video-to-notes/SKILL.ar.md) | ملاحظات مربوطة بالطوابع الزمنية من الترجمة أولًا: فصول وعمقان ودفعات بقائمة ونسبة كل مصدر على حدة | مكيّفة · MIT | [بطاقة](paste-cards/video-to-notes.ar.md) | [مثال](examples/video-to-notes.md) |
+| [خطة الإعداد للمقابلات](skills/learning/interview-prep-plan/SKILL.ar.md) | بيان هدف وخريطة فجوات من قياس أساس مصحح وأربعة أسابيع تدريب مؤقت وبنك قصص ومحاكاة مصححة | مكيّفة · MIT | [بطاقة](paste-cards/interview-prep-plan.ar.md) | [مثال](examples/interview-prep-plan.md) |
 
 ### الوكيل
 
@@ -115,6 +116,8 @@
 | [مساعد الأعمال الصغيرة](skills/agent/small-business-assistant/SKILL.ar.md) | موجّه بلغة بسيطة: سير عمل واحد، بوابات موافقة، نبض من صفحة واحدة | مكيّفة · Apache-2.0 | [بطاقة](paste-cards/small-business-assistant.ar.md) | [مثال](examples/small-business-assistant.md) |
 | [قاعدة معرفة صانع المحتوى](skills/agent/creator-knowledge-base/SKILL.ar.md) | خزنة بمصادر موثقة: استيراد بالترجمة أولًا، موجزات أدلة، قائمة مراجعة للاشتراكات | مكيّفة · MIT | [بطاقة](paste-cards/creator-knowledge-base.ar.md) | [مثال](examples/creator-knowledge-base.md) |
 | [تدوير النماذج المجانية](skills/agent/free-model-rotation/SKILL.ar.md) | ترتيب مثبت للمسارات المجانية، قياس أسبوعي مصغر، تصنيف أخطاء، تبديلات مقيسة | مكيّفة · MIT | [بطاقة](paste-cards/free-model-rotation.ar.md) | [مثال](examples/free-model-rotation.md) |
+| [طاقم الوكلاء المتعددين](skills/agent/multi-agent-crew/SKILL.ar.md) | موجزات أدوار وتسليمات مدققة وميزانيات استدعاءات محسوبة سلفًا وبوابة موافقة بشرية وسجلات تشغيل | مكيّفة · MIT | [بطاقة](paste-cards/multi-agent-crew.ar.md) | [مثال](examples/multi-agent-crew.md) |
+| [البرمجة المزدوجة بالذكاء الاصطناعي](skills/agent/ai-pair-programming/SKILL.ar.md) | فرع مخصص وطلبات صغيرة مقيدة النطاق ومراجعة فروق سطرًا سطرًا واختبارات لكل خطوة والتزامات صغيرة | مكيّفة · Apache-2.0 | [بطاقة](paste-cards/ai-pair-programming.ar.md) | [مثال](examples/ai-pair-programming.md) |
 
 ### الهوية والتيبوغرافيا
 
