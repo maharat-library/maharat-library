@@ -21,6 +21,8 @@
 | [english-de-ai-writing](skills/writing/english-de-ai-writing/SKILL.ar.md) | إعادة كتابة إنجليزية ضد البصمة الآلية بجرد ادعاءات وكشف علامات بالعائلات وإعادة كتابة بالاستبدال وتسجيل قبل وبعد مرسو وسجل تسليم شفاف. | مقتبسة · MIT | [بطاقة](paste-cards/english-de-ai-writing.ar.md) | [مثال](examples/english-de-ai-writing.md) |
 | [english-de-ai-writing](skills/writing/english-de-ai-writing) | إعادة كتابة إنجليزية ضد البصمة الآلية بجرد ادعاءات وكشف علامات بالعائلات وإعادة كتابة بالاستبدال وتسجيل قبل وبعد مرسو وسجل تسليم شفاف. |
 | [youtube-storytelling](skills/writing/youtube-storytelling/SKILL.ar.md) | وسوم مصدرية حقيقة/تمثيل/فجوة واختبار تغيير ودراما داخل وسوم وفحوص سلامة وتدقيق إيقاعات | مكيّفة · MIT | [بطاقة](paste-cards/youtube-storytelling.ar.md) | [مثال](examples/youtube-storytelling.md) |
+| [فحص النثر — أسلوب الدار](skills/writing/prose-lint-house-style/SKILL.ar.md) | أسلوب الدار قواعد قابلة للقرار، طبقة ميكانيكية عربية، نتائج مفرزة | مكيّفة · MIT | [بطاقة](paste-cards/prose-lint-house-style.ar.md) | [مثال](examples/prose-lint-house-style.md) |
+| [بوابة التدقيق اللغوي العربي](skills/writing/arabic-proofreading-gate/SKILL.ar.md) | تمريرات إملاء ونحو وترقيم وبنية مع سجل تصحيحات قابل للتدقيق | مكيّفة · MIT | [بطاقة](paste-cards/arabic-proofreading-gate.ar.md) | [مثال](examples/arabic-proofreading-gate.md) |
 
 ### مونتاج الفيديو
 
@@ -51,6 +53,13 @@
 | [ffmpeg-agent-workflow](skills/editing/ffmpeg-agent-workflow) | عمليات FFmpeg خطًا قابلًا للتدقيق: فحص أولًا، وعمليات مخططة بخصائص متوقعة، وأصول غير قابلة للتغيير، وتحقق بإعادة فحص وإطارات وجهارة، ودفعات بوصفة واحدة، وتنفيذ معزول مثبت. |
 | [shot-direction](skills/editing/shot-direction/SKILL.ar.md) | جملة مهمة درامية وسبع وظائف تحريرية وحجم بمعلومة وكاميرا مقفلة افتراضيًا ووسوم أدلة | مكيّفة · MIT | [بطاقة](paste-cards/shot-direction.ar.md) | [مثال](examples/shot-direction.md) |
 | [character-continuity](skills/editing/character-continuity/SKILL.ar.md) | ورقة مراسي هوية ومراسٍ مقفلة/متغيرة وتقدير لكل لقطة وسجل انجراف وتصعيد صادق | مكيّفة · MIT | [بطاقة](paste-cards/character-continuity.ar.md) | [مثال](examples/character-continuity.md) |
+| [حركة إطلاق المنتجات](skills/editing/product-launch-motion/SKILL.ar.md) | تخطيط فيلم قصير لإطلاق منتج وبناؤه بوصفه سلسلة لحظات كشف مستحقة لا عرضًا متتابعًا للمزايا | مكيّفة · MIT | [بطاقة](paste-cards/product-launch-motion.ar.md) | [مثال](examples/product-launch-motion.md) |
+| [إعادة بناء حركة مرجعية](skills/editing/reference-animation-rebuild/SKILL.ar.md) | إعادة إنشاء حركة رسوم مرجعية بأمانة وإثبات أن إعادة الإنشاء تتحرك بالطريقة نفسها | مكيّفة · MIT | [بطاقة](paste-cards/reference-animation-rebuild.ar.md) | [مثال](examples/reference-animation-rebuild.md) |
+| [شارح الحركة بأسلوب فني](skills/editing/art-style-motion-explainer/SKILL.ar.md) | بناء قطع شرح قصيرة بأسلوب فني مختار، حيث تتحرك الرسوم في كود لحمل فكرة | مكيّفة · MIT | [بطاقة](paste-cards/art-style-motion-explainer.ar.md) | [مثال](examples/art-style-motion-explainer.md) |
+| [مراجعة جودة صقل الحركة](skills/editing/motion-polish-qa/SKILL.ar.md) | تسمية حركة غير طبيعية وقياسها وإصلاحها بأدنى تغيير؛ تحقق بسرعتين | مكيّفة · Apache-2.0 | [بطاقة](paste-cards/motion-polish-qa.ar.md) | [مثال](examples/motion-polish-qa.md) |
+| [شارح الرسوم الرياضية](skills/editing/math-animation-explainer/SKILL.ar.md) | رياضيات متحركة: تحول واحد لكل مشهد ومعادلات حدًا حدًا وقيم متحقق منها | مكيّفة · MIT | [بطاقة](paste-cards/math-animation-explainer.ar.md) | [مثال](examples/math-animation-explainer.md) |
+| [سير عمل وكيل بلندر](skills/editing/blender-agent-workflow/SKILL.ar.md) | توجيه وكيل ذكاء اصطناعي عبر عمل بلندر احترافي بوصفه خط أنابيب مرتبًا لا كومة موجهات | مكيّفة · MIT | [بطاقة](paste-cards/blender-agent-workflow.ar.md) | [مثال](examples/blender-agent-workflow.md) |
+| [الطباعة العربية الحركية](skills/editing/arabic-kinetic-typography/SKILL.ar.md) | بناء قطع حركة تحمل فيها الكلمات العربية نفسها المشهد | مكيّفة · MIT | [بطاقة](paste-cards/arabic-kinetic-typography.ar.md) | [مثال](examples/arabic-kinetic-typography.md) |
 
 ### الألوان
 
@@ -67,6 +76,8 @@
 | [عدة حلقة بودكاست](skills/audio/podcast-episode-kit/SKILL.ar.md) | زاوية، موجز ضيف، قوس أسئلة، خريطة مونتاج، فصول، ملاحظات، مقاطع | أصلية | [بطاقة](paste-cards/podcast-episode-kit.ar.md) | [مثال](examples/podcast-episode-kit.md) |
 | [موسيقى ذكاء اصطناعي للريلز](skills/audio/ai-music-reels/SKILL.ar.md) | موجز، لحام لوب، فيتو كلمات عربية، سجل حقوق، إفصاح | أصلية | [بطاقة](paste-cards/ai-music-reels.ar.md) | [مثال](examples/ai-music-reels.md) |
 | [sound-design-foley](skills/audio/sound-design-foley/SKILL.ar.md) | مرور تحديد أولًا ومداخل عشرية الحقول وتوريد بخطة حقوق ومزج حوار أولًا وأرضية معايير | مكيّفة · MIT | [بطاقة](paste-cards/sound-design-foley.ar.md) | [مثال](examples/sound-design-foley.md) |
+| [توقيت الكلمات وتمييز المتحدثين](skills/audio/word-timing-diarization/SKILL.ar.md) | محاذاة على مستوى الكلمة، أدوار متحدثين، فحوص عيّنة عدائية للتوقيت | مكيّفة · BSD-2-Clause | [بطاقة](paste-cards/word-timing-diarization.ar.md) | [مثال](examples/word-timing-diarization.md) |
+| [إنقاذ فصل السيقان](skills/audio/stem-separation-rescue/SKILL.ar.md) | تقسيم مزيج إلى سيقان، تدقيق الآثار بالأذن، إعادة استعمال محكومة بالحقوق | مكيّفة · MIT | [بطاقة](paste-cards/stem-separation-rescue.ar.md) | [مثال](examples/stem-separation-rescue.md) |
 
 ### الصور والفيديو
 
@@ -110,6 +121,9 @@
 | [frame-cover-design](skills/publishing/frame-cover-design/SKILL.ar.md) | أغلفة معدّنة من إطارات الفيديو ذاته: استخراج عند ذروات الوعد، وترتيب بثلاثة معايير، وبوابة صدق، وتركيب داخل عرض الإطار، واختبار جيران بحجم خلاصة. | مقتبسة · MIT | [بطاقة](paste-cards/frame-cover-design.ar.md) | [مثال](examples/frame-cover-design.md) |
 | [frame-cover-design](skills/publishing/frame-cover-design) | أغلفة معدّنة من إطارات الفيديو ذاته: استخراج عند ذروات الوعد، وترتيب بثلاثة معايير، وبوابة صدق، وتركيب داخل عرض الإطار، واختبار جيران بحجم خلاصة. |
 | [creator-monetization](skills/publishing/creator-monetization/SKILL.ar.md) | خريطة إيرادات متحقق منها وعروض صادقة وإفصاح داخل محتوى وقاعدة قنوات مملوكة ومراجعة صافي لكل ساعة | مكيّفة · MIT | [بطاقة](paste-cards/creator-monetization.ar.md) | [مثال](examples/creator-monetization.md) |
+| [نشر الحديقة الرقمية](skills/publishing/digital-garden-publishing/SKILL.ar.md) | ملاحظات Markdown مملوكة، وسوم نضج، انضباط روابط، فحوص عربية من اليمين إلى اليسار | مكيّفة · MIT | [بطاقة](paste-cards/digital-garden-publishing.ar.md) | [مثال](examples/digital-garden-publishing.md) |
+| [وثائق عربية من اليمين إلى اليسار](skills/publishing/arabic-rtl-documents/SKILL.ar.md) | إنتاج وثائق عربية وثنائية اللغة بنيتها من اليمين إلى اليسار صائبة على المستوى البنيوي لا مقلوبة بصريًا فحسب | مكيّفة · MIT | [بطاقة](paste-cards/arabic-rtl-documents.ar.md) | [مثال](examples/arabic-rtl-documents.md) |
+| [إنفوغرافيك عربي تحريري](skills/publishing/arabic-editorial-infographic/SKILL.ar.md) | بناء إنفوغرافيك وكاروسيلات عربية تحريرية تحمل مرئياتها حقائق متحققًا منها دون تشويهها | مكيّفة · MIT | [بطاقة](paste-cards/arabic-editorial-infographic.ar.md) | [مثال](examples/arabic-editorial-infographic.md) |
 
 ### التعلم
 
@@ -153,6 +167,9 @@
 | [test-first-gate](skills/agent/test-first-gate/SKILL.ar.md) | اختبار فاشل مسجل قبل التنفيذ وأصغر خطوة ناجحة وإصلاحات تُشحن باختباراتها الممسكة | مكيّفة · MIT | [بطاقة](paste-cards/test-first-gate.ar.md) | [مثال](examples/test-first-gate.md) |
 | [agent-cost-ledger](skills/agent/agent-cost-ledger/SKILL.ar.md) | مداخل من سجلات ومناظر يوم/جلسة/نموذج وسطر كلفة لكل تسليم وعتبات وتسوية فاتورة | مكيّفة · MIT | [بطاقة](paste-cards/agent-cost-ledger.ar.md) | [مثال](examples/agent-cost-ledger.md) |
 | [browser-qa-evidence](skills/agent/browser-qa-evidence/SKILL.ar.md) | فحص متطلبات وتفتيش بلقطة بنية أولًا وتدفقات مقادة وأدلة لقطات ونتائج معاد إنتاجها | مكيّفة · Apache-2.0 | [بطاقة](paste-cards/browser-qa-evidence.ar.md) | [مثال](examples/browser-qa-evidence.md) |
+| [اكتشاف المهارات والتحقق منها](skills/agent/skill-discovery-verification/SKILL.ar.md) | العثور على مهارات لفجوة مسماة، تحقق عند المصدر، اختبار معزول قبل التثبيت | مكيّفة · MIT | [بطاقة](paste-cards/skill-discovery-verification.ar.md) | [مثال](examples/skill-discovery-verification.md) |
+| [بوابات جودة الهندسة](skills/agent/engineering-quality-gates/SKILL.ar.md) | مواصفة، زيادات قابلة للتحقق، اختبارات مع الكود، مراجعة مقابل المواصفة، إطلاق قابل للعكس | مكيّفة · MIT | [بطاقة](paste-cards/engineering-quality-gates.ar.md) | [مثال](examples/engineering-quality-gates.md) |
+| [تشغيل الوكلاء](skills/agent/agent-operations/SKILL.ar.md) | تشغيل وكيل ذكاء اصطناعي شخصي على مدى أشهر دون أن تتعفن جودته بصمت | مكيّفة · MIT | [بطاقة](paste-cards/agent-operations.ar.md) | [مثال](examples/agent-operations.md) |
 
 ### الهوية والتيبوغرافيا
 
@@ -171,6 +188,8 @@
 | [mobile-screen-design](skills/identity/mobile-screen-design) | نماذج شاشات بنسب هاتف من تدفقات أولًا: إطار جهاز حقيقي، واختبارات إبهام ولمحة وضوء شمس وترتيب قراءة، وتكرار تسلسل قبل سطح، وقائمة قرارات مكتوبة. |
 | [mascot-logo-design](skills/identity/mascot-logo-design) | علامات تميمة باختزال يبدأ بالظل: قصة قبل نوع، واختبارات أصغر حجم بلون واحد، ومجموعة تعبيرات محكومة، وعناية التباس، وورقة قواعد من صفحة واحدة. |
 | [web-comp-design](skills/identity/web-comp-design) | نماذج صفحات بعرض متصفح وطية صريحة: وظيفة وإجراء واحد لكل صفحة، واختبارا الثواني الخمس والتحديق، وتكرار بنية قبل سطح، ومواصفة بناء. |
+| [تصميم الخط العربي](skills/identity/arabic-calligraphy-design/SKILL.ar.md) | تصميم أغلفة وملصقات وفن عناوين يكون فيها الخط العربي الصورة نفسها | مكيّفة · MIT | [بطاقة](paste-cards/arabic-calligraphy-design.ar.md) | [مثال](examples/arabic-calligraphy-design.md) |
+| [توطين تجربة المستخدم العربية](skills/identity/arabic-ux-localization/SKILL.ar.md) | توطين واجهة منتج إلى العربية بوصفها تجربة أصلية لا مترجمة | مكيّفة · MIT | [بطاقة](paste-cards/arabic-ux-localization.ar.md) | [مثال](examples/arabic-ux-localization.md) |
 
 ## حسب الأصل
 
