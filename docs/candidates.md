@@ -147,7 +147,7 @@ Legend: ✅ adapt allowed (license stated) · 🔗 link-only (license unverified
 
 | # | Skill | Author | Category | Origin | License | Stars | Why respectable / useful | Arabic/English adaptation |
 |---|---|---|---|---|---|---|---|---|
-| 82 | [Editroom](https://github.com/robbietilton/Editroom) | Robbie Tilton / Wonder Assembly | Editing | English | ✅ MIT (checked 2026-12-09) | 2,440 (checked 2026-12-13) | Fast and powerful video editing for Mac (native macOS app). | 📚 Resource (2026-12-13): Native macOS video editor — a tool creators use directly, not a portable method; platform-locked to Mac. |
+| 82 | [Editroom](https://github.com/robbietilton/Editroom) | Robbie Tilton / Wonder Assembly | Editing | English | ✅ MIT (checked 2026-12-16; bundled FFmpeg runs separately under LGPL-2.1-or-later) | 2,510 (checked 2026-12-16, 38 releases) | Native macOS video editor: realtime 4K, ProRes 4444 alpha overlays, loudness-target export, beat cuts, transcript search, agent editing over MCP; JSON (.room) projects. | 📚 Resource (2026-12-13, refreshed 2026-12-16): Native macOS video editor — a tool creators use directly, not a portable method; platform-locked to Mac (macOS 14+, Apple silicon). |
 | 83 | [free-claude-code](https://github.com/Alishahryar1/free-claude-code) | Ali Khokhar | Agent / coding | English | ⚠️ AGPL-3.0-only (checked 2026-12-09) | 79,183 (checked 2026-12-13) | Use Claude Code, Codex and other coding harnesses with free models/tokens from terminal, IDE, phone or browser. | ❌ **Removed 2026-12-13:** free-token routing covered lawfully by free-model-rotation. |
 
 ## Added 2026-12-09 (10-hour scan, batch 3: translation/localization, fact-checking, learning/study, checked)
