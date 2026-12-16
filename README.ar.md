@@ -191,6 +191,9 @@
 | [الأهداف القابلة للقياس](skills/agent/measurable-goals/SKILL.ar.md) | تحويل قصد غامض إلى هدف قابل للفحص: نتيجة وأثر وتحقق ونطاق وشرط توقف — مقيسة بمدققات وعتبات، ومخضعة لمعيار خمسة أسئلة. | مقتبسة | [بطاقة](paste-cards/measurable-goals.ar.md) | [مثال](examples/measurable-goals.md) |
 | [التأسيس على الوثائق الرسمية](skills/agent/official-docs-grounding/SKILL.ar.md) | الإجابة عن أسئلة منصات من صفحات المزود الحالية الخاصة: مسار مصدر مثبت، وهيئات واجهات متحقق منها بالمواصفات، وادعاءات مستشهد بها، وعدم يقين محدود صادق. | مقتبسة | [بطاقة](paste-cards/official-docs-grounding.ar.md) | [مثال](examples/official-docs-grounding.md) |
 | [مراجعة الفيل والسمكة الذهبية](skills/agent/elephant-goldfish-review/SKILL.ar.md) | مراجعة تصميم بعيون جديدة: صياغة بسياق كامل ثم تدقيق بمراحل سياق نظيف ونتائج مستشهد بها وحلول مصنفة | مكيّفة · Apache-2.0 | [بطاقة](paste-cards/elephant-goldfish-review.ar.md) | [مثال](examples/elephant-goldfish-review.md) |
+| [الاستجواب الموثق](skills/agent/grill-with-docs/SKILL.ar.md) | الاستجواب قبل البناء: جولات حدود شجرة تصميم، ومسرد مكتوب وهي تُحسم المصطلحات، وسجلات قرارات فقط حيث تُستحق | مكيّفة · MIT | [بطاقة](paste-cards/grill-with-docs.ar.md) | [مثال](examples/grill-with-docs.md) |
+| [مراجعة الكود ثنائية المحور](skills/agent/two-axis-code-review/SKILL.ar.md) | مراجعة منذ نقطة ثابتة على محوري معايير ومواصفة مبلغًا عنهما منفصلين: خط أساس روائح تحت معايير موثقة، ونتائج مقتبسة بسطر المواصفة، بلا إعادة ترتيب عبر المحورين | مكيّفة · MIT | [بطاقة](paste-cards/two-axis-code-review.ar.md) | [مثال](examples/two-axis-code-review.md) |
+| [حلقة تشخيص الأخطاء](skills/agent/bug-diagnosis-loop/SKILL.ar.md) | تشخيص أخطاء صعبة: حلقة تغذية راجعة محكمة قادرة على الاحمرار قبل النظرية، وتصغير حامل للحمل، وفرضيات مرتبة قابلة للدحض، واختبار انحدار عند موضع صحيح | مكيّفة · MIT | [بطاقة](paste-cards/bug-diagnosis-loop.ar.md) | [مثال](examples/bug-diagnosis-loop.md) |
 
 ### الهوية والتيبوغرافيا
 

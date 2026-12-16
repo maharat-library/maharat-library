@@ -191,6 +191,9 @@ A content-creation toolkit — for AI models and clients.
 | [measurable-goals](skills/agent/measurable-goals/SKILL.md) | Turn fuzzy intent into a checkable objective: outcome, artifact, verification, scope, stop condition — quantified with validators and thresholds, held to a five-question bar. |
 | [official-docs-grounding](skills/agent/official-docs-grounding/SKILL.md) | Answer platform questions from the vendor's own current pages: fixed source route, specification-checked API shapes, cited claims, honest bounded uncertainty. |
 | [Elephant–Goldfish Review](skills/agent/elephant-goldfish-review/SKILL.md) | Fresh-eyes design review: draft with full context, then audit in clean-context stages with cited findings and classified resolutions | Adapted · Apache-2.0 | [card](paste-cards/elephant-goldfish-review.en.md) | [example](examples/elephant-goldfish-review.md) |
+| [Grill With Docs](skills/agent/grill-with-docs/SKILL.md) | Interrogate before building: design-tree frontier rounds, glossary written as terms resolve, decision records only where earned | Adapted · MIT | [card](paste-cards/grill-with-docs.en.md) | [example](examples/grill-with-docs.md) |
+| [Two-Axis Code Review](skills/agent/two-axis-code-review/SKILL.md) | Review since a fixed point on Standards and Spec axes reported separately: smell baseline under documented standards, spec-line-quoted findings, no cross-axis reranking | Adapted · MIT | [card](paste-cards/two-axis-code-review.en.md) | [example](examples/two-axis-code-review.md) |
+| [Bug Diagnosis Loop](skills/agent/bug-diagnosis-loop/SKILL.md) | Hard-bug diagnosis: tight red-capable feedback loop before theory, load-bearing minimisation, ranked falsifiable hypotheses, regression test at a correct seam | Adapted · MIT | [card](paste-cards/bug-diagnosis-loop.en.md) | [example](examples/bug-diagnosis-loop.md) |
 
 ### Identity & typography
 
