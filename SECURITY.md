@@ -1,8 +1,8 @@
 # Security — الأمان
 
-Maharat Library is a collection of Markdown skill documents and paste-cards for AI agents. It contains no executable code, no credentials, and no user data. The risks it addresses are the ones its skills can create when an agent follows them.
+Skills is a collection of Markdown skill documents and paste-cards for AI agents. It contains no executable code, no credentials, and no user data. The risks it addresses are the ones its skills can create when an agent follows them.
 
-مكتبة مهارات مجموعة من مستندات مهارات وبطاقات لصق لوكلاء الذكاء الاصطناعي. لا تحوي كودًا قابلًا للتنفيذ ولا بيانات اعتماد ولا بيانات مستخدمين. والمخاطر التي تعالجها هي ما قد تنشئه مهاراتها حين يتبعها وكيل.
+«Skills» مجموعة من مستندات مهارات وبطاقات لصق لوكلاء الذكاء الاصطناعي. لا تحوي كودًا قابلًا للتنفيذ ولا بيانات اعتماد ولا بيانات مستخدمين. والمخاطر التي تعالجها هي ما قد تنشئه مهاراتها حين يتبعها وكيل.
 
 ## Threat model — نموذج التهديد
 

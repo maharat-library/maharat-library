@@ -1,12 +1,12 @@
-![Maharat](assets/cover.svg)
+![Skills](assets/cover.svg)
 
-# Maharat
+# Skills
 
 Open-source skills for AI assistants, Arabic-first: writing, video, audio, design, and research workflows. [العربية](README.ar.md)
 
 ## About this collection
 
-Maharat holds 154 skills: 23 original, 131 adapted from open-source work. Adapted skills keep their source, license, and credit in the index below and in [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md). Each skill is a folder with a `SKILL.md`, a paste card, and a worked example. The full source record is in [docs/candidates.md](docs/candidates.md), with further shelves in [docs/resources.md](docs/resources.md) and the selection rules in [docs/selection-and-safety.md](docs/selection-and-safety.md).
+The collection holds 154 skills: 23 original, 131 adapted from open-source work. Adapted skills keep their source, license, and credit in the index below and in [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md). Each skill is a folder with a `SKILL.md`, a paste card, and a worked example. The full source record is in [docs/candidates.md](docs/candidates.md), with further shelves in [docs/resources.md](docs/resources.md) and the selection rules in [docs/selection-and-safety.md](docs/selection-and-safety.md).
 
 ## Contributions
 

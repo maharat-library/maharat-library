@@ -5,7 +5,7 @@ description: Plan, record and package one podcast episode end to end — angle a
 
 # Podcast Episode Kit — عدة حلقة بودكاست
 
-Original Maharat Library workflow. Pairs with audio-cleanup-loudness for the mix and document-to-text for the transcript.
+Original workflow from this collection. Pairs with audio-cleanup-loudness for the mix and document-to-text for the transcript.
 
 ## 1. Angle before guest
 Write the episode's one-sentence angle and what the listener will be able to do or understand afterwards. A famous guest with no angle is a chat; an angle with the right guest is an episode. Send the guest a one-page brief: angle, audience, 5 topic areas (not exact questions), recording logistics, and what you will not ask about.

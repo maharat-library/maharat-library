@@ -5,7 +5,7 @@ description: Research a topic across web and platforms before writing, filming o
 
 # Internet Research — عيون الوكيل على الإنترنت
 
-Original Maharat Library workflow. Inspired by the idea behind Agent-Reach (Panniantong, MIT — https://github.com/Panniantong/Agent-Reach), an optional tool that gives an agent read/search access to several platforms; no code or text copied. A tool gives reach; this skill gives judgment: what to ask, where, how to verify, and how to report.
+Original workflow from this collection. Inspired by the idea behind Agent-Reach (Panniantong, MIT — https://github.com/Panniantong/Agent-Reach), an optional tool that gives an agent read/search access to several platforms; no code or text copied. A tool gives reach; this skill gives judgment: what to ask, where, how to verify, and how to report.
 
 ## 1. Frame before searching
 

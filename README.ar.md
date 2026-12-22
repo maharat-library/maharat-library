@@ -1,12 +1,12 @@
-![مهارات](assets/cover.svg)
+![Skills](assets/cover.svg)
 
-# مهارات — Maharat
+# Skills
 
-مهارات مفتوحة المصدر لمساعدي الذكاء الاصطناعي، العربية أولًا: الكتابة والفيديو والصوت والتصميم وسير عمل البحث. [English](README.md)
+مجموعة مهارات مفتوحة المصدر لمساعدي الذكاء الاصطناعي، العربية أولًا: الكتابة والفيديو والصوت والتصميم وسير عمل البحث. [English](README.md)
 
 ## عن هذه المجموعة
 
-في مهارات 154 مهارة: 23 أصلية و131 مكيّفة من أعمال مفتوحة المصدر. المهارات المكيّفة تحتفظ بمصدرها وترخيصها ونسبها في الفهرس أدناه وفي [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md). كل مهارة مجلد فيه `SKILL.md` وبطاقة لصق ومثال عملي. سجل المصادر الكامل في [docs/candidates.md](docs/candidates.md)، وأرفف إضافية في [docs/resources.md](docs/resources.md)، وقواعد الانتقاء في [docs/selection-and-safety.md](docs/selection-and-safety.md).
+تضم المجموعة 154 مهارة: 23 أصلية و131 مكيّفة من أعمال مفتوحة المصدر. المهارات المكيّفة تحتفظ بمصدرها وترخيصها ونسبها في الفهرس أدناه وفي [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md). كل مهارة مجلد فيه `SKILL.md` وبطاقة لصق ومثال عملي. سجل المصادر الكامل في [docs/candidates.md](docs/candidates.md)، وأرفف إضافية في [docs/resources.md](docs/resources.md)، وقواعد الانتقاء في [docs/selection-and-safety.md](docs/selection-and-safety.md).
 
 ## مساهمات
 

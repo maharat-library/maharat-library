@@ -5,7 +5,7 @@ description: Write a long-form YouTube script that holds retention — packaging
 
 # YouTube Script & Retention — سكريبت يوتيوب يمسك المشاهد
 
-Original Maharat Library workflow. Packaging ideas were checked against the MIT-licensed video-podcast-maker (Agents365-ai, https://github.com/Agents365-ai/video-podcast-maker) as a candidate reference; no text or code copied.
+Original workflow from this collection. Packaging ideas were checked against the MIT-licensed video-podcast-maker (Agents365-ai, https://github.com/Agents365-ai/video-podcast-maker) as a candidate reference; no text or code copied.
 
 ## 1. Packaging before script
 Write 5 titles and 3 thumbnail texts first. The pair must make one specific promise (a question, a reversal, a number with a source) that the episode actually pays off. If the promise cannot be kept honestly, change the angle — never inflate the title.
