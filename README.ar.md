@@ -94,6 +94,7 @@
 | [تصميم الصوت والمؤثرات](skills/audio/sound-design-foley/SKILL.ar.md) | مرور تحديد أولًا ومداخل عشرية الحقول وتوريد بخطة حقوق ومزج حوار أولًا وأرضية معايير | مكيّفة · MIT | [بطاقة](paste-cards/sound-design-foley.ar.md) | [مثال](examples/sound-design-foley.md) |
 | [توقيت الكلمات وتمييز المتحدثين](skills/audio/word-timing-diarization/SKILL.ar.md) | محاذاة على مستوى الكلمة، أدوار متحدثين، فحوص عيّنة عدائية للتوقيت | مكيّفة · BSD-2-Clause | [بطاقة](paste-cards/word-timing-diarization.ar.md) | [مثال](examples/word-timing-diarization.md) |
 | [إنقاذ فصل السيقان](skills/audio/stem-separation-rescue/SKILL.ar.md) | تقسيم مزيج إلى سيقان، تدقيق الآثار بالأذن، إعادة استعمال محكومة بالحقوق | مكيّفة · MIT | [بطاقة](paste-cards/stem-separation-rescue.ar.md) | [مثال](examples/stem-separation-rescue.md) |
+| [الإملاء العربي المحلي](skills/audio/local-arabic-dictation/SKILL.ar.md) | إملاء مصري على الجهاز، قاموس مصطلحات شخصي، حماية أوقات منطوقة ونفي | مكيّفة · MIT | [بطاقة](paste-cards/local-arabic-dictation.ar.md) | [مثال](examples/local-arabic-dictation.md) |
 | [تصميم صوت بالوكيل](skills/audio/agent-sound-design/SKILL.ar.md) | مؤثرات صوتية موصوفة بالكلمات وموثقة بالقياس: طلبات بقواعد كلمات وعروض مرتبة بقياسات ولا تطابق صادق وبناء من أجزاء ومصدر لكل صوت | مكيّفة · MIT | [بطاقة](paste-cards/agent-sound-design.ar.md) | [مثال](examples/agent-sound-design.md) |
 
 ### الصور والفيديو

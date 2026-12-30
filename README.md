@@ -94,6 +94,7 @@ The collection holds 156 skills: 25 original, 131 adapted from open-source work.
 | [Sound Design Foley](skills/audio/sound-design-foley/SKILL.md) | Spotting pass first, ten-field entries, rights-planned sourcing, dialogue-first mix, standards floor | Adapted · MIT | [card](paste-cards/sound-design-foley.en.md) | [example](examples/sound-design-foley.md) |
 | [Word Timing & Diarization](skills/audio/word-timing-diarization/SKILL.md) | Word-level alignment, speaker turns, adversarial timing spot-checks | Adapted · BSD-2-Clause | [card](paste-cards/word-timing-diarization.en.md) | [example](examples/word-timing-diarization.md) |
 | [Stem Separation Rescue](skills/audio/stem-separation-rescue/SKILL.md) | Split a mix into stems, audit artifacts by ear, rights-gated reuse | Adapted · MIT | [card](paste-cards/stem-separation-rescue.en.md) | [example](examples/stem-separation-rescue.md) |
+| [Local Arabic Dictation](skills/audio/local-arabic-dictation/SKILL.md) | On-device Egyptian dictation, personal term dictionary, spoken-time and negation protection | Adapted · MIT | [card](paste-cards/local-arabic-dictation.en.md) | [example](examples/local-arabic-dictation.md) |
 | [Agent Sound Design](skills/audio/agent-sound-design/SKILL.md) | Sound effects specified in words, verified by measurement: word-grammar requests, ranked renders with measurements, honest no-matches, build-from-parts, per-sound provenance | Adapted · MIT | [card](paste-cards/agent-sound-design.en.md) | [example](examples/agent-sound-design.md) |
 
 ### Photo & video
