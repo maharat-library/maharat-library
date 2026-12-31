@@ -4,9 +4,16 @@
 
 Open-source skills for AI assistants, Arabic-first: writing, video, audio, design, and research workflows. [العربية](README.ar.md)
 
+## Current projects
+
+- **[Skills](https://github.com/maharat-library/maharat-library)** — this collection: Arabic-first skills for writing, video, audio, design, and research, original and adapted with credit.
+- **[LocalScribe](https://github.com/maharat-library/LocalScribe)** — on-device Egyptian Arabic dictation for Mac, with a personal term dictionary and negation and number protection.
+- **[OpenDirector](https://github.com/maharat-library/OpenDirector)** — Arabic (ar-EG) localization of the interface, error messages, and desktop strings ([PR #836](https://github.com/ThinkFlowLab/OpenDirector/pull/836)).
+- **[mohamed-ibrahim.cv](https://github.com/maharat-library/mohamed-ibrahim.cv)** — personal website ([live](https://mohamed-ibrahim.cv)).
+
 ## About this collection
 
-The collection holds 156 skills: 25 original, 131 adapted from open-source work. Adapted skills keep their source, license, and credit in the index below and in [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md). Each skill is a folder with a `SKILL.md`, a paste card, and a worked example. The full source record is in [docs/candidates.md](docs/candidates.md), with further shelves in [docs/resources.md](docs/resources.md) and the selection rules in [docs/selection-and-safety.md](docs/selection-and-safety.md).
+The collection holds 157 skills: 25 original, 132 adapted from open-source work. Adapted skills keep their source, license, and credit in the index below and in [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md). Each skill is a folder with a `SKILL.md`, a paste card, and a worked example. The full source record is in [docs/candidates.md](docs/candidates.md), with further shelves in [docs/resources.md](docs/resources.md) and the selection rules in [docs/selection-and-safety.md](docs/selection-and-safety.md).
 
 ## Contributions
 

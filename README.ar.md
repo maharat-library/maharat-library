@@ -4,9 +4,16 @@
 
 مجموعة مهارات مفتوحة المصدر لمساعدي الذكاء الاصطناعي، العربية أولًا: الكتابة والفيديو والصوت والتصميم وسير عمل البحث. [English](README.md)
 
+## مشروعات حالية
+
+- **[Skills](https://github.com/maharat-library/maharat-library)** — هذه المجموعة: مهارات العربية أولًا للكتابة والفيديو والصوت والتصميم والبحث، أصلية ومكيّفة مع النسب.
+- **[LocalScribe](https://github.com/maharat-library/LocalScribe)** — إملاء مصري على الجهاز للماك، بقاموس مصطلحات شخصي وحماية للنفي والأرقام.
+- **[OpenDirector](https://github.com/maharat-library/OpenDirector)** — تعريب (ar-EG) للواجهة ورسائل الأخطاء ونصوص سطح المكتب ([PR #836](https://github.com/ThinkFlowLab/OpenDirector/pull/836)).
+- **[mohamed-ibrahim.cv](https://github.com/maharat-library/mohamed-ibrahim.cv)** — الموقع الشخصي ([مباشر](https://mohamed-ibrahim.cv)).
+
 ## عن هذه المجموعة
 
-تضم المجموعة 156 مهارة: 25 أصلية و131 مكيّفة من أعمال مفتوحة المصدر. المهارات المكيّفة تحتفظ بمصدرها وترخيصها ونسبها في الفهرس أدناه وفي [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md). كل مهارة مجلد فيه `SKILL.md` وبطاقة لصق ومثال عملي. سجل المصادر الكامل في [docs/candidates.md](docs/candidates.md)، وأرفف إضافية في [docs/resources.md](docs/resources.md)، وقواعد الانتقاء في [docs/selection-and-safety.md](docs/selection-and-safety.md).
+تضم المجموعة 157 مهارة: 25 أصلية و132 مكيّفة من أعمال مفتوحة المصدر. المهارات المكيّفة تحتفظ بمصدرها وترخيصها ونسبها في الفهرس أدناه وفي [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md). كل مهارة مجلد فيه `SKILL.md` وبطاقة لصق ومثال عملي. سجل المصادر الكامل في [docs/candidates.md](docs/candidates.md)، وأرفف إضافية في [docs/resources.md](docs/resources.md)، وقواعد الانتقاء في [docs/selection-and-safety.md](docs/selection-and-safety.md).
 
 ## مساهمات
 
