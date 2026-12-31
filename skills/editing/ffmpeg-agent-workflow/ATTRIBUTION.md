@@ -11,3 +11,5 @@
 - No upstream text or code copied; all text, structure and examples written originally for this library.
 
 Head commit verified live 2026-12-13 (final sweep): `041d3f3a8ef97c76a248ea68db72eff2271f3cf9`.
+
+Update 2026-12-31: upstream ffmpeg-skill 5.6.6 (MIT, kajisho5) gaps absorbed in original wording — one-call one-encode compound operations, before/after stills, numbered sentence selection and strike-a-word cutting shown as kept stretches, measured-output reporting that never replaces independent verification, closed folder roots, and review pages treated as material copies. Pinned trial run locally on a neutral generated clip with closed roots, no agent setup and no speech model: trim + Arabic SRT burn + −14 LUFS in one call (5.7 s, 6 checks reported); independent probe 1280×720 H.264/AAC, 8.0 s, −14.05 LUFS; frames showed Arabic joining intact, RTL correct, numerals 150 and 27.8 in logical position, negation unsevered. No upstream code or text copied.
