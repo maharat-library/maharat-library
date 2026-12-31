@@ -1,0 +1,5 @@
+# Attribution
+
+Adapted workflow text built around Chatterbox by Resemble AI, MIT License for code and weights, verified at source 2026-12-31: https://github.com/resemble-ai/chatterbox — trialled at commit `cc812d31d4a9b05452a1b906b086f5417a4cbd4a`, multilingual model t3 v3, `language_id='ar'`. The Perth watermark (resemble-perth) is part of the upstream design and remains on all output. No upstream code or text copied; tool linked, not bundled.
+
+Trial record (2026-12-31, neutral built-in voice only, no cloning, offline CPU, Whisper medium measurement): diacritized Fusha exact 0/9 word errors; Egyptian negation/time sentence 1/7 with negation exact; Egyptian numbers sentence 1/10 with numbers exact; no hallucination or repetition; ~111–121 s generation per ~3.5 s sentence (32–34× slower than realtime), ~3 GB weights, ~5 GB peak RAM, Perth watermark detector 1.0 on all files. Caveats recorded in the skill: small test, dialect authenticity not human-judged, voice cloning fenced behind explicit consent rules.

@@ -1,0 +1,7 @@
+# Example — Blender Anything Rebuild / إعادة البناء بـBlender Anything
+
+A trial on 2026-12-31 solved the two bundled synthetic examples against known truth: the night room came back with 24/24 cameras, a median position error of 0.82 cm and focal length 636.2 px against a true 640; the courtyard with 24/24 cameras, 1.63 cm median, focal 642.3 px — the published claims reproduced almost exactly. One corner solved 10.6 m from truth, and the tool's own ~0.95 m uncertainty flag on that point is the behaviour the skill is built around: error stated, not hidden. Blender 5.0.1 rebuilt both scenes headless (36 and 69 objects), and a rendered frame from each lined up with the clip frame near pixel-for-pixel in geometry. The honest boundary stays in the skill: synthetic scenes with script-placed marks prove the solver, not real phone footage.
+
+---
+
+تجربة في 2026-12-31 حلّت المثالين الاصطناعيين المرفقين مقابل الحقيقة المعروفة: الغرفة الليلية رجعت بـ24/24 كاميرا ووسيط خطأ موضع 0.82 سم وبعد بؤري 636.2 مقابل حقيقي 640؛ والفناء بـ24/24 كاميرا ووسيط 1.63 سم وبعد بؤري 642.3 — الادعاءات المنشورة اتكررت تقريبًا حرفيًا. ركن واحد اتحل على بعد 10.6 متر من الحقيقة، وعلم عدم اليقين ~0.95 متر اللي الأداة نفسها حطته على النقطة دي هو السلوك اللي المهارة مبنية حواليه: خطأ معلن لا مخفي. بلندر 5.0.1 أعاد بناء المشهدين بلا واجهة (36 و69 عنصرًا)، وفريم مرندر من كل واحد انطبق على فريم الكليب تقريبًا بيكسل-ببيكسل في الهندسة. والحد الصريح باقي في المهارة: مشاهد مصنوعة بعلامات سكربت تثبت الحلّال، لا فيديو موبايل حقيقي.
